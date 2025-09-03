@@ -1,0 +1,124 @@
+CRQ Number: CRQ1795763
+Target URL: https://www.gametechnology.io/games/73-decodiamondsdeluxe/projects/20179/test/signoff
+Game Name: DecoDiamondsDeluxe
+Client Name: JFTW
+Release Version: 2.2.0.5
+Variant Selected: V96
+
+Market to Variant Map:
+
+Normal CRQ Market Links:
+[Sweden] No PGL link found in PGL link file
+
+[Sweden] No PGL link found in PGL link file
+
+[Belgium] No PGL link found in PGL link file
+
+[Belgium] No PGL link found in PGL link file
+
+[Croatia] No PGL link found in PGL link file
+
+[Croatia] No PGL link found in PGL link file
+
+[Argentina - Cordoba Province] No PGL link found in PGL link file
+
+[Argentina - Cordoba Province] No PGL link found in PGL link file
+
+[Portugal] No PGL link found in PGL link file
+
+[Portugal] No PGL link found in PGL link file
+
+[Bulgaria] No PGL link found in PGL link file
+
+[Bulgaria] No PGL link found in PGL link file
+
+[Argentina - Buenos Aires City] No PGL link found in PGL link file
+
+[Argentina - Buenos Aires City] No PGL link found in PGL link file
+
+[Denmark] No PGL link found in PGL link file
+
+[Denmark] No PGL link found in PGL link file
+
+[Romania] No PGL link found in PGL link file
+
+[Romania] No PGL link found in PGL link file
+
+[Ontario] No PGL link found in PGL link file
+
+[Ontario] No PGL link found in PGL link file
+
+[Malta] No PGL link found in PGL link file
+
+[Malta] No PGL link found in PGL link file
+
+[Greece] No PGL link found in PGL link file
+
+[Greece] No PGL link found in PGL link file
+
+[Spain] No PGL link found in PGL link file
+
+[Spain] No PGL link found in PGL link file
+
+[Italy] No PGL link found in PGL link file
+
+[Italy] No PGL link found in PGL link file
+
+[Italy] No PGL link found in PGL link file
+
+[Italy] No PGL link found in PGL link file
+
+[Netherlands] No PGL link found in PGL link file
+
+[Netherlands] No PGL link found in PGL link file
+
+[Netherlands] No PGL link found in PGL link file
+
+[Netherlands] No PGL link found in PGL link file
+
+[United Kingdom] No PGL link found in PGL link file
+
+[United Kingdom] No PGL link found in PGL link file
+
+[United Kingdom] No PGL link found in PGL link file
+
+[United Kingdom] No PGL link found in PGL link file
+
+[Latvia] No PGL link found in PGL link file
+
+[Latvia] No PGL link found in PGL link file
+
+[Hungary] No PGL link found in PGL link file
+
+[Hungary] No PGL link found in PGL link file
+
+[Lithuania] No PGL link found in PGL link file
+
+[Lithuania] No PGL link found in PGL link file
+
+[Lithuania] No PGL link found in PGL link file
+
+[Lithuania] No PGL link found in PGL link file
+
+[C		zech] No PGL link found in PGL link file
+
+[C		zech] No PGL link found in PGL link file
+
+[Dotcom] No PGL link found in PGL link file
+
+[Dotcom] No PGL link found in PGL link file
+
+[Dotcom] No PGL link found in PGL link file
+
+[Peru] No PGL link found in PGL link file
+
+[Peru] No PGL link found in PGL link file
+
+[Italy] No PGL link found in PGL link file
+
+[Italy] No PGL link found in PGL link file
+
+[Spain] No PGL link found in PGL link file
+
+[Spain] No PGL link found in PGL link file
+

@@ -1,0 +1,104 @@
+CRQ Number: CRQ1796381_Galdiator
+Target URL: https://www.gametechnology.io/games/3599-actionboostspinupgladiator/projects/19325/test/signoff
+Game Name: ActionBoostSpinupGladiator
+Client Name: Lume
+Release Version: 1.0.2.11
+Variant Selected: V96, V94
+
+
+[Bulgaria] (V94) http://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/BetwayBulgariaDesktop/ActionBoostSpinupGladiatorV94Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&ignoreGameSettingErrors=true&testing=true
+
+[Bulgaria] (V94) http://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/BetwayBulgariaMobile/ActionBoostSpinupGladiatorV94/en?logintype=fullupe&password=demo&username=demo&host=mobile&ignoreGameSettingErrors=true&testing=true
+
+[Argentina - Buenos Aires City] (V94) https://redirector3.valueactive.eu/Casino/Default.aspx?applicationid=4123&serverid=36628&gameid=ActionBoostSpinupGladiatorV94Desktop&playmode=demo&ul=en
+
+[Argentina - Buenos Aires City] (V94) https://redirector3.valueactive.eu/Casino/Default.aspx?applicationid=4123&serverid=36628&gameid=ActionBoostSpinupGladiatorV94&playmode=demo&ul=en
+
+[Denmark] (V94) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/mgsshowcaseioadk/ActionBoostSpinupGladiatorV94Desktop/en?casinoid=22933&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Denmark] (V94) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/mgsshowcaseioadk/ActionBoostSpinupGladiatorV94/en?casinoid=22933&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Peru] (V94) https://mobile32.gameassists.pe/MobileWebServices_40_PE/casino/game/launch/mgsshowcaseuatper/ActionBoostSpinupGladiatorV94Desktop/en?logintype=VanguardSessionToken&authtoken=token
+
+[Peru] (V94) https://mobile32.gameassists.pe/MobileWebServices_40_PE/casino/game/launch/mgsshowcaseuatper/ActionBoostSpinupGladiatorV94/en?logintype=VanguardSessionToken&authtoken=token
+
+
+
+CRQ Number: CRQ1796381_Hercules
+Target URL: https://www.gametechnology.io/games/3459-amazinglinkhercules/projects/19276/test/signoff
+Game Name: AmazingLinkHercules
+Client Name: Lume
+Release Version: 1.0.0.11
+Variant Selected: V96, V94
+
+
+[Bulgaria] (V96) http://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/BetwayBulgariaDesktop/AmazingLinkHerculesDesktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&ignoreGameSettingErrors=true&testing=true
+[Bulgaria] (V94) http://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/BetwayBulgariaDesktop/AmazingLinkHerculesV94Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&ignoreGameSettingErrors=true&testing=true
+
+[Bulgaria] (V96) http://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/BetwayBulgariaMobile/AmazingLinkHercules/en?logintype=fullupe&password=demo&username=demo&host=mobile&ignoreGameSettingErrors=true&testing=true
+[Bulgaria] (V94) http://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/BetwayBulgariaMobile/AmazingLinkHerculesV94/en?logintype=fullupe&password=demo&username=demo&host=mobile&ignoreGameSettingErrors=true&testing=true
+
+[Argentina - Buenos Aires City] (V94) https://redirector3.valueactive.eu/Casino/Default.aspx?applicationid=4123&serverid=36628&gameid=AmazingLinkHerculesV94Desktop&playmode=demo&ul=en
+
+[Argentina - Buenos Aires City] (V94) https://redirector3.valueactive.eu/Casino/Default.aspx?applicationid=4123&serverid=36628&gameid=AmazingLinkHerculesV94&playmode=demo&ul=en
+
+[Denmark] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/mgsshowcaseioadk/AmazingLinkHerculesDesktop/en?casinoid=22933&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+[Denmark] (V94) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/mgsshowcaseioadk/AmazingLinkHerculesV94Desktop/en?casinoid=22933&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Denmark] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/mgsshowcaseioadk/AmazingLinkHercules/en?casinoid=22933&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+[Denmark] (V94) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/mgsshowcaseioadk/AmazingLinkHerculesV94/en?casinoid=22933&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+
+[Peru] (V94) https://mobile32.gameassists.pe/MobileWebServices_40_PE/casino/game/launch/mgsshowcaseuatper/AmazingLinkHerculesV94Desktop/en?logintype=VanguardSessionToken&authtoken=token
+
+[Peru] (V94) https://mobile32.gameassists.pe/MobileWebServices_40_PE/casino/game/launch/mgsshowcaseuatper/AmazingLinkHerculesV94/en?logintype=VanguardSessionToken&authtoken=token
+
+
+CRQ Number: CRQ1796381_Olympus
+Target URL: https://www.gametechnology.io/games/3560-amazinglegendsolympus/projects/19277/test/signoff
+Game Name: AmazingLegendsOlympus
+Client Name: Lume
+Release Version: 1.0.0.10
+Variant Selected: V96, V94
+
+
+[Bulgaria] (V94) http://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/BetwayBulgariaDesktop/AmazingLegendsOlympusV94Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&ignoreGameSettingErrors=true&testing=true
+
+[Bulgaria] (V94) http://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/BetwayBulgariaMobile/AmazingLegendsOlympusV94/en?logintype=fullupe&password=demo&username=demo&host=mobile&ignoreGameSettingErrors=true&testing=true
+
+[Argentina - Buenos Aires City] (V94) https://redirector3.valueactive.eu/Casino/Default.aspx?applicationid=4123&serverid=36628&gameid=AmazingLegendsOlympusV94Desktop&playmode=demo&ul=en
+
+[Argentina - Buenos Aires City] (V94) https://redirector3.valueactive.eu/Casino/Default.aspx?applicationid=4123&serverid=36628&gameid=AmazingLegendsOlympusV94&playmode=demo&ul=en
+
+[Denmark] (V94) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/mgsshowcaseioadk/AmazingLegendsOlympusV94Desktop/en?casinoid=22933&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Denmark] (V94) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/mgsshowcaseioadk/AmazingLegendsOlympusV94/en?casinoid=22933&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Peru] (V94) https://mobile32.gameassists.pe/MobileWebServices_40_PE/casino/game/launch/mgsshowcaseuatper/AmazingLegendsOlympusV94Desktop/en?logintype=VanguardSessionToken&authtoken=token
+
+[Peru] (V94) https://mobile32.gameassists.pe/MobileWebServices_40_PE/casino/game/launch/mgsshowcaseuatper/AmazingLegendsOlympusV94/en?logintype=VanguardSessionToken&authtoken=token
+
+
+CRQ Number: CRQ1796381_Perseus
+Target URL: https://www.gametechnology.io/games/3384-amazinglegendsperseus/projects/18937/test/signoff
+Game Name: AmazingLegendsPerseus
+Client Name: Lume
+Release Version: 1.0.1.12
+Variant Selected: V96, V94
+
+
+[Bulgaria] (V94) http://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/BetwayBulgariaDesktop/AmazingLegendsPerseusV94Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&ignoreGameSettingErrors=true&testing=true
+
+[Bulgaria] (V94) http://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/BetwayBulgariaMobile/AmazingLegendsPerseusV94/en?logintype=fullupe&password=demo&username=demo&host=mobile&ignoreGameSettingErrors=true&testing=true
+
+[Argentina - Buenos Aires City] (V94) https://redirector3.valueactive.eu/Casino/Default.aspx?applicationid=4123&serverid=36628&gameid=AmazingLegendsPerseusV94Desktop&playmode=demo&ul=en
+
+[Argentina - Buenos Aires City] (V94) https://redirector3.valueactive.eu/Casino/Default.aspx?applicationid=4123&serverid=36628&gameid=AmazingLegendsPerseusV94&playmode=demo&ul=en
+
+[Denmark] (V94) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/mgsshowcaseioadk/AmazingLegendsPerseusV94Desktop/en?casinoid=22933&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Denmark] (V94) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/mgsshowcaseioadk/AmazingLegendsPerseusV94/en?casinoid=22933&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Peru] (V94) https://mobile32.gameassists.pe/MobileWebServices_40_PE/casino/game/launch/mgsshowcaseuatper/AmazingLegendsPerseusV94Desktop/en?logintype=VanguardSessionToken&authtoken=token
+
+[Peru] (V94) https://mobile32.gameassists.pe/MobileWebServices_40_PE/casino/game/launch/mgsshowcaseuatper/AmazingLegendsPerseusV94/en?logintype=VanguardSessionToken&authtoken=token

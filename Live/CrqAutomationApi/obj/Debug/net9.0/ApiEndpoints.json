@@ -1,0 +1,34 @@
+[
+  {
+    "ContainingType": "CrqAutomationApi.Controllers.CrqController",
+    "Method": "Download",
+    "RelativePath": "api/Crq/download",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "filePath",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CrqAutomationApi.Controllers.CrqController",
+    "Method": "RunGtp",
+    "RelativePath": "api/Crq/run-gtp",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "CrqAutomationApi.Models.CrqRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

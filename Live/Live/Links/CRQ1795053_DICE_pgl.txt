@@ -1,0 +1,124 @@
+CRQ Number: CRQ1795053_DICE
+Target URL: https://www.gametechnology.io/games/3415-dice/projects/21309/test/signoff
+Game Name: Dice
+Client Name: Lume
+Release Version: 1.8.0.78
+Variant Selected: V96
+
+Market to Variant Map:
+
+Normal CRQ Market Links:
+[Sweden] (V96) https://mobile2.gameassists.se/MobileWebServices_40_SE/casino/game/launch/qfdemomal2swm/DiceDesktop/en?casinoid=33190&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Dice_Lume_1_8_0_78&gamepath=/mgs/Dice&ignoreGameSettingErrors=true&testing=true
+
+[Sweden] (V96) https://mobile2.gameassists.se/MobileWebServices_40_SE/casino/game/launch/qfdemomal2swm/Dice/en?casinoid=33190&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Dice_Lume_1_8_0_78&gamepath=/mgs/Dice&ignoreGameSettingErrors=true&testing=true
+
+[Belgium] (V96) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/qfdemomal2bel/DiceDesktop/en?casinoid=33193&ispracticeplay=true&logintype=anguardSessionToken&isrgi=true&GameVersion=Dice_Lume_1_8_0_78&gamepath=/mgs/Dice
+
+[Belgium] (V96) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/qfdemomal2bel/Dice/en?casinoid=33193&ispracticeplay=true&logintype=anguardSessionToken&isrgi=true&GameVersion=Dice_Lume_1_8_0_78&gamepath=/mgs/Dice
+
+[Croatia] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/mgsshowcaseuatcrm/DiceDesktop/en?casinoid=31599&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Dice_Lume_1_8_0_78&gamepath=/mgs/Dice&ignoreGameSettingErrors=true&testing=true
+
+[Croatia] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/mgsshowcaseuatcrm/Dice/en?casinoid=31599&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Dice_Lume_1_8_0_78&gamepath=/mgs/Dice&ignoreGameSettingErrors=true&testing=true
+
+[Argentina - Cordoba Province] (V96) https://mobile3.gameassists.com.ar/MobileWebServices_40_AR/casino/game/launch/mgsshowcasemit3arx/DiceDesktop/en?casinoid=1866&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Argentina - Cordoba Province] (V96) https://mobile3.gameassists.com.ar/MobileWebServices_40_AR/casino/game/launch/mgsshowcasemit3arx/Dice/en?casinoid=1866&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Portugal] (V96) https://mobile2.gameassists.pt/MobileWebServices_40_PT/casino/game/launch/quickfirerdemormpt/DiceDesktop/en?casinoid=31806&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Portugal] (V96) https://mobile2.gameassists.pt/MobileWebServices_40_PT/casino/game/launch/quickfirerdemormpt/Dice/en?casinoid=31806&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Bulgaria] (V96) http://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/BetwayBulgariaDesktop/DiceDesktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&ignoreGameSettingErrors=true&testing=true&GameVersion=Dice_Lume_1_8_0_78&gamepath=/mgs/Dice
+
+[Bulgaria] (V96) http://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/BetwayBulgariaMobile/Dice/en?logintype=fullupe&password=demo&username=demo&host=mobile&ignoreGameSettingErrors=true&testing=true&GameVersion=Dice_Lume_1_8_0_78&gamepath=/mgs/Dice
+
+[Argentina - Buenos Aires City] (V96) https://redirector3.valueactive.eu/Casino/Default.aspx?applicationid=4123&serverid=36628&gameid=DiceDesktop&playmode=demo&ul=en
+
+[Argentina - Buenos Aires City] (V96) https://redirector3.valueactive.eu/Casino/Default.aspx?applicationid=4123&serverid=36628&gameid=Dice&playmode=demo&ul=en
+
+[Denmark] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/mgsshowcaseioadk/DiceDesktop/en?casinoid=22933&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Denmark] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/mgsshowcaseioadk/Dice/en?casinoid=22933&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Romania] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/winmastersuatro/DiceDesktop/en?casinoid=33058&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Romania] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/winmastersuatro/Dice/en?casinoid=33058&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Ontario] (V96) https://mobile2.gameassists-ca.com/MobileWebServices_40_CAON/casino/game/launch/JackpotCity_CAON_Desktop/DiceDesktop/en?ispracticeplay=false&loginType=FullUPE&password=demo&username=demo&GameVersion=Dice_Lume_1_8_0_78&gamepath=/mgs/Dice
+
+[Ontario] (V96) https://mobile2.gameassists-ca.com/MobileWebServices_40_CAON/casino/game/launch/JackpotCity_CAON_Mobile/Dice/en?ispracticeplay=false&loginType=FullUPE&password=demo&username=demo&GameVersion=Dice_Lume_1_8_0_78&gamepath=/mgs/Dice
+
+[Malta] (V96) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/rubyfortune_desktop/DiceDesktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&ignoreGameSettingErrors=true&testing=true&GameVersion=Dice_Lume_1_8_0_78&gamepath=/mgs/Dice
+
+[Malta] (V96) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/rubyfortune/Dice/en?logintype=fullupe&password=demo&username=demo&host=mobile&ignoreGameSettingErrors=true&testing=true&GameVersion=Dice_Lume_1_8_0_78&gamepath=/mgs/Dice
+
+[Greece] (V96) https://mobile2.risemi.net/MobileWebServices_40/casino/game/launch/mgsshowcasemal2grc/DiceDesktop/en?casinoid=37036&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Dice_Lume_1_8_0_78&gamepath=/mgs/Dice
+
+[Greece] (V96) https://mobile2.risemi.net/MobileWebServices_40/casino/game/launch/mgsshowcasemal2grc/Dice/en?casinoid=37036&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Dice_Lume_1_8_0_78&gamepath=/mgs/Dice
+
+[Spain] (V96) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/betway_es_desktop/DiceDesktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&GameVersion=Dice_Lume_1_8_0_78&gamepath=/mgs/Dice
+
+[Spain] (V96) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/betwaySpain/Dice/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=Dice_Lume_1_8_0_78&gamepath=/mgs/Dice
+
+[Italy] (V96) https://mobile2.gameassists.it/MobileWebServices_40_IT/casino/game/launch/mgsshowcasemalit/DiceDesktop/en?casinoid=22905&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Dice_Lume_1_8_0_78&gamepath=/mgs/Dice
+
+[Italy] (V96) https://mobile2.gameassists.it/MobileWebServices_40_IT/casino/game/launch/mgsshowcasemalit/Dice/en?casinoid=22905&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Dice_Lume_1_8_0_78&gamepath=/mgs/Dice
+
+[Italy] (V96) https://mobile3.gameassists.com.ar/MobileWebServices_40_AR/casino/game/launch/quickcasinodemomit1arb/DiceDesktop/en?casinoid=37919&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&host=desktop
+
+[Italy] (V96) https://mobile3.gameassists.com.ar/MobileWebServices_40_AR/casino/game/launch/quickcasinodemomit1arb/Dice/en?casinoid=37919&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&host=mobile
+
+[Netherlands] (V96) https://mobile2.gameassists.nl/MobileWebServices_40_NL/casino/game/launch/totonl/DiceDesktop/en?casinoid=36319&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Netherlands] (V96) https://mobile2.gameassists.nl/MobileWebServices_40_NL/casino/game/launch/totonl/Dice/en?casinoid=36319&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Netherlands] (V96) https://mobile2.gameassists.ch/MobileWebServices_40_CH/casino/game/launch/qfdemomal2che/DiceDesktop/en?casinoid=33196&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Dice_Lume_1_8_0_78&gamepath=/mgs/Dice&ignoreGameSettingErrors=true&testing=true
+
+[Netherlands] (V96) https://mobile2.gameassists.ch/MobileWebServices_40_CH/casino/game/launch/qfdemomal2che/Dice/en?casinoid=33196&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Dice_Lume_1_8_0_78&gamepath=/mgs/Dice&ignoreGameSettingErrors=true&testing=true
+
+[United Kingdom] (V96) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/luxury_uk_desktop/DiceDesktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&GameVersion=Dice_Lume_1_8_0_78&gamepath=/mgs/Dice&ignoreGameSettingErrors=true&testing=true
+
+[United Kingdom] (V96) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/luxury/Dice/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=Dice_Lume_1_8_0_78&gamepath=/mgs/Dice&ignoreGameSettingErrors=true&testing=true
+
+[United Kingdom] (V96) https://mobile9.gameassists.co.uk/mobilewebservices_40/casino/game/launch/32red_uk_desktop/DiceDesktop/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=Dice_Lume_1_8_0_78&gamepath=/mgs/Dice&ignoreGameSettingErrors=true&testing=true
+
+[United Kingdom] (V96) https://mobile9.gameassists.co.uk/mobilewebservices_40/casino/game/launch/32red/Dice/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=Dice_Lume_1_8_0_78&gamepath=/mgs/Dice&ignoreGameSettingErrors=true&testing=true
+
+[Latvia] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/viensviensuatlv/DiceDesktop/en?casinoid=22613&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Dice_Lume_1_8_0_78&gamepath=/mgs/Dice&ignoreGameSettingErrors=true&testing=true
+
+[Latvia] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/viensviensuatlv/Dice/en?casinoid=22613&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Dice_Lume_1_8_0_78&gamepath=/mgs/Dice&ignoreGameSettingErrors=true&testing=true
+
+[Hungary] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/qfblockingtemplateuathum/DiceDesktop/en?casinoid=29422&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Dice_Lume_1_8_0_78&gamepath=/mgs/Dice&ignoreGameSettingErrors=true&testing=true
+
+[Hungary] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/qfblockingtemplateuathum/Dice/en?casinoid=29422&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Dice_Lume_1_8_0_78&gamepath=/mgs/Dice&ignoreGameSettingErrors=true&testing=true
+
+[Lithuania] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/qfblockingtemplateuatltm/DiceDesktop/en?casinoid=29423&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Dice_Lume_1_8_0_78&gamepath=/mgs/Dice&ignoreGameSettingErrors=true&testing=true
+
+[Lithuania] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/qfblockingtemplateuatltm/Dice/en?casinoid=29423&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Dice_Lume_1_8_0_78&gamepath=/mgs/Dice&ignoreGameSettingErrors=true&testing=true
+
+[Lithuania] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/qfblockingtemplateuatcol/DiceDesktop/en?casinoid=29420&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Dice_Lume_1_8_0_78&gamepath=/mgs/Dice&ignoreGameSettingErrors=true&testing=true
+
+[Lithuania] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/qfblockingtemplateuatcol/Dice/en?casinoid=29420&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Dice_Lume_1_8_0_78&gamepath=/mgs/Dice&ignoreGameSettingErrors=true&testing=true
+
+[C		zech] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/synottipuatcz/DiceDesktop/en?casinoid=30329&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Dice_Lume_1_8_0_78&gamepath=/mgs/Dice&ignoreGameSettingErrors=true&testing=true
+
+[C		zech] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/synottipuatcz/Dice/en?casinoid=30329&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Dice_Lume_1_8_0_78&gamepath=/mgs/Dice&ignoreGameSettingErrors=true&testing=true
+
+[Dotcom] (V96) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/rubyfortune_desktop/DiceDesktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&ignoreGameSettingErrors=true&testing=true&GameVersion=Dice_Lume_1_8_0_78&gamepath=/mgs/Dice
+
+[Dotcom] (V96) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/zodiac_desktop/DiceDesktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&GameVersion=Dice_Lume_1_8_0_78&ignoreGameSettingErrors=true&testing=true
+
+[Dotcom] (V96) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/zodiac/Dice/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=Dice_Lume_1_8_0_78&ignoreGameSettingErrors=true&testing=true
+
+[Peru] (V96) https://mobile32.gameassists.pe/MobileWebServices_40_PE/casino/game/launch/mgsshowcaseuatper/DiceDesktop/en?logintype=VanguardSessionToken&authtoken=token
+
+[Peru] (V96) https://mobile32.gameassists.pe/MobileWebServices_40_PE/casino/game/launch/mgsshowcaseuatper/Dice/en?logintype=VanguardSessionToken&authtoken=token
+
+[Italy] (V96) https://mobile2.gameassists.it/MobileWebServices_40_IT/casino/game/launch/mgsshowcasemalit/DiceDesktop/en?casinoid=22905&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Dice_Lume_1_8_0_78&gamepath=/mgs/Dice
+
+[Italy] (V96) https://mobile2.gameassists.it/MobileWebServices_40_IT/casino/game/launch/mgsshowcasemalit/Dice/en?casinoid=22905&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Dice_Lume_1_8_0_78&gamepath=/mgs/Dice
+
+[Spain] (V96) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/betway_es_desktop/DiceDesktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&GameVersion=Dice_Lume_1_8_0_78&gamepath=/mgs/Dice
+
+[Spain] (V96) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/betwaySpain/Dice/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=Dice_Lume_1_8_0_78&gamepath=/mgs/Dice
+

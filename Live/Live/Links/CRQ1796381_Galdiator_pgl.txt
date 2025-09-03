@@ -1,0 +1,146 @@
+CRQ Number: CRQ1796381_Galdiator
+Target URL: https://www.gametechnology.io/games/3599-actionboostspinupgladiator/projects/19325/test/signoff
+Game Name: ActionBoostSpinupGladiator
+Client Name: Lume
+Release Version: 1.0.2.11
+Variant Selected: V96, V94
+
+Market to Variant Map:
+Alderney -> V94
+Argentina - Buenos Aires City -> V94
+Argentina - Buenos Aires Province -> V94
+Argentina - Cordoba Province -> V94
+Belgium -> V94
+Brazil -> V94
+Croatia -> V94
+Denmark -> V94
+Dotcom -> V94
+Gibraltar -> V94
+Greece -> V94
+Isle of Man -> V94
+Italy -> V94
+Malta -> V94
+Netherlands -> V94
+Ontario -> V94
+Peru -> V94
+Portugal -> V94
+Romania -> V94
+Spain -> V94
+Sweden -> V94
+United Kingdom -> V94
+
+Normal CRQ Market Links:
+[Sweden] (V94) https://mobile2.gameassists.se/MobileWebServices_40_SE/casino/game/launch/qfdemomal2swm/ActionBoostSpinupGladiatorV94Desktop/en?casinoid=33190&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=ActionBoostSpinupGladiator_Lume_1_0_2_11&gamepath=/mgs/ActionBoostSpinupGladiator&ignoreGameSettingErrors=true&testing=true
+
+[Sweden] (V94) https://mobile2.gameassists.se/MobileWebServices_40_SE/casino/game/launch/qfdemomal2swm/ActionBoostSpinupGladiatorV94/en?casinoid=33190&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=ActionBoostSpinupGladiator_Lume_1_0_2_11&gamepath=/mgs/ActionBoostSpinupGladiator&ignoreGameSettingErrors=true&testing=true
+
+[Belgium] (V94) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/qfdemomal2bel/ActionBoostSpinupGladiatorV94Desktop/en?casinoid=33193&ispracticeplay=true&logintype=anguardSessionToken&isrgi=true&GameVersion=ActionBoostSpinupGladiator_Lume_1_0_2_11&gamepath=/mgs/ActionBoostSpinupGladiator
+
+[Belgium] (V94) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/qfdemomal2bel/ActionBoostSpinupGladiatorV94/en?casinoid=33193&ispracticeplay=true&logintype=anguardSessionToken&isrgi=true&GameVersion=ActionBoostSpinupGladiator_Lume_1_0_2_11&gamepath=/mgs/ActionBoostSpinupGladiator
+
+[Croatia] (V94) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/mgsshowcaseuatcrm/ActionBoostSpinupGladiatorV94Desktop/en?casinoid=31599&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=ActionBoostSpinupGladiator_Lume_1_0_2_11&gamepath=/mgs/ActionBoostSpinupGladiator&ignoreGameSettingErrors=true&testing=true
+
+[Croatia] (V94) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/mgsshowcaseuatcrm/ActionBoostSpinupGladiatorV94/en?casinoid=31599&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=ActionBoostSpinupGladiator_Lume_1_0_2_11&gamepath=/mgs/ActionBoostSpinupGladiator&ignoreGameSettingErrors=true&testing=true
+
+[Argentina - Cordoba Province] (V94) https://mobile3.gameassists.com.ar/MobileWebServices_40_AR/casino/game/launch/mgsshowcasemit3arx/ActionBoostSpinupGladiatorV94Desktop/en?casinoid=1866&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Argentina - Cordoba Province] (V94) https://mobile3.gameassists.com.ar/MobileWebServices_40_AR/casino/game/launch/mgsshowcasemit3arx/ActionBoostSpinupGladiatorV94/en?casinoid=1866&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Portugal] (V94) https://mobile2.gameassists.pt/MobileWebServices_40_PT/casino/game/launch/quickfirerdemormpt/ActionBoostSpinupGladiatorV94Desktop/en?casinoid=31806&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Portugal] (V94) https://mobile2.gameassists.pt/MobileWebServices_40_PT/casino/game/launch/quickfirerdemormpt/ActionBoostSpinupGladiatorV94/en?casinoid=31806&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Bulgaria] (V94) http://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/BetwayBulgariaDesktop/ActionBoostSpinupGladiatorV94Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&ignoreGameSettingErrors=true&testing=true&GameVersion=ActionBoostSpinupGladiator_Lume_1_0_2_11&gamepath=/mgs/ActionBoostSpinupGladiator
+
+[Bulgaria] (V94) http://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/BetwayBulgariaMobile/ActionBoostSpinupGladiatorV94/en?logintype=fullupe&password=demo&username=demo&host=mobile&ignoreGameSettingErrors=true&testing=true&GameVersion=ActionBoostSpinupGladiator_Lume_1_0_2_11&gamepath=/mgs/ActionBoostSpinupGladiator
+
+[Argentina - Buenos Aires City] (V94) https://redirector3.valueactive.eu/Casino/Default.aspx?applicationid=4123&serverid=36628&gameid=ActionBoostSpinupGladiatorV94Desktop&playmode=demo&ul=en
+
+[Argentina - Buenos Aires City] (V94) https://redirector3.valueactive.eu/Casino/Default.aspx?applicationid=4123&serverid=36628&gameid=ActionBoostSpinupGladiatorV94&playmode=demo&ul=en
+
+[Denmark] (V94) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/mgsshowcaseioadk/ActionBoostSpinupGladiatorV94Desktop/en?casinoid=22933&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Denmark] (V94) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/mgsshowcaseioadk/ActionBoostSpinupGladiatorV94/en?casinoid=22933&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Romania] (V94) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/winmastersuatro/ActionBoostSpinupGladiatorV94Desktop/en?casinoid=33058&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Romania] (V94) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/winmastersuatro/ActionBoostSpinupGladiatorV94/en?casinoid=33058&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Ontario] (V94) https://mobile2.gameassists-ca.com/MobileWebServices_40_CAON/casino/game/launch/JackpotCity_CAON_Desktop/ActionBoostSpinupGladiatorV94Desktop/en?ispracticeplay=false&loginType=FullUPE&password=demo&username=demo&GameVersion=ActionBoostSpinupGladiator_Lume_1_0_2_11&gamepath=/mgs/ActionBoostSpinupGladiator
+
+[Ontario] (V94) https://mobile2.gameassists-ca.com/MobileWebServices_40_CAON/casino/game/launch/JackpotCity_CAON_Mobile/ActionBoostSpinupGladiatorV94/en?ispracticeplay=false&loginType=FullUPE&password=demo&username=demo&GameVersion=ActionBoostSpinupGladiator_Lume_1_0_2_11&gamepath=/mgs/ActionBoostSpinupGladiator
+
+[Malta] (V94) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/rubyfortune_desktop/ActionBoostSpinupGladiatorV94Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&ignoreGameSettingErrors=true&testing=true&GameVersion=ActionBoostSpinupGladiator_Lume_1_0_2_11&gamepath=/mgs/ActionBoostSpinupGladiator
+
+[Malta] (V94) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/rubyfortune/ActionBoostSpinupGladiatorV94/en?logintype=fullupe&password=demo&username=demo&host=mobile&ignoreGameSettingErrors=true&testing=true&GameVersion=ActionBoostSpinupGladiator_Lume_1_0_2_11&gamepath=/mgs/ActionBoostSpinupGladiator
+
+[Greece] (V94) https://mobile2.risemi.net/MobileWebServices_40/casino/game/launch/mgsshowcasemal2grc/ActionBoostSpinupGladiatorV94Desktop/en?casinoid=37036&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=ActionBoostSpinupGladiator_Lume_1_0_2_11&gamepath=/mgs/ActionBoostSpinupGladiator
+
+[Greece] (V94) https://mobile2.risemi.net/MobileWebServices_40/casino/game/launch/mgsshowcasemal2grc/ActionBoostSpinupGladiatorV94/en?casinoid=37036&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=ActionBoostSpinupGladiator_Lume_1_0_2_11&gamepath=/mgs/ActionBoostSpinupGladiator
+
+[Spain] (V94) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/betway_es_desktop/ActionBoostSpinupGladiatorV94Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&GameVersion=ActionBoostSpinupGladiator_Lume_1_0_2_11&gamepath=/mgs/ActionBoostSpinupGladiator
+
+[Spain] (V94) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/betwaySpain/ActionBoostSpinupGladiatorV94/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=ActionBoostSpinupGladiator_Lume_1_0_2_11&gamepath=/mgs/ActionBoostSpinupGladiator
+
+[Italy] (V94) https://mobile2.gameassists.it/MobileWebServices_40_IT/casino/game/launch/mgsshowcasemalit/ActionBoostSpinupGladiatorV94Desktop/en?casinoid=22905&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=ActionBoostSpinupGladiator_Lume_1_0_2_11&gamepath=/mgs/ActionBoostSpinupGladiator
+
+[Italy] (V94) https://mobile2.gameassists.it/MobileWebServices_40_IT/casino/game/launch/mgsshowcasemalit/ActionBoostSpinupGladiatorV94/en?casinoid=22905&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=ActionBoostSpinupGladiator_Lume_1_0_2_11&gamepath=/mgs/ActionBoostSpinupGladiator
+
+[Italy] (V94) https://mobile3.gameassists.com.ar/MobileWebServices_40_AR/casino/game/launch/quickcasinodemomit1arb/ActionBoostSpinupGladiatorV94Desktop/en?casinoid=37919&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&host=desktop
+
+[Italy] (V94) https://mobile3.gameassists.com.ar/MobileWebServices_40_AR/casino/game/launch/quickcasinodemomit1arb/ActionBoostSpinupGladiatorV94/en?casinoid=37919&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&host=mobile
+
+[Netherlands] (V94) https://mobile2.gameassists.nl/MobileWebServices_40_NL/casino/game/launch/totonl/ActionBoostSpinupGladiatorV94Desktop/en?casinoid=36319&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Netherlands] (V94) https://mobile2.gameassists.nl/MobileWebServices_40_NL/casino/game/launch/totonl/ActionBoostSpinupGladiatorV94/en?casinoid=36319&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Netherlands] (V94) https://mobile2.gameassists.ch/MobileWebServices_40_CH/casino/game/launch/qfdemomal2che/ActionBoostSpinupGladiatorV94Desktop/en?casinoid=33196&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=ActionBoostSpinupGladiator_Lume_1_0_2_11&gamepath=/mgs/ActionBoostSpinupGladiator&ignoreGameSettingErrors=true&testing=true
+
+[Netherlands] (V94) https://mobile2.gameassists.ch/MobileWebServices_40_CH/casino/game/launch/qfdemomal2che/ActionBoostSpinupGladiatorV94/en?casinoid=33196&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=ActionBoostSpinupGladiator_Lume_1_0_2_11&gamepath=/mgs/ActionBoostSpinupGladiator&ignoreGameSettingErrors=true&testing=true
+
+[United Kingdom] (V94) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/luxury_uk_desktop/ActionBoostSpinupGladiatorV94Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&GameVersion=ActionBoostSpinupGladiator_Lume_1_0_2_11&gamepath=/mgs/ActionBoostSpinupGladiator&ignoreGameSettingErrors=true&testing=true
+
+[United Kingdom] (V94) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/luxury/ActionBoostSpinupGladiatorV94/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=ActionBoostSpinupGladiator_Lume_1_0_2_11&gamepath=/mgs/ActionBoostSpinupGladiator&ignoreGameSettingErrors=true&testing=true
+
+[United Kingdom] (V94) https://mobile9.gameassists.co.uk/mobilewebservices_40/casino/game/launch/32red_uk_desktop/ActionBoostSpinupGladiatorV94Desktop/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=ActionBoostSpinupGladiator_Lume_1_0_2_11&gamepath=/mgs/ActionBoostSpinupGladiator&ignoreGameSettingErrors=true&testing=true
+
+[United Kingdom] (V94) https://mobile9.gameassists.co.uk/mobilewebservices_40/casino/game/launch/32red/ActionBoostSpinupGladiatorV94/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=ActionBoostSpinupGladiator_Lume_1_0_2_11&gamepath=/mgs/ActionBoostSpinupGladiator&ignoreGameSettingErrors=true&testing=true
+
+[Latvia] (V94) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/viensviensuatlv/ActionBoostSpinupGladiatorV94Desktop/en?casinoid=22613&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=ActionBoostSpinupGladiator_Lume_1_0_2_11&gamepath=/mgs/ActionBoostSpinupGladiator&ignoreGameSettingErrors=true&testing=true
+
+[Latvia] (V94) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/viensviensuatlv/ActionBoostSpinupGladiatorV94/en?casinoid=22613&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=ActionBoostSpinupGladiator_Lume_1_0_2_11&gamepath=/mgs/ActionBoostSpinupGladiator&ignoreGameSettingErrors=true&testing=true
+
+[Hungary] (V94) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/qfblockingtemplateuathum/ActionBoostSpinupGladiatorV94Desktop/en?casinoid=29422&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=ActionBoostSpinupGladiator_Lume_1_0_2_11&gamepath=/mgs/ActionBoostSpinupGladiator&ignoreGameSettingErrors=true&testing=true
+
+[Hungary] (V94) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/qfblockingtemplateuathum/ActionBoostSpinupGladiatorV94/en?casinoid=29422&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=ActionBoostSpinupGladiator_Lume_1_0_2_11&gamepath=/mgs/ActionBoostSpinupGladiator&ignoreGameSettingErrors=true&testing=true
+
+[Lithuania] (V94) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/qfblockingtemplateuatltm/ActionBoostSpinupGladiatorV94Desktop/en?casinoid=29423&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=ActionBoostSpinupGladiator_Lume_1_0_2_11&gamepath=/mgs/ActionBoostSpinupGladiator&ignoreGameSettingErrors=true&testing=true
+
+[Lithuania] (V94) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/qfblockingtemplateuatltm/ActionBoostSpinupGladiatorV94/en?casinoid=29423&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=ActionBoostSpinupGladiator_Lume_1_0_2_11&gamepath=/mgs/ActionBoostSpinupGladiator&ignoreGameSettingErrors=true&testing=true
+
+[Lithuania] (V94) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/qfblockingtemplateuatcol/ActionBoostSpinupGladiatorV94Desktop/en?casinoid=29420&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=ActionBoostSpinupGladiator_Lume_1_0_2_11&gamepath=/mgs/ActionBoostSpinupGladiator&ignoreGameSettingErrors=true&testing=true
+
+[Lithuania] (V94) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/qfblockingtemplateuatcol/ActionBoostSpinupGladiatorV94/en?casinoid=29420&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=ActionBoostSpinupGladiator_Lume_1_0_2_11&gamepath=/mgs/ActionBoostSpinupGladiator&ignoreGameSettingErrors=true&testing=true
+
+[C		zech] (V94) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/synottipuatcz/ActionBoostSpinupGladiatorV94Desktop/en?casinoid=30329&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=ActionBoostSpinupGladiator_Lume_1_0_2_11&gamepath=/mgs/ActionBoostSpinupGladiator&ignoreGameSettingErrors=true&testing=true
+
+[C		zech] (V94) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/synottipuatcz/ActionBoostSpinupGladiatorV94/en?casinoid=30329&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=ActionBoostSpinupGladiator_Lume_1_0_2_11&gamepath=/mgs/ActionBoostSpinupGladiator&ignoreGameSettingErrors=true&testing=true
+
+[Dotcom] (V94) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/rubyfortune_desktop/ActionBoostSpinupGladiatorV94Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&ignoreGameSettingErrors=true&testing=true&GameVersion=ActionBoostSpinupGladiator_Lume_1_0_2_11&gamepath=/mgs/ActionBoostSpinupGladiator
+
+[Dotcom] (V94) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/zodiac_desktop/ActionBoostSpinupGladiatorV94Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&GameVersion=ActionBoostSpinupGladiator_Lume_1_0_2_11&ignoreGameSettingErrors=true&testing=true
+
+[Dotcom] (V94) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/zodiac/ActionBoostSpinupGladiatorV94/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=ActionBoostSpinupGladiator_Lume_1_0_2_11&ignoreGameSettingErrors=true&testing=true
+
+[Peru] (V94) https://mobile32.gameassists.pe/MobileWebServices_40_PE/casino/game/launch/mgsshowcaseuatper/ActionBoostSpinupGladiatorV94Desktop/en?logintype=VanguardSessionToken&authtoken=token
+
+[Peru] (V94) https://mobile32.gameassists.pe/MobileWebServices_40_PE/casino/game/launch/mgsshowcaseuatper/ActionBoostSpinupGladiatorV94/en?logintype=VanguardSessionToken&authtoken=token
+
+[Italy] (V94) https://mobile2.gameassists.it/MobileWebServices_40_IT/casino/game/launch/mgsshowcasemalit/ActionBoostSpinupGladiatorV94Desktop/en?casinoid=22905&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=ActionBoostSpinupGladiator_Lume_1_0_2_11&gamepath=/mgs/ActionBoostSpinupGladiator
+
+[Italy] (V94) https://mobile2.gameassists.it/MobileWebServices_40_IT/casino/game/launch/mgsshowcasemalit/ActionBoostSpinupGladiatorV94/en?casinoid=22905&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=ActionBoostSpinupGladiator_Lume_1_0_2_11&gamepath=/mgs/ActionBoostSpinupGladiator
+
+[Spain] (V94) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/betway_es_desktop/ActionBoostSpinupGladiatorV94Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&GameVersion=ActionBoostSpinupGladiator_Lume_1_0_2_11&gamepath=/mgs/ActionBoostSpinupGladiator
+
+[Spain] (V94) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/betwaySpain/ActionBoostSpinupGladiatorV94/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=ActionBoostSpinupGladiator_Lume_1_0_2_11&gamepath=/mgs/ActionBoostSpinupGladiator
+

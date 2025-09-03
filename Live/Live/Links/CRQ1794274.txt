@@ -1,0 +1,50 @@
+CRQ Number: CRQ1794274
+Target URL: https://www.gametechnology.io/games/133/projects/21144/test/signoff
+Game Name: BreakDaBankAgain
+Client Name: EvrGreen
+Release Version: 227.3.10.560
+Variant Selected: V96, V94, V92
+
+Market to Variant Map:
+Dotcom -> V96, V94, V92
+Portugal -> V96, V94
+Argentina - Buenos Aires City -> V96
+Bulgaria -> V96
+Peru -> V96
+Latvia -> V96
+
+Normal CRQ Market Links:
+[Portugal] (V96) https://mobile2.gameassists.pt/MobileWebServices_40_PT/casino/game/launch/quickfirerdemormpt/BreakDaBankAgainDesktop/en?casinoid=31806&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+[Portugal] (V94) https://mobile2.gameassists.pt/MobileWebServices_40_PT/casino/game/launch/quickfirerdemormpt/BreakDaBankAgainV94Desktop/en?casinoid=31806&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Portugal] (V96) https://mobile2.gameassists.pt/MobileWebServices_40_PT/casino/game/launch/quickfirerdemormpt/BreakDaBankAgain/en?casinoid=31806&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+[Portugal] (V94) https://mobile2.gameassists.pt/MobileWebServices_40_PT/casino/game/launch/quickfirerdemormpt/BreakDaBankAgainV94/en?casinoid=31806&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Bulgaria] (V96) http://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/BetwayBulgariaDesktop/BreakDaBankAgainDesktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&ignoreGameSettingErrors=true&testing=true&GameVersion=BreakDaBankAgain_EvrGreen_227_3_10_560&gamepath=/mgs/BreakDaBankAgain
+
+[Bulgaria] (V96) http://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/BetwayBulgariaMobile/BreakDaBankAgain/en?logintype=fullupe&password=demo&username=demo&host=mobile&ignoreGameSettingErrors=true&testing=true&GameVersion=BreakDaBankAgain_EvrGreen_227_3_10_560&gamepath=/mgs/BreakDaBankAgain
+
+[Argentina - Buenos Aires City] (V96) https://redirector3.valueactive.eu/Casino/Default.aspx?applicationid=4123&serverid=36628&gameid=BreakDaBankAgainDesktop&playmode=demo&ul=en
+
+[Argentina - Buenos Aires City] (V96) https://redirector3.valueactive.eu/Casino/Default.aspx?applicationid=4123&serverid=36628&gameid=BreakDaBankAgain&playmode=demo&ul=en
+
+[Latvia] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/viensviensuatlv/BreakDaBankAgainDesktop/en?casinoid=22613&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=BreakDaBankAgain_EvrGreen_227_3_10_560&gamepath=/mgs/BreakDaBankAgain&ignoreGameSettingErrors=true&testing=true
+
+[Latvia] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/viensviensuatlv/BreakDaBankAgain/en?casinoid=22613&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=BreakDaBankAgain_EvrGreen_227_3_10_560&gamepath=/mgs/BreakDaBankAgain&ignoreGameSettingErrors=true&testing=true
+
+[Dotcom] (V96) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/rubyfortune_desktop/BreakDaBankAgainDesktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&ignoreGameSettingErrors=true&testing=true&GameVersion=BreakDaBankAgain_EvrGreen_227_3_10_560&gamepath=/mgs/BreakDaBankAgain
+[Dotcom] (V94) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/rubyfortune_desktop/BreakDaBankAgainV94Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&ignoreGameSettingErrors=true&testing=true&GameVersion=BreakDaBankAgain_EvrGreen_227_3_10_560&gamepath=/mgs/BreakDaBankAgain
+[Dotcom] (V92) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/rubyfortune_desktop/BreakDaBankAgainV92Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&ignoreGameSettingErrors=true&testing=true&GameVersion=BreakDaBankAgain_EvrGreen_227_3_10_560&gamepath=/mgs/BreakDaBankAgain
+
+[Dotcom] (V96) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/zodiac_desktop/BreakDaBankAgainDesktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&GameVersion=BreakDaBankAgain_EvrGreen_227_3_10_560&ignoreGameSettingErrors=true&testing=true
+[Dotcom] (V94) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/zodiac_desktop/BreakDaBankAgainV94Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&GameVersion=BreakDaBankAgain_EvrGreen_227_3_10_560&ignoreGameSettingErrors=true&testing=true
+[Dotcom] (V92) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/zodiac_desktop/BreakDaBankAgainV92Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&GameVersion=BreakDaBankAgain_EvrGreen_227_3_10_560&ignoreGameSettingErrors=true&testing=true
+
+[Dotcom] (V96) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/zodiac/BreakDaBankAgain/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=BreakDaBankAgain_EvrGreen_227_3_10_560&ignoreGameSettingErrors=true&testing=true
+[Dotcom] (V94) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/zodiac/BreakDaBankAgainV94/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=BreakDaBankAgain_EvrGreen_227_3_10_560&ignoreGameSettingErrors=true&testing=true
+[Dotcom] (V92) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/zodiac/BreakDaBankAgainV92/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=BreakDaBankAgain_EvrGreen_227_3_10_560&ignoreGameSettingErrors=true&testing=true
+
+[Peru] (V96) https://mobile32.gameassists.pe/MobileWebServices_40_PE/casino/game/launch/mgsshowcaseuatper/BreakDaBankAgainDesktop/en?logintype=VanguardSessionToken&authtoken=token
+
+[Peru] (V96) https://mobile32.gameassists.pe/MobileWebServices_40_PE/casino/game/launch/mgsshowcaseuatper/BreakDaBankAgain/en?logintype=VanguardSessionToken&authtoken=token
+

@@ -1,0 +1,90 @@
+CRQ Number: CRQ1796526
+Target URL: https://www.gametechnology.io/games/202/projects/21584/test/signoff
+Game Name: LuckyTwins
+Client Name: PlayNext
+Release Version: 1.7.2.366
+Variant Selected: V96
+
+Market to Variant Map:
+Alderney -> V96
+Asia -> V96
+Belgium -> V96
+Bulgaria -> V96
+Croatia -> V96
+Denmark -> V96
+Dotcom -> V96
+Germany -> V96
+Gibraltar -> V96
+Isle of Man -> V96
+Italy -> V96
+Malta -> V96
+Ontario -> V96
+Portugal -> V96
+Romania -> V96
+Sweden -> V96
+USA - Sweepstakes -> V96
+United Kingdom -> V96
+
+Normal CRQ Market Links:
+[Sweden] (V96) https://mobile2.gameassists.se/MobileWebServices_40_SE/casino/game/launch/qfdemomal2swm/LuckyTwinsDesktop/en?casinoid=33190&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=LuckyTwins_PlayNext_1_7_2_366&gamepath=/mgs/LuckyTwins&ignoreGameSettingErrors=true&testing=true
+
+[Sweden] (V96) https://mobile2.gameassists.se/MobileWebServices_40_SE/casino/game/launch/qfdemomal2swm/LuckyTwins/en?casinoid=33190&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=LuckyTwins_PlayNext_1_7_2_366&gamepath=/mgs/LuckyTwins&ignoreGameSettingErrors=true&testing=true
+
+[Belgium] (V96) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/qfdemomal2bel/LuckyTwinsDesktop/en?casinoid=33193&ispracticeplay=true&logintype=anguardSessionToken&isrgi=true&GameVersion=LuckyTwins_PlayNext_1_7_2_366&gamepath=/mgs/LuckyTwins
+
+[Belgium] (V96) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/qfdemomal2bel/LuckyTwins/en?casinoid=33193&ispracticeplay=true&logintype=anguardSessionToken&isrgi=true&GameVersion=LuckyTwins_PlayNext_1_7_2_366&gamepath=/mgs/LuckyTwins
+
+[Croatia] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/mgsshowcaseuatcrm/LuckyTwinsDesktop/en?casinoid=31599&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=LuckyTwins_PlayNext_1_7_2_366&gamepath=/mgs/LuckyTwins&ignoreGameSettingErrors=true&testing=true
+
+[Croatia] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/mgsshowcaseuatcrm/LuckyTwins/en?casinoid=31599&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=LuckyTwins_PlayNext_1_7_2_366&gamepath=/mgs/LuckyTwins&ignoreGameSettingErrors=true&testing=true
+
+[Portugal] (V96) https://mobile2.gameassists.pt/MobileWebServices_40_PT/casino/game/launch/quickfirerdemormpt/LuckyTwinsDesktop/en?casinoid=31806&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Portugal] (V96) https://mobile2.gameassists.pt/MobileWebServices_40_PT/casino/game/launch/quickfirerdemormpt/LuckyTwins/en?casinoid=31806&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Bulgaria] (V96) http://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/BetwayBulgariaDesktop/LuckyTwinsDesktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&ignoreGameSettingErrors=true&testing=true&GameVersion=LuckyTwins_PlayNext_1_7_2_366&gamepath=/mgs/LuckyTwins
+
+[Bulgaria] (V96) http://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/BetwayBulgariaMobile/LuckyTwins/en?logintype=fullupe&password=demo&username=demo&host=mobile&ignoreGameSettingErrors=true&testing=true&GameVersion=LuckyTwins_PlayNext_1_7_2_366&gamepath=/mgs/LuckyTwins
+
+[Denmark] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/mgsshowcaseioadk/LuckyTwinsDesktop/en?casinoid=22933&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Denmark] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/mgsshowcaseioadk/LuckyTwins/en?casinoid=22933&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Romania] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/winmastersuatro/LuckyTwinsDesktop/en?casinoid=33058&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Romania] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/winmastersuatro/LuckyTwins/en?casinoid=33058&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Ontario] (V96) https://mobile2.gameassists-ca.com/MobileWebServices_40_CAON/casino/game/launch/JackpotCity_CAON_Desktop/LuckyTwinsDesktop/en?ispracticeplay=false&loginType=FullUPE&password=demo&username=demo&GameVersion=LuckyTwins_PlayNext_1_7_2_366&gamepath=/mgs/LuckyTwins
+
+[Ontario] (V96) https://mobile2.gameassists-ca.com/MobileWebServices_40_CAON/casino/game/launch/JackpotCity_CAON_Mobile/LuckyTwins/en?ispracticeplay=false&loginType=FullUPE&password=demo&username=demo&GameVersion=LuckyTwins_PlayNext_1_7_2_366&gamepath=/mgs/LuckyTwins
+
+[Malta] (V96) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/rubyfortune_desktop/LuckyTwinsDesktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&ignoreGameSettingErrors=true&testing=true&GameVersion=LuckyTwins_PlayNext_1_7_2_366&gamepath=/mgs/LuckyTwins
+
+[Malta] (V96) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/rubyfortune/LuckyTwins/en?logintype=fullupe&password=demo&username=demo&host=mobile&ignoreGameSettingErrors=true&testing=true&GameVersion=LuckyTwins_PlayNext_1_7_2_366&gamepath=/mgs/LuckyTwins
+
+[Italy] (V96) https://mobile2.gameassists.it/MobileWebServices_40_IT/casino/game/launch/mgsshowcasemalit/LuckyTwinsDesktop/en?casinoid=22905&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=LuckyTwins_PlayNext_1_7_2_366&gamepath=/mgs/LuckyTwins
+
+[Italy] (V96) https://mobile2.gameassists.it/MobileWebServices_40_IT/casino/game/launch/mgsshowcasemalit/LuckyTwins/en?casinoid=22905&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=LuckyTwins_PlayNext_1_7_2_366&gamepath=/mgs/LuckyTwins
+
+[Italy] (V96) https://mobile3.gameassists.com.ar/MobileWebServices_40_AR/casino/game/launch/quickcasinodemomit1arb/LuckyTwinsDesktop/en?casinoid=37919&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&host=desktop
+
+[Italy] (V96) https://mobile3.gameassists.com.ar/MobileWebServices_40_AR/casino/game/launch/quickcasinodemomit1arb/LuckyTwins/en?casinoid=37919&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&host=mobile
+
+[United Kingdom] (V96) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/luxury_uk_desktop/LuckyTwinsDesktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&GameVersion=LuckyTwins_PlayNext_1_7_2_366&gamepath=/mgs/LuckyTwins&ignoreGameSettingErrors=true&testing=true
+
+[United Kingdom] (V96) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/luxury/LuckyTwins/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=LuckyTwins_PlayNext_1_7_2_366&gamepath=/mgs/LuckyTwins&ignoreGameSettingErrors=true&testing=true
+
+[United Kingdom] (V96) https://mobile9.gameassists.co.uk/mobilewebservices_40/casino/game/launch/32red_uk_desktop/LuckyTwinsDesktop/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=LuckyTwins_PlayNext_1_7_2_366&gamepath=/mgs/LuckyTwins&ignoreGameSettingErrors=true&testing=true
+
+[United Kingdom] (V96) https://mobile9.gameassists.co.uk/mobilewebservices_40/casino/game/launch/32red/LuckyTwins/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=LuckyTwins_PlayNext_1_7_2_366&gamepath=/mgs/LuckyTwins&ignoreGameSettingErrors=true&testing=true
+
+[Dotcom] (V96) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/rubyfortune_desktop/LuckyTwinsDesktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&ignoreGameSettingErrors=true&testing=true&GameVersion=LuckyTwins_PlayNext_1_7_2_366&gamepath=/mgs/LuckyTwins
+
+[Dotcom] (V96) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/zodiac_desktop/LuckyTwinsDesktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&GameVersion=LuckyTwins_PlayNext_1_7_2_366&ignoreGameSettingErrors=true&testing=true
+
+[Dotcom] (V96) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/zodiac/LuckyTwins/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=LuckyTwins_PlayNext_1_7_2_366&ignoreGameSettingErrors=true&testing=true
+
+[Italy] (V96) https://mobile2.gameassists.it/MobileWebServices_40_IT/casino/game/launch/mgsshowcasemalit/LuckyTwinsDesktop/en?casinoid=22905&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=LuckyTwins_PlayNext_1_7_2_366&gamepath=/mgs/LuckyTwins
+
+[Italy] (V96) https://mobile2.gameassists.it/MobileWebServices_40_IT/casino/game/launch/mgsshowcasemalit/LuckyTwins/en?casinoid=22905&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=LuckyTwins_PlayNext_1_7_2_366&gamepath=/mgs/LuckyTwins
+

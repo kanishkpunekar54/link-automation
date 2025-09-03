@@ -1,0 +1,20 @@
+CRQ Number: CRQ1792942
+Target URL: https://www.gametechnology.io/games/3493-doublebeefupthebonus/projects/19943/test/signoff
+Game Name: DoubleBeefUpTheBonus
+Client Name: Lume
+Release Version: 1.0.0.53
+Variant Selected: V96, V94, V92
+
+Market to Variant Map:
+Bulgaria -> V96
+Denmark -> V96, V94
+Dotcom -> V96, V94, V92
+Spain -> V94, V92
+Italy -> V94, V92
+
+
+
+
+
+
+

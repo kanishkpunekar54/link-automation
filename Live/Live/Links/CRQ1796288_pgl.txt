@@ -1,0 +1,124 @@
+CRQ Number: CRQ1796288
+Target URL: https://www.gametechnology.io/games/993/projects/21425/test/signoff
+Game Name: RabbitInTheHat
+Client Name: Lume
+Release Version: 0.2.1.87
+Variant Selected: V96, V94, V92
+
+Market to Variant Map:
+
+Normal CRQ Market Links:
+[Sweden] (V96) https://mobile2.gameassists.se/MobileWebServices_40_SE/casino/game/launch/qfdemomal2swm/RabbitInTheHatDesktop/en?casinoid=33190&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=RabbitInTheHat_Lume_0_2_1_87&gamepath=/mgs/RabbitInTheHat&ignoreGameSettingErrors=true&testing=true
+
+[Sweden] (V96) https://mobile2.gameassists.se/MobileWebServices_40_SE/casino/game/launch/qfdemomal2swm/RabbitInTheHat/en?casinoid=33190&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=RabbitInTheHat_Lume_0_2_1_87&gamepath=/mgs/RabbitInTheHat&ignoreGameSettingErrors=true&testing=true
+
+[Belgium] (V96) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/qfdemomal2bel/RabbitInTheHatDesktop/en?casinoid=33193&ispracticeplay=true&logintype=anguardSessionToken&isrgi=true&GameVersion=RabbitInTheHat_Lume_0_2_1_87&gamepath=/mgs/RabbitInTheHat
+
+[Belgium] (V96) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/qfdemomal2bel/RabbitInTheHat/en?casinoid=33193&ispracticeplay=true&logintype=anguardSessionToken&isrgi=true&GameVersion=RabbitInTheHat_Lume_0_2_1_87&gamepath=/mgs/RabbitInTheHat
+
+[Croatia] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/mgsshowcaseuatcrm/RabbitInTheHatDesktop/en?casinoid=31599&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=RabbitInTheHat_Lume_0_2_1_87&gamepath=/mgs/RabbitInTheHat&ignoreGameSettingErrors=true&testing=true
+
+[Croatia] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/mgsshowcaseuatcrm/RabbitInTheHat/en?casinoid=31599&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=RabbitInTheHat_Lume_0_2_1_87&gamepath=/mgs/RabbitInTheHat&ignoreGameSettingErrors=true&testing=true
+
+[Argentina - Cordoba Province] (V96) https://mobile3.gameassists.com.ar/MobileWebServices_40_AR/casino/game/launch/mgsshowcasemit3arx/RabbitInTheHatDesktop/en?casinoid=1866&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Argentina - Cordoba Province] (V96) https://mobile3.gameassists.com.ar/MobileWebServices_40_AR/casino/game/launch/mgsshowcasemit3arx/RabbitInTheHat/en?casinoid=1866&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Portugal] (V96) https://mobile2.gameassists.pt/MobileWebServices_40_PT/casino/game/launch/quickfirerdemormpt/RabbitInTheHatDesktop/en?casinoid=31806&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Portugal] (V96) https://mobile2.gameassists.pt/MobileWebServices_40_PT/casino/game/launch/quickfirerdemormpt/RabbitInTheHat/en?casinoid=31806&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Bulgaria] (V96) http://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/BetwayBulgariaDesktop/RabbitInTheHatDesktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&ignoreGameSettingErrors=true&testing=true&GameVersion=RabbitInTheHat_Lume_0_2_1_87&gamepath=/mgs/RabbitInTheHat
+
+[Bulgaria] (V96) http://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/BetwayBulgariaMobile/RabbitInTheHat/en?logintype=fullupe&password=demo&username=demo&host=mobile&ignoreGameSettingErrors=true&testing=true&GameVersion=RabbitInTheHat_Lume_0_2_1_87&gamepath=/mgs/RabbitInTheHat
+
+[Argentina - Buenos Aires City] (V96) https://redirector3.valueactive.eu/Casino/Default.aspx?applicationid=4123&serverid=36628&gameid=RabbitInTheHatDesktop&playmode=demo&ul=en
+
+[Argentina - Buenos Aires City] (V96) https://redirector3.valueactive.eu/Casino/Default.aspx?applicationid=4123&serverid=36628&gameid=RabbitInTheHat&playmode=demo&ul=en
+
+[Denmark] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/mgsshowcaseioadk/RabbitInTheHatDesktop/en?casinoid=22933&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Denmark] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/mgsshowcaseioadk/RabbitInTheHat/en?casinoid=22933&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Romania] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/winmastersuatro/RabbitInTheHatDesktop/en?casinoid=33058&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Romania] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/winmastersuatro/RabbitInTheHat/en?casinoid=33058&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Ontario] (V96) https://mobile2.gameassists-ca.com/MobileWebServices_40_CAON/casino/game/launch/JackpotCity_CAON_Desktop/RabbitInTheHatDesktop/en?ispracticeplay=false&loginType=FullUPE&password=demo&username=demo&GameVersion=RabbitInTheHat_Lume_0_2_1_87&gamepath=/mgs/RabbitInTheHat
+
+[Ontario] (V96) https://mobile2.gameassists-ca.com/MobileWebServices_40_CAON/casino/game/launch/JackpotCity_CAON_Mobile/RabbitInTheHat/en?ispracticeplay=false&loginType=FullUPE&password=demo&username=demo&GameVersion=RabbitInTheHat_Lume_0_2_1_87&gamepath=/mgs/RabbitInTheHat
+
+[Malta] (V96) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/rubyfortune_desktop/RabbitInTheHatDesktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&ignoreGameSettingErrors=true&testing=true&GameVersion=RabbitInTheHat_Lume_0_2_1_87&gamepath=/mgs/RabbitInTheHat
+
+[Malta] (V96) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/rubyfortune/RabbitInTheHat/en?logintype=fullupe&password=demo&username=demo&host=mobile&ignoreGameSettingErrors=true&testing=true&GameVersion=RabbitInTheHat_Lume_0_2_1_87&gamepath=/mgs/RabbitInTheHat
+
+[Greece] (V96) https://mobile2.risemi.net/MobileWebServices_40/casino/game/launch/mgsshowcasemal2grc/RabbitInTheHatDesktop/en?casinoid=37036&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=RabbitInTheHat_Lume_0_2_1_87&gamepath=/mgs/RabbitInTheHat
+
+[Greece] (V96) https://mobile2.risemi.net/MobileWebServices_40/casino/game/launch/mgsshowcasemal2grc/RabbitInTheHat/en?casinoid=37036&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=RabbitInTheHat_Lume_0_2_1_87&gamepath=/mgs/RabbitInTheHat
+
+[Spain] (V96) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/betway_es_desktop/RabbitInTheHatDesktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&GameVersion=RabbitInTheHat_Lume_0_2_1_87&gamepath=/mgs/RabbitInTheHat
+
+[Spain] (V96) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/betwaySpain/RabbitInTheHat/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=RabbitInTheHat_Lume_0_2_1_87&gamepath=/mgs/RabbitInTheHat
+
+[Italy] (V96) https://mobile2.gameassists.it/MobileWebServices_40_IT/casino/game/launch/mgsshowcasemalit/RabbitInTheHatDesktop/en?casinoid=22905&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=RabbitInTheHat_Lume_0_2_1_87&gamepath=/mgs/RabbitInTheHat
+
+[Italy] (V96) https://mobile2.gameassists.it/MobileWebServices_40_IT/casino/game/launch/mgsshowcasemalit/RabbitInTheHat/en?casinoid=22905&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=RabbitInTheHat_Lume_0_2_1_87&gamepath=/mgs/RabbitInTheHat
+
+[Italy] (V96) https://mobile3.gameassists.com.ar/MobileWebServices_40_AR/casino/game/launch/quickcasinodemomit1arb/RabbitInTheHatDesktop/en?casinoid=37919&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&host=desktop
+
+[Italy] (V96) https://mobile3.gameassists.com.ar/MobileWebServices_40_AR/casino/game/launch/quickcasinodemomit1arb/RabbitInTheHat/en?casinoid=37919&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&host=mobile
+
+[Netherlands] (V96) https://mobile2.gameassists.nl/MobileWebServices_40_NL/casino/game/launch/totonl/RabbitInTheHatDesktop/en?casinoid=36319&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Netherlands] (V96) https://mobile2.gameassists.nl/MobileWebServices_40_NL/casino/game/launch/totonl/RabbitInTheHat/en?casinoid=36319&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Netherlands] (V96) https://mobile2.gameassists.ch/MobileWebServices_40_CH/casino/game/launch/qfdemomal2che/RabbitInTheHatDesktop/en?casinoid=33196&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=RabbitInTheHat_Lume_0_2_1_87&gamepath=/mgs/RabbitInTheHat&ignoreGameSettingErrors=true&testing=true
+
+[Netherlands] (V96) https://mobile2.gameassists.ch/MobileWebServices_40_CH/casino/game/launch/qfdemomal2che/RabbitInTheHat/en?casinoid=33196&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=RabbitInTheHat_Lume_0_2_1_87&gamepath=/mgs/RabbitInTheHat&ignoreGameSettingErrors=true&testing=true
+
+[United Kingdom] (V96) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/luxury_uk_desktop/RabbitInTheHatDesktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&GameVersion=RabbitInTheHat_Lume_0_2_1_87&gamepath=/mgs/RabbitInTheHat&ignoreGameSettingErrors=true&testing=true
+
+[United Kingdom] (V96) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/luxury/RabbitInTheHat/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=RabbitInTheHat_Lume_0_2_1_87&gamepath=/mgs/RabbitInTheHat&ignoreGameSettingErrors=true&testing=true
+
+[United Kingdom] (V96) https://mobile9.gameassists.co.uk/mobilewebservices_40/casino/game/launch/32red_uk_desktop/RabbitInTheHatDesktop/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=RabbitInTheHat_Lume_0_2_1_87&gamepath=/mgs/RabbitInTheHat&ignoreGameSettingErrors=true&testing=true
+
+[United Kingdom] (V96) https://mobile9.gameassists.co.uk/mobilewebservices_40/casino/game/launch/32red/RabbitInTheHat/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=RabbitInTheHat_Lume_0_2_1_87&gamepath=/mgs/RabbitInTheHat&ignoreGameSettingErrors=true&testing=true
+
+[Latvia] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/viensviensuatlv/RabbitInTheHatDesktop/en?casinoid=22613&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=RabbitInTheHat_Lume_0_2_1_87&gamepath=/mgs/RabbitInTheHat&ignoreGameSettingErrors=true&testing=true
+
+[Latvia] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/viensviensuatlv/RabbitInTheHat/en?casinoid=22613&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=RabbitInTheHat_Lume_0_2_1_87&gamepath=/mgs/RabbitInTheHat&ignoreGameSettingErrors=true&testing=true
+
+[Hungary] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/qfblockingtemplateuathum/RabbitInTheHatDesktop/en?casinoid=29422&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=RabbitInTheHat_Lume_0_2_1_87&gamepath=/mgs/RabbitInTheHat&ignoreGameSettingErrors=true&testing=true
+
+[Hungary] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/qfblockingtemplateuathum/RabbitInTheHat/en?casinoid=29422&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=RabbitInTheHat_Lume_0_2_1_87&gamepath=/mgs/RabbitInTheHat&ignoreGameSettingErrors=true&testing=true
+
+[Lithuania] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/qfblockingtemplateuatltm/RabbitInTheHatDesktop/en?casinoid=29423&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=RabbitInTheHat_Lume_0_2_1_87&gamepath=/mgs/RabbitInTheHat&ignoreGameSettingErrors=true&testing=true
+
+[Lithuania] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/qfblockingtemplateuatltm/RabbitInTheHat/en?casinoid=29423&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=RabbitInTheHat_Lume_0_2_1_87&gamepath=/mgs/RabbitInTheHat&ignoreGameSettingErrors=true&testing=true
+
+[Lithuania] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/qfblockingtemplateuatcol/RabbitInTheHatDesktop/en?casinoid=29420&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=RabbitInTheHat_Lume_0_2_1_87&gamepath=/mgs/RabbitInTheHat&ignoreGameSettingErrors=true&testing=true
+
+[Lithuania] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/qfblockingtemplateuatcol/RabbitInTheHat/en?casinoid=29420&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=RabbitInTheHat_Lume_0_2_1_87&gamepath=/mgs/RabbitInTheHat&ignoreGameSettingErrors=true&testing=true
+
+[C		zech] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/synottipuatcz/RabbitInTheHatDesktop/en?casinoid=30329&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=RabbitInTheHat_Lume_0_2_1_87&gamepath=/mgs/RabbitInTheHat&ignoreGameSettingErrors=true&testing=true
+
+[C		zech] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/synottipuatcz/RabbitInTheHat/en?casinoid=30329&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=RabbitInTheHat_Lume_0_2_1_87&gamepath=/mgs/RabbitInTheHat&ignoreGameSettingErrors=true&testing=true
+
+[Dotcom] (V96) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/rubyfortune_desktop/RabbitInTheHatDesktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&ignoreGameSettingErrors=true&testing=true&GameVersion=RabbitInTheHat_Lume_0_2_1_87&gamepath=/mgs/RabbitInTheHat
+
+[Dotcom] (V96) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/zodiac_desktop/RabbitInTheHatDesktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&GameVersion=RabbitInTheHat_Lume_0_2_1_87&ignoreGameSettingErrors=true&testing=true
+
+[Dotcom] (V96) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/zodiac/RabbitInTheHat/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=RabbitInTheHat_Lume_0_2_1_87&ignoreGameSettingErrors=true&testing=true
+
+[Peru] (V96) https://mobile32.gameassists.pe/MobileWebServices_40_PE/casino/game/launch/mgsshowcaseuatper/RabbitInTheHatDesktop/en?logintype=VanguardSessionToken&authtoken=token
+
+[Peru] (V96) https://mobile32.gameassists.pe/MobileWebServices_40_PE/casino/game/launch/mgsshowcaseuatper/RabbitInTheHat/en?logintype=VanguardSessionToken&authtoken=token
+
+[Italy] (V96) https://mobile2.gameassists.it/MobileWebServices_40_IT/casino/game/launch/mgsshowcasemalit/RabbitInTheHatDesktop/en?casinoid=22905&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=RabbitInTheHat_Lume_0_2_1_87&gamepath=/mgs/RabbitInTheHat
+
+[Italy] (V96) https://mobile2.gameassists.it/MobileWebServices_40_IT/casino/game/launch/mgsshowcasemalit/RabbitInTheHat/en?casinoid=22905&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=RabbitInTheHat_Lume_0_2_1_87&gamepath=/mgs/RabbitInTheHat
+
+[Spain] (V96) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/betway_es_desktop/RabbitInTheHatDesktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&GameVersion=RabbitInTheHat_Lume_0_2_1_87&gamepath=/mgs/RabbitInTheHat
+
+[Spain] (V96) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/betwaySpain/RabbitInTheHat/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=RabbitInTheHat_Lume_0_2_1_87&gamepath=/mgs/RabbitInTheHat
+

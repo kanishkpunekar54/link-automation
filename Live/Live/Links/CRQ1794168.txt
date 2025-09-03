@@ -1,0 +1,6 @@
+CRQ Number: CRQ1794168
+Target URL: https://www.gametechnology.io/games/3493-doublebeefupthebonus/projects/19943/test/signoff
+Game Name: DoubleBeefUpTheBonus
+Client Name: Lume
+Release Version: 1.0.0.53
+Variant Selected: VV92

@@ -1,0 +1,12 @@
+CRQ Number: CRQ1791154
+Target URL: https://www.gametechnology.io/games/3214/projects/20794/test/signoff
+Game Name: PegasusCashSpree
+Client Name: Lume
+Release Version: 1.0.0.13
+Variant Selected: V96, V94, V92
+
+Market to Variant Map:
+Bulgaria -> V96
+Denmark -> V96, V94
+Sweden -> V96, V94, V92
+Romania -> V94

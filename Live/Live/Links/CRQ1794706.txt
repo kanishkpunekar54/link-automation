@@ -1,0 +1,14 @@
+CRQ Number: CRQ1794706
+Target URL: https://www.gametechnology.io/games/3604-supershowballmysterylinkwin/projects/21301/test/signoff
+Game Name: SuperShowballMysteryLinkWin
+Client Name: Cocos
+Release Version: 1.4.2.8
+Variant Selected: V96
+
+Market to Variant Map:
+Dotcom -> V96
+
+Normal CRQ Market Links:
+[Dotcom] (V96) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/rubyfortune_desktop/SuperShowballMysteryLinkWinDesktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&ignoreGameSettingErrors=true&testing=true
+[Dotcom] (V96) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/zodiac_desktop/SuperShowballMysteryLinkWinDesktop/en?logintype=fullupe&password=demo&username=demo&host=desktop 
+[Dotcom] (V96) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/zodiac/SuperShowballMysteryLinkWin/en?logintype=fullupe&password=demo&username=demo&host=mobile 

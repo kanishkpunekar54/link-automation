@@ -1,0 +1,232 @@
+CRQ Number: CRQ1784348
+Target URL: https://www.gametechnology.io/games/3726-bullsvsbears/projects/20156/test/signoff
+Game Name: BullsVsBears
+Client Name: NitroFox
+Release Version: 1.0.17.14
+Variant Selected: V99, V98, V97
+
+Market to Variant Map:
+Alderney -> V99, V98, V97
+Argentina - Buenos Aires City -> V99, V98, V97
+Argentina - Buenos Aires Province -> V99, V98, V97
+Argentina - Cordoba Province -> V99, V98, V97
+Asia -> V99, V98, V97
+Belgium -> V99, V98, V97
+Brazil -> V99, V98, V97
+Bulgaria -> V99, V98, V97
+Connecticut -> V99, V98, V97
+Croatia -> V99, V98, V97
+Dotcom -> V99, V98, V97
+Gibraltar -> V99, V98, V97
+Greece -> V99, V98, V97
+Isle of Man -> V99, V98, V97
+Italy -> V99, V98, V97
+Malta -> V99, V98, V97
+Michigan -> V99, V98, V97
+Netherlands -> V99, V98, V97
+New Jersey -> V99, V98, V97
+Ontario -> V99, V98, V97
+Pennsylvania -> V99, V98, V97
+Peru -> V99, V98, V97
+Romania -> V99, V98, V97
+Spain -> V99, V98, V97
+Switzerland -> V99, V98, V97
+United Kingdom -> V99, V98, V97
+
+Normal CRQ Market Links:
+[Sweden] No PGL link found in PGL link file
+
+[Sweden] No PGL link found in PGL link file
+
+[Belgium] (V99) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/qfdemomal2bel/BullsVsBearsDesktop/en?casinoid=33193&ispracticeplay=true&logintype=anguardSessionToken&isrgi=true&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears
+[Belgium] (V98) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/qfdemomal2bel/BullsVsBearsV98Desktop/en?casinoid=33193&ispracticeplay=true&logintype=anguardSessionToken&isrgi=true&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears
+[Belgium] (V97) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/qfdemomal2bel/BullsVsBearsV97Desktop/en?casinoid=33193&ispracticeplay=true&logintype=anguardSessionToken&isrgi=true&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears
+
+[Belgium] (V99) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/qfdemomal2bel/BullsVsBears/en?casinoid=33193&ispracticeplay=true&logintype=anguardSessionToken&isrgi=true&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears
+[Belgium] (V98) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/qfdemomal2bel/BullsVsBearsV98/en?casinoid=33193&ispracticeplay=true&logintype=anguardSessionToken&isrgi=true&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears
+[Belgium] (V97) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/qfdemomal2bel/BullsVsBearsV97/en?casinoid=33193&ispracticeplay=true&logintype=anguardSessionToken&isrgi=true&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears
+
+[Croatia] (V99) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/bseshowcaseuatcrm/BullsVsBearsDesktop/en?casinoid=31599&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears&ignoreGameSettingErrors=true&testing=true
+[Croatia] (V98) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/bseshowcaseuatcrm/BullsVsBearsV98Desktop/en?casinoid=31599&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears&ignoreGameSettingErrors=true&testing=true
+[Croatia] (V97) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/bseshowcaseuatcrm/BullsVsBearsV97Desktop/en?casinoid=31599&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears&ignoreGameSettingErrors=true&testing=true
+
+[Croatia] (V99) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/bseshowcaseuatcrm/BullsVsBears/en?casinoid=31599&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears&ignoreGameSettingErrors=true&testing=true
+[Croatia] (V98) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/bseshowcaseuatcrm/BullsVsBearsV98/en?casinoid=31599&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears&ignoreGameSettingErrors=true&testing=true
+[Croatia] (V97) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/bseshowcaseuatcrm/BullsVsBearsV97/en?casinoid=31599&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears&ignoreGameSettingErrors=true&testing=true
+
+[Argentina - Cordoba Province] (V99) https://mobile3.gameassists.com.ar/MobileWebServices_40_AR/casino/game/launch/bseshowcasemit3arx/BullsVsBearsDesktop/en?casinoid=1866&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+[Argentina - Cordoba Province] (V98) https://mobile3.gameassists.com.ar/MobileWebServices_40_AR/casino/game/launch/bseshowcasemit3arx/BullsVsBearsV98Desktop/en?casinoid=1866&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+[Argentina - Cordoba Province] (V97) https://mobile3.gameassists.com.ar/MobileWebServices_40_AR/casino/game/launch/bseshowcasemit3arx/BullsVsBearsV97Desktop/en?casinoid=1866&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Argentina - Cordoba Province] (V99) https://mobile3.gameassists.com.ar/MobileWebServices_40_AR/casino/game/launch/bseshowcasemit3arx/BullsVsBears/en?casinoid=1866&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+[Argentina - Cordoba Province] (V98) https://mobile3.gameassists.com.ar/MobileWebServices_40_AR/casino/game/launch/bseshowcasemit3arx/BullsVsBearsV98/en?casinoid=1866&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+[Argentina - Cordoba Province] (V97) https://mobile3.gameassists.com.ar/MobileWebServices_40_AR/casino/game/launch/bseshowcasemit3arx/BullsVsBearsV97/en?casinoid=1866&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Portugal] No PGL link found in PGL link file
+
+[Portugal] No PGL link found in PGL link file
+
+[Bulgaria] (V99) http://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/BetwayBulgariaDesktop/BullsVsBearsDesktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&ignoreGameSettingErrors=true&testing=true&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears
+[Bulgaria] (V98) http://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/BetwayBulgariaDesktop/BullsVsBearsV98Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&ignoreGameSettingErrors=true&testing=true&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears
+[Bulgaria] (V97) http://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/BetwayBulgariaDesktop/BullsVsBearsV97Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&ignoreGameSettingErrors=true&testing=true&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears
+
+[Bulgaria] (V99) http://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/BetwayBulgariaMobile/BullsVsBears/en?logintype=fullupe&password=demo&username=demo&host=mobile&ignoreGameSettingErrors=true&testing=true&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears
+[Bulgaria] (V98) http://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/BetwayBulgariaMobile/BullsVsBearsV98/en?logintype=fullupe&password=demo&username=demo&host=mobile&ignoreGameSettingErrors=true&testing=true&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears
+[Bulgaria] (V97) http://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/BetwayBulgariaMobile/BullsVsBearsV97/en?logintype=fullupe&password=demo&username=demo&host=mobile&ignoreGameSettingErrors=true&testing=true&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears
+
+[Argentina - Buenos Aires City] (V99) https://redirector3.valueactive.eu/Casino/Default.aspx?applicationid=4123&serverid=36628&gameid=BullsVsBearsV99Desktop&playmode=demo&ul=en
+[Argentina - Buenos Aires City] (V98) https://redirector3.valueactive.eu/Casino/Default.aspx?applicationid=4123&serverid=36628&gameid=BullsVsBearsV98Desktop&playmode=demo&ul=en
+[Argentina - Buenos Aires City] (V97) https://redirector3.valueactive.eu/Casino/Default.aspx?applicationid=4123&serverid=36628&gameid=BullsVsBearsV97Desktop&playmode=demo&ul=en
+
+[Argentina - Buenos Aires City] (V99) https://redirector3.valueactive.eu/Casino/Default.aspx?applicationid=4123&serverid=36628&gameid=BullsVsBearsV99&playmode=demo&ul=en
+[Argentina - Buenos Aires City] (V98) https://redirector3.valueactive.eu/Casino/Default.aspx?applicationid=4123&serverid=36628&gameid=BullsVsBearsV98&playmode=demo&ul=en
+[Argentina - Buenos Aires City] (V97) https://redirector3.valueactive.eu/Casino/Default.aspx?applicationid=4123&serverid=36628&gameid=BullsVsBearsV97&playmode=demo&ul=en
+
+[Denmark] No PGL link found in PGL link file
+
+[Denmark] No PGL link found in PGL link file
+
+[Romania] (V99) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/winmastersuatro/BullsVsBearsDesktop/en?casinoid=33058&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+[Romania] (V98) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/winmastersuatro/BullsVsBearsV98Desktop/en?casinoid=33058&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+[Romania] (V97) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/winmastersuatro/BullsVsBearsV97Desktop/en?casinoid=33058&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Romania] (V99) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/winmastersuatro/BullsVsBears/en?casinoid=33058&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+[Romania] (V98) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/winmastersuatro/BullsVsBearsV98/en?casinoid=33058&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+[Romania] (V97) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/winmastersuatro/BullsVsBearsV97/en?casinoid=33058&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Ontario] (V99) https://mobile2.gameassists-ca.com/MobileWebServices_40_CAON/casino/game/launch/JackpotCity_CAON_Desktop/BullsVsBearsDesktop/en?ispracticeplay=false&loginType=FullUPE&password=demo&username=demo&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears
+[Ontario] (V98) https://mobile2.gameassists-ca.com/MobileWebServices_40_CAON/casino/game/launch/JackpotCity_CAON_Desktop/BullsVsBearsV98Desktop/en?ispracticeplay=false&loginType=FullUPE&password=demo&username=demo&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears
+[Ontario] (V97) https://mobile2.gameassists-ca.com/MobileWebServices_40_CAON/casino/game/launch/JackpotCity_CAON_Desktop/BullsVsBearsV97Desktop/en?ispracticeplay=false&loginType=FullUPE&password=demo&username=demo&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears
+
+[Ontario] (V99) https://mobile2.gameassists-ca.com/MobileWebServices_40_CAON/casino/game/launch/JackpotCity_CAON_Mobile/BullsVsBears/en?ispracticeplay=false&loginType=FullUPE&password=demo&username=demo&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears
+[Ontario] (V98) https://mobile2.gameassists-ca.com/MobileWebServices_40_CAON/casino/game/launch/JackpotCity_CAON_Mobile/BullsVsBearsV98/en?ispracticeplay=false&loginType=FullUPE&password=demo&username=demo&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears
+[Ontario] (V97) https://mobile2.gameassists-ca.com/MobileWebServices_40_CAON/casino/game/launch/JackpotCity_CAON_Mobile/BullsVsBearsV97/en?ispracticeplay=false&loginType=FullUPE&password=demo&username=demo&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears
+
+[Malta] (V99) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/rubyfortune_desktop/BullsVsBearsDesktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&ignoreGameSettingErrors=true&testing=true&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears
+[Malta] (V98) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/rubyfortune_desktop/BullsVsBearsV98Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&ignoreGameSettingErrors=true&testing=true&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears
+[Malta] (V97) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/rubyfortune_desktop/BullsVsBearsV97Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&ignoreGameSettingErrors=true&testing=true&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears
+
+[Malta] (V99) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/rubyfortune/BullsVsBears/en?logintype=fullupe&password=demo&username=demo&host=mobile&ignoreGameSettingErrors=true&testing=true&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears
+[Malta] (V98) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/rubyfortune/BullsVsBearsV98/en?logintype=fullupe&password=demo&username=demo&host=mobile&ignoreGameSettingErrors=true&testing=true&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears
+[Malta] (V97) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/rubyfortune/BullsVsBearsV97/en?logintype=fullupe&password=demo&username=demo&host=mobile&ignoreGameSettingErrors=true&testing=true&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears
+
+[Greece] (V99) https://mobile2.risemi.net/MobileWebServices_40/casino/game/launch/bseshowcasemal2grc/BullsVsBearsDesktop/en?casinoid=37036&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears
+[Greece] (V98) https://mobile2.risemi.net/MobileWebServices_40/casino/game/launch/bseshowcasemal2grc/BullsVsBearsV98Desktop/en?casinoid=37036&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears
+[Greece] (V97) https://mobile2.risemi.net/MobileWebServices_40/casino/game/launch/bseshowcasemal2grc/BullsVsBearsV97Desktop/en?casinoid=37036&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears
+
+[Greece] (V99) https://mobile2.risemi.net/MobileWebServices_40/casino/game/launch/bseshowcasemal2grc/BullsVsBears/en?casinoid=37036&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears
+[Greece] (V98) https://mobile2.risemi.net/MobileWebServices_40/casino/game/launch/bseshowcasemal2grc/BullsVsBearsV98/en?casinoid=37036&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears
+[Greece] (V97) https://mobile2.risemi.net/MobileWebServices_40/casino/game/launch/bseshowcasemal2grc/BullsVsBearsV97/en?casinoid=37036&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears
+
+[Spain] (V99) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/betway_es_desktop/BullsVsBearsDesktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears
+[Spain] (V98) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/betway_es_desktop/BullsVsBearsV98Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears
+[Spain] (V97) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/betway_es_desktop/BullsVsBearsV97Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears
+
+[Spain] (V99) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/betwaySpain/BullsVsBears/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears
+[Spain] (V98) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/betwaySpain/BullsVsBearsV98/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears
+[Spain] (V97) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/betwaySpain/BullsVsBearsV97/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears
+
+[Italy] (V99) https://mobile2.gameassists.it/MobileWebServices_40_IT/casino/game/launch/bseshowcasemalit/BullsVsBearsDesktop/en?casinoid=22905&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears
+[Italy] (V98) https://mobile2.gameassists.it/MobileWebServices_40_IT/casino/game/launch/bseshowcasemalit/BullsVsBearsV98Desktop/en?casinoid=22905&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears
+[Italy] (V97) https://mobile2.gameassists.it/MobileWebServices_40_IT/casino/game/launch/bseshowcasemalit/BullsVsBearsV97Desktop/en?casinoid=22905&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears
+
+[Italy] (V99) https://mobile2.gameassists.it/MobileWebServices_40_IT/casino/game/launch/bseshowcasemalit/BullsVsBears/en?casinoid=22905&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears
+[Italy] (V98) https://mobile2.gameassists.it/MobileWebServices_40_IT/casino/game/launch/bseshowcasemalit/BullsVsBearsV98/en?casinoid=22905&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears
+[Italy] (V97) https://mobile2.gameassists.it/MobileWebServices_40_IT/casino/game/launch/bseshowcasemalit/BullsVsBearsV97/en?casinoid=22905&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears
+
+[Italy] (V99) https://mobile3.gameassists.com.ar/MobileWebServices_40_AR/casino/game/launch/quickcasinodemomit1arb/BullsVsBearsDesktop/en?casinoid=37919&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&host=desktop
+[Italy] (V98) https://mobile3.gameassists.com.ar/MobileWebServices_40_AR/casino/game/launch/quickcasinodemomit1arb/BullsVsBearsV98Desktop/en?casinoid=37919&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&host=desktop
+[Italy] (V97) https://mobile3.gameassists.com.ar/MobileWebServices_40_AR/casino/game/launch/quickcasinodemomit1arb/BullsVsBearsV97Desktop/en?casinoid=37919&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&host=desktop
+
+[Italy] (V99) https://mobile3.gameassists.com.ar/MobileWebServices_40_AR/casino/game/launch/quickcasinodemomit1arb/BullsVsBears/en?casinoid=37919&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&host=mobile
+[Italy] (V98) https://mobile3.gameassists.com.ar/MobileWebServices_40_AR/casino/game/launch/quickcasinodemomit1arb/BullsVsBearsV98/en?casinoid=37919&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&host=mobile
+[Italy] (V97) https://mobile3.gameassists.com.ar/MobileWebServices_40_AR/casino/game/launch/quickcasinodemomit1arb/BullsVsBearsV97/en?casinoid=37919&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&host=mobile
+
+[Netherlands] (V99) https://mobile2.gameassists.nl/MobileWebServices_40_NL/casino/game/launch/totonl/BullsVsBearsDesktop/en?casinoid=36319&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+[Netherlands] (V98) https://mobile2.gameassists.nl/MobileWebServices_40_NL/casino/game/launch/totonl/BullsVsBearsV98Desktop/en?casinoid=36319&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+[Netherlands] (V97) https://mobile2.gameassists.nl/MobileWebServices_40_NL/casino/game/launch/totonl/BullsVsBearsV97Desktop/en?casinoid=36319&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Netherlands] (V99) https://mobile2.gameassists.nl/MobileWebServices_40_NL/casino/game/launch/totonl/BullsVsBears/en?casinoid=36319&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+[Netherlands] (V98) https://mobile2.gameassists.nl/MobileWebServices_40_NL/casino/game/launch/totonl/BullsVsBearsV98/en?casinoid=36319&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+[Netherlands] (V97) https://mobile2.gameassists.nl/MobileWebServices_40_NL/casino/game/launch/totonl/BullsVsBearsV97/en?casinoid=36319&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Netherlands] (V99) https://mobile2.gameassists.ch/MobileWebServices_40_CH/casino/game/launch/qfdemomal2che/BullsVsBearsDesktop/en?casinoid=33196&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears&ignoreGameSettingErrors=true&testing=true
+[Netherlands] (V98) https://mobile2.gameassists.ch/MobileWebServices_40_CH/casino/game/launch/qfdemomal2che/BullsVsBearsV98Desktop/en?casinoid=33196&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears&ignoreGameSettingErrors=true&testing=true
+[Netherlands] (V97) https://mobile2.gameassists.ch/MobileWebServices_40_CH/casino/game/launch/qfdemomal2che/BullsVsBearsV97Desktop/en?casinoid=33196&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears&ignoreGameSettingErrors=true&testing=true
+
+[Netherlands] (V99) https://mobile2.gameassists.ch/MobileWebServices_40_CH/casino/game/launch/qfdemomal2che/BullsVsBears/en?casinoid=33196&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears&ignoreGameSettingErrors=true&testing=true
+[Netherlands] (V98) https://mobile2.gameassists.ch/MobileWebServices_40_CH/casino/game/launch/qfdemomal2che/BullsVsBearsV98/en?casinoid=33196&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears&ignoreGameSettingErrors=true&testing=true
+[Netherlands] (V97) https://mobile2.gameassists.ch/MobileWebServices_40_CH/casino/game/launch/qfdemomal2che/BullsVsBearsV97/en?casinoid=33196&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears&ignoreGameSettingErrors=true&testing=true
+
+[United Kingdom] (V99) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/luxury_uk_desktop/BullsVsBearsDesktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears&ignoreGameSettingErrors=true&testing=true
+[United Kingdom] (V98) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/luxury_uk_desktop/BullsVsBearsV98Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears&ignoreGameSettingErrors=true&testing=true
+[United Kingdom] (V97) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/luxury_uk_desktop/BullsVsBearsV97Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears&ignoreGameSettingErrors=true&testing=true
+
+[United Kingdom] (V99) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/luxury/BullsVsBears/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears&ignoreGameSettingErrors=true&testing=true
+[United Kingdom] (V98) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/luxury/BullsVsBearsV98/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears&ignoreGameSettingErrors=true&testing=true
+[United Kingdom] (V97) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/luxury/BullsVsBearsV97/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears&ignoreGameSettingErrors=true&testing=true
+
+[United Kingdom] (V99) https://mobile9.gameassists.co.uk/mobilewebservices_40/casino/game/launch/32red_uk_desktop/BullsVsBearsDesktop/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears&ignoreGameSettingErrors=true&testing=true
+[United Kingdom] (V98) https://mobile9.gameassists.co.uk/mobilewebservices_40/casino/game/launch/32red_uk_desktop/BullsVsBearsV98Desktop/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears&ignoreGameSettingErrors=true&testing=true
+[United Kingdom] (V97) https://mobile9.gameassists.co.uk/mobilewebservices_40/casino/game/launch/32red_uk_desktop/BullsVsBearsV97Desktop/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears&ignoreGameSettingErrors=true&testing=true
+
+[United Kingdom] (V99) https://mobile9.gameassists.co.uk/mobilewebservices_40/casino/game/launch/32red/BullsVsBears/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears&ignoreGameSettingErrors=true&testing=true
+[United Kingdom] (V98) https://mobile9.gameassists.co.uk/mobilewebservices_40/casino/game/launch/32red/BullsVsBearsV98/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears&ignoreGameSettingErrors=true&testing=true
+[United Kingdom] (V97) https://mobile9.gameassists.co.uk/mobilewebservices_40/casino/game/launch/32red/BullsVsBearsV97/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears&ignoreGameSettingErrors=true&testing=true
+
+[Latvia] No PGL link found in PGL link file
+
+[Latvia] No PGL link found in PGL link file
+
+[Hungary] No PGL link found in PGL link file
+
+[Hungary] No PGL link found in PGL link file
+
+[Lithuania] No PGL link found in PGL link file
+
+[Lithuania] No PGL link found in PGL link file
+
+[Lithuania] No PGL link found in PGL link file
+
+[Lithuania] No PGL link found in PGL link file
+
+[Czech] No PGL link found in PGL link file
+
+[Czech] No PGL link found in PGL link file
+
+[Dotcom] (V99) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/rubyfortune_desktop/BullsVsBearsDesktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&ignoreGameSettingErrors=true&testing=true&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears
+[Dotcom] (V98) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/rubyfortune_desktop/BullsVsBearsV98Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&ignoreGameSettingErrors=true&testing=true&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears
+[Dotcom] (V97) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/rubyfortune_desktop/BullsVsBearsV97Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&ignoreGameSettingErrors=true&testing=true&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears
+
+[Dotcom] (V99) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/zodiac_desktop/BullsVsBearsDesktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&GameVersion=BullsVsBears_NitroFox_1_0_17_14&ignoreGameSettingErrors=true&testing=true
+[Dotcom] (V98) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/zodiac_desktop/BullsVsBearsV98Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&GameVersion=BullsVsBears_NitroFox_1_0_17_14&ignoreGameSettingErrors=true&testing=true
+[Dotcom] (V97) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/zodiac_desktop/BullsVsBearsV97Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&GameVersion=BullsVsBears_NitroFox_1_0_17_14&ignoreGameSettingErrors=true&testing=true
+
+[Dotcom] (V99) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/zodiac/BullsVsBears/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=BullsVsBears_NitroFox_1_0_17_14&ignoreGameSettingErrors=true&testing=true
+[Dotcom] (V98) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/zodiac/BullsVsBearsV98/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=BullsVsBears_NitroFox_1_0_17_14&ignoreGameSettingErrors=true&testing=true
+[Dotcom] (V97) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/zodiac/BullsVsBearsV97/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=BullsVsBears_NitroFox_1_0_17_14&ignoreGameSettingErrors=true&testing=true
+
+[Peru] (V99) https://mobile32.gameassists.pe/MobileWebServices_40_PE/casino/game/launch/bseshowcaseuatper/BullsVsBearsDesktop/en?logintype=VanguardSessionToken&authtoken=token
+[Peru] (V98) https://mobile32.gameassists.pe/MobileWebServices_40_PE/casino/game/launch/bseshowcaseuatper/BullsVsBearsV98Desktop/en?logintype=VanguardSessionToken&authtoken=token
+[Peru] (V97) https://mobile32.gameassists.pe/MobileWebServices_40_PE/casino/game/launch/bseshowcaseuatper/BullsVsBearsV97Desktop/en?logintype=VanguardSessionToken&authtoken=token
+
+[Peru] (V99) https://mobile32.gameassists.pe/MobileWebServices_40_PE/casino/game/launch/bseshowcaseuatper/BullsVsBears/en?logintype=VanguardSessionToken&authtoken=token
+[Peru] (V98) https://mobile32.gameassists.pe/MobileWebServices_40_PE/casino/game/launch/bseshowcaseuatper/BullsVsBearsV98/en?logintype=VanguardSessionToken&authtoken=token
+[Peru] (V97) https://mobile32.gameassists.pe/MobileWebServices_40_PE/casino/game/launch/bseshowcaseuatper/BullsVsBearsV97/en?logintype=VanguardSessionToken&authtoken=token
+
+[Italy] (V99) https://mobile2.gameassists.it/MobileWebServices_40_IT/casino/game/launch/bseshowcasemalit/BullsVsBearsDesktop/en?casinoid=22905&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears
+[Italy] (V98) https://mobile2.gameassists.it/MobileWebServices_40_IT/casino/game/launch/bseshowcasemalit/BullsVsBearsV98Desktop/en?casinoid=22905&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears
+[Italy] (V97) https://mobile2.gameassists.it/MobileWebServices_40_IT/casino/game/launch/bseshowcasemalit/BullsVsBearsV97Desktop/en?casinoid=22905&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears
+
+[Italy] (V99) https://mobile2.gameassists.it/MobileWebServices_40_IT/casino/game/launch/bseshowcasemalit/BullsVsBears/en?casinoid=22905&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears
+[Italy] (V98) https://mobile2.gameassists.it/MobileWebServices_40_IT/casino/game/launch/bseshowcasemalit/BullsVsBearsV98/en?casinoid=22905&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears
+[Italy] (V97) https://mobile2.gameassists.it/MobileWebServices_40_IT/casino/game/launch/bseshowcasemalit/BullsVsBearsV97/en?casinoid=22905&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears
+
+[Spain] (V99) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/betway_es_desktop/BullsVsBearsDesktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears
+[Spain] (V98) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/betway_es_desktop/BullsVsBearsV98Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears
+[Spain] (V97) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/betway_es_desktop/BullsVsBearsV97Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears
+
+[Spain] (V99) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/betwaySpain/BullsVsBears/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears
+[Spain] (V98) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/betwaySpain/BullsVsBearsV98/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears
+[Spain] (V97) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/betwaySpain/BullsVsBearsV97/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=BullsVsBears_NitroFox_1_0_17_14&gamepath=/bse/BullsVsBears
+

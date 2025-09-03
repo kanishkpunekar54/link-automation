@@ -1,0 +1,33 @@
+CRQ Number: CRQ1794149
+Target URL: https://www.gametechnology.io/games/3885-zeushyperframes/projects/21236/test/signoff
+Game Name: ZeusHyperFrames
+Client Name: SnowbornGames
+Release Version: 1.0.2.12
+Variant Selected: V96, V94, V92
+
+Market to Variant Map:
+Belgium -> V96, V94, V92
+Sweden -> V96, V94, V92
+Denmark -> V96, V94
+Spain -> V94, V92
+Romania -> V94
+
+Normal CRQ Market Links:
+[Sweden] (V96) https://mobile2.gameassists.se/MobileWebServices_40_SE/casino/game/launch/qfdemomal2swm/ZeusHyperFramesDesktop/en?casinoid=33190&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=gamename_SnowbornGames_1_0_2_12&GamePath=/mgs/gamename&ignoreGameSettingErrors=true&testing=true
+[Sweden] (V94) https://mobile2.gameassists.se/MobileWebServices_40_SE/casino/game/launch/qfdemomal2swm/ZeusHyperFramesV94Desktop/en?casinoid=33190&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=gamename_SnowbornGames_1_0_2_12&GamePath=/mgs/gamename&ignoreGameSettingErrors=true&testing=true
+[Sweden] (V92) https://mobile2.gameassists.se/MobileWebServices_40_SE/casino/game/launch/qfdemomal2swm/ZeusHyperFramesV92Desktop/en?casinoid=33190&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=gamename_SnowbornGames_1_0_2_12&GamePath=/mgs/gamename&ignoreGameSettingErrors=true&testing=true
+[Sweden] (V96) https://mobile2.gameassists.se/MobileWebServices_40_SE/casino/game/launch/qfdemomal2swm/ZeusHyperFrames/en?casinoid=33190&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=gamename_SnowbornGames_1_0_2_12&GamePath=/mgs/gamename&ignoreGameSettingErrors=true&testing=true
+[Sweden] (V94) https://mobile2.gameassists.se/MobileWebServices_40_SE/casino/game/launch/qfdemomal2swm/ZeusHyperFramesV94/en?casinoid=33190&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=gamename_SnowbornGames_1_0_2_12&GamePath=/mgs/gamename&ignoreGameSettingErrors=true&testing=true
+[Sweden] (V92) https://mobile2.gameassists.se/MobileWebServices_40_SE/casino/game/launch/qfdemomal2swm/ZeusHyperFramesV92/en?casinoid=33190&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=gamename_SnowbornGames_1_0_2_12&GamePath=/mgs/gamename&ignoreGameSettingErrors=true&testing=true
+[Belgium] (V96) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/qfdemomal2bel/ZeusHyperFrames/en?casinoid=33193&ispracticeplay=true&logintype=anguardSessionToken&isrgi=true&Gameversion=ZeusHyperFrames_SnowbornGames_1_0_2_12&gamepath=/mgs/gamename
+[Belgium] (V94) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/qfdemomal2bel/ZeusHyperFramesV94/en?casinoid=33193&ispracticeplay=true&logintype=anguardSessionToken&isrgi=true&Gameversion=ZeusHyperFrames_SnowbornGames_1_0_2_12&gamepath=/mgs/gamename
+[Belgium] (V92) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/qfdemomal2bel/ZeusHyperFramesV92/en?casinoid=33193&ispracticeplay=true&logintype=anguardSessionToken&isrgi=true&Gameversion=ZeusHyperFrames_SnowbornGames_1_0_2_12&gamepath=/mgs/gamename
+[Belgium] (V96) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/qfdemomal2bel/ZeusHyperFramesDesktop/en?casinoid=33193&ispracticeplay=true&logintype=anguardSessionToken&isrgi=true&Gameversion=ZeusHyperFrames_SnowbornGames_1_0_2_12&gamepath=/mgs/gamename
+[Belgium] (V94) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/qfdemomal2bel/ZeusHyperFramesV94Desktop/en?casinoid=33193&ispracticeplay=true&logintype=anguardSessionToken&isrgi=true&Gameversion=ZeusHyperFrames_SnowbornGames_1_0_2_12&gamepath=/mgs/gamename
+[Belgium] (V92) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/qfdemomal2bel/ZeusHyperFramesV92Desktop/en?casinoid=33193&ispracticeplay=true&logintype=anguardSessionToken&isrgi=true&Gameversion=ZeusHyperFrames_SnowbornGames_1_0_2_12&gamepath=/mgs/gamename
+[Denmark] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/mgsshowcaseioadk/ZeusHyperFramesDesktop/en?casinoid=22933&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+[Denmark] (V94) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/mgsshowcaseioadk/ZeusHyperFramesV94Desktop/en?casinoid=22933&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+[Denmark] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/mgsshowcaseioadk/ZeusHyperFrames/en?casinoid=22933&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+[Denmark] (V94) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/mgsshowcaseioadk/ZeusHyperFramesV94/en?casinoid=22933&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+[Romania] (V94) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/winmastersuatro/ZeusHyperFramesV94Desktop/en?casinoid=33058&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+[Romania] (V94) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/winmastersuatro/ZeusHyperFramesV94/en?casinoid=33058&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true

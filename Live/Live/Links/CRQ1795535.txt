@@ -1,0 +1,73 @@
+CRQ Number: CRQ1795535
+Target URL: https://www.gametechnology.io/games/3815/projects/21407/test/signoff
+Game Name: AmazingLinkCluckinRiches
+Client Name: Lume
+Release Version: 1.0.0.15
+Variant Selected: V96, V94
+
+Market to Variant Map:
+Alderney -> V94
+Argentina - Buenos Aires City -> V94
+Argentina - Buenos Aires Province -> V94
+Argentina - Cordoba Province -> V94
+Belgium -> V94
+Croatia -> V94
+Denmark -> V94
+Dotcom -> V94
+Gibraltar -> V94
+Isle of Man -> V94
+Malta -> V94
+Netherlands -> V94
+Ontario -> V94
+Romania -> V94
+Spain -> V94
+Sweden -> V94
+United Kingdom -> V94
+
+Normal CRQ Market Links:
+Alderney: No PGL link found in PGL link file
+[Argentina - Buenos Aires City] (V94) https://redirector3.valueactive.eu/Casino/Default.aspx?applicationid=4123&serverid=36628&gameid=AmazingLinkCluckinRichesV94Desktop&playmode=demo&ul=en
+[Argentina - Buenos Aires City] (V94) https://redirector3.valueactive.eu/Casino/Default.aspx?applicationid=4123&serverid=36628&gameid=AmazingLinkCluckinRichesV94&playmode=demo&ul=en
+
+Argentina - Buenos Aires Province: No PGL link found in PGL link file
+[Argentina - Cordoba Province] (V94) https://mobile3.gameassists.com.ar/MobileWebServices_40_AR/casino/game/launch/mgsshowcasemit3arx/AmazingLinkCluckinRichesV94Desktop/en?casinoid=1866&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+[Argentina - Cordoba Province] (V94) https://mobile3.gameassists.com.ar/MobileWebServices_40_AR/casino/game/launch/mgsshowcasemit3arx/AmazingLinkCluckinRichesV94/en?casinoid=1866&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Belgium] (V94) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/qfdemomal2bel/AmazingLinkCluckinRichesV94Desktop/en?casinoid=33193&ispracticeplay=true&logintype=anguardSessionToken&isrgi=true&GameVersion=AmazingLinkCluckinRiches_Lume_1_0_0_15&gamepath=/mgs/AmazingLinkCluckinRiches
+[Belgium] (V94) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/qfdemomal2bel/AmazingLinkCluckinRichesV94/en?casinoid=33193&ispracticeplay=true&logintype=anguardSessionToken&isrgi=true&GameVersion=AmazingLinkCluckinRiches_Lume_1_0_0_15&gamepath=/mgs/AmazingLinkCluckinRiches
+
+[Croatia] (V94) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/mgsshowcaseuatcrm/AmazingLinkCluckinRichesV94Desktop/en?casinoid=31599&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=AmazingLinkCluckinRiches_Lume_1_0_0_15&gamepath=/mgs/AmazingLinkCluckinRiches&ignoreGameSettingErrors=true&testing=true
+[Croatia] (V94) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/mgsshowcaseuatcrm/AmazingLinkCluckinRichesV94/en?casinoid=31599&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=AmazingLinkCluckinRiches_Lume_1_0_0_15&gamepath=/mgs/AmazingLinkCluckinRiches&ignoreGameSettingErrors=true&testing=true
+
+[Denmark] (V94) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/mgsshowcaseioadk/AmazingLinkCluckinRichesV94Desktop/en?casinoid=22933&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+[Denmark] (V94) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/mgsshowcaseioadk/AmazingLinkCluckinRichesV94/en?casinoid=22933&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Dotcom] (V94) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/rubyfortune_desktop/AmazingLinkCluckinRichesV94Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&ignoreGameSettingErrors=true&testing=true&GameVersion=AmazingLinkCluckinRiches_Lume_1_0_0_15&gamepath=/mgs/AmazingLinkCluckinRiches
+[Dotcom] (V94) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/zodiac_desktop/AmazingLinkCluckinRichesV94Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&GameVersion=AmazingLinkCluckinRiches_Lume_1_0_0_15&ignoreGameSettingErrors=true&testing=true
+[Dotcom] (V94) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/zodiac/AmazingLinkCluckinRichesV94/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=AmazingLinkCluckinRiches_Lume_1_0_0_15&ignoreGameSettingErrors=true&testing=true
+
+Gibraltar: No PGL link found in PGL link file
+Isle of Man: No PGL link found in PGL link file
+[Malta] (V94) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/rubyfortune_desktop/AmazingLinkCluckinRichesV94Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&ignoreGameSettingErrors=true&testing=true&GameVersion=AmazingLinkCluckinRiches_Lume_1_0_0_15&gamepath=/mgs/AmazingLinkCluckinRiches
+[Malta] (V94) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/rubyfortune/AmazingLinkCluckinRichesV94/en?logintype=fullupe&password=demo&username=demo&host=mobile&ignoreGameSettingErrors=true&testing=true&GameVersion=AmazingLinkCluckinRiches_Lume_1_0_0_15&gamepath=/mgs/AmazingLinkCluckinRiches
+
+[Netherlands] (V94) https://mobile2.gameassists.nl/MobileWebServices_40_NL/casino/game/launch/totonl/AmazingLinkCluckinRichesV94Desktop/en?casinoid=36319&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+[Netherlands] (V94) https://mobile2.gameassists.nl/MobileWebServices_40_NL/casino/game/launch/totonl/AmazingLinkCluckinRichesV94/en?casinoid=36319&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+[Netherlands] (V94) https://mobile2.gameassists.ch/MobileWebServices_40_CH/casino/game/launch/qfdemomal2che/AmazingLinkCluckinRichesV94Desktop/en?casinoid=33196&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=AmazingLinkCluckinRiches_Lume_1_0_0_15&gamepath=/mgs/AmazingLinkCluckinRiches&ignoreGameSettingErrors=true&testing=true
+[Netherlands] (V94) https://mobile2.gameassists.ch/MobileWebServices_40_CH/casino/game/launch/qfdemomal2che/AmazingLinkCluckinRichesV94/en?casinoid=33196&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=AmazingLinkCluckinRiches_Lume_1_0_0_15&gamepath=/mgs/AmazingLinkCluckinRiches&ignoreGameSettingErrors=true&testing=true
+
+[Ontario] (V94) https://mobile2.gameassists-ca.com/MobileWebServices_40_CAON/casino/game/launch/JackpotCity_CAON_Desktop/AmazingLinkCluckinRichesV94Desktop/en?ispracticeplay=false&loginType=FullUPE&password=demo&username=demo&GameVersion=AmazingLinkCluckinRiches_Lume_1_0_0_15&gamepath=/mgs/AmazingLinkCluckinRiches
+[Ontario] (V94) https://mobile2.gameassists-ca.com/MobileWebServices_40_CAON/casino/game/launch/JackpotCity_CAON_Mobile/AmazingLinkCluckinRichesV94/en?ispracticeplay=false&loginType=FullUPE&password=demo&username=demo&GameVersion=AmazingLinkCluckinRiches_Lume_1_0_0_15&gamepath=/mgs/AmazingLinkCluckinRiches
+
+[Romania] (V94) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/winmastersuatro/AmazingLinkCluckinRichesV94Desktop/en?casinoid=33058&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+[Romania] (V94) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/winmastersuatro/AmazingLinkCluckinRichesV94/en?casinoid=33058&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+Spain: No PGL link found in PGL link file
+[Sweden] (V94) https://mobile2.gameassists.se/MobileWebServices_40_SE/casino/game/launch/qfdemomal2swm/AmazingLinkCluckinRichesV94Desktop/en?casinoid=33190&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=AmazingLinkCluckinRiches_Lume_1_0_0_15&gamepath=/mgs/AmazingLinkCluckinRiches&ignoreGameSettingErrors=true&testing=true
+[Sweden] (V94) https://mobile2.gameassists.se/MobileWebServices_40_SE/casino/game/launch/qfdemomal2swm/AmazingLinkCluckinRichesV94/en?casinoid=33190&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=AmazingLinkCluckinRiches_Lume_1_0_0_15&gamepath=/mgs/AmazingLinkCluckinRiches&ignoreGameSettingErrors=true&testing=true
+
+[United Kingdom] (V94) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/luxury_uk_desktop/AmazingLinkCluckinRichesV94Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&GameVersion=AmazingLinkCluckinRiches_Lume_1_0_0_15&gamepath=/mgs/AmazingLinkCluckinRiches&ignoreGameSettingErrors=true&testing=true
+[United Kingdom] (V94) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/luxury/AmazingLinkCluckinRichesV94/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=AmazingLinkCluckinRiches_Lume_1_0_0_15&gamepath=/mgs/AmazingLinkCluckinRiches&ignoreGameSettingErrors=true&testing=true
+[United Kingdom] (V94) https://mobile9.gameassists.co.uk/mobilewebservices_40/casino/game/launch/32red_uk_desktop/AmazingLinkCluckinRichesV94Desktop/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=AmazingLinkCluckinRiches_Lume_1_0_0_15&gamepath=/mgs/AmazingLinkCluckinRiches&ignoreGameSettingErrors=true&testing=true
+[United Kingdom] (V94) https://mobile9.gameassists.co.uk/mobilewebservices_40/casino/game/launch/32red/AmazingLinkCluckinRichesV94/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=AmazingLinkCluckinRiches_Lume_1_0_0_15&gamepath=/mgs/AmazingLinkCluckinRiches&ignoreGameSettingErrors=true&testing=true
+

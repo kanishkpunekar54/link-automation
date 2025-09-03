@@ -1,0 +1,33 @@
+CRQ Number: CRQ1792442
+Target URL: https://www.gametechnology.io/games/3359-carnivalriches/projects/20799/test/signoff
+Game Name: CarnivalRiches
+Client Name: PlayNext
+Release Version: 1.0.0.222
+Variant Selected: V96, V94, V92
+
+Market to Variant Map:
+Dotcom -> V96, V94, V92
+Bulgaria -> V96
+Peru -> V94
+Argentina - Buenos Aires City -> V94
+Spain -> V94, V92
+Portugal -> V94
+
+Normal CRQ Market Links:
+[Portugal] (V94) https://mobile32.gameassists.pt/MobileWebServices_40_PT/casino/game/launch/mgsshowcaseioapt/CarnivalRichesV94Desktop/en?casinoid=31604&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=CarnivalRiches_PlayNext_1_0_0_222&GamePath=/mgs/CarnivalRiches&ignoreGameSettingErrors=true&testing=true
+[Portugal] (V94) https://mobile32.gameassists.pt/MobileWebServices_40_PT/casino/game/launch/mgsshowcaseioapt/CarnivalRiches/en?casinoid=31604&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=CarnivalRiches_PlayNext_1_0_0_222&GamePath=/mgs/CarnivalRiches&ignoreGameSettingErrors=true&testing=true
+[Bulgaria] (V96) http://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/BetwayBulgariaDesktop/CarnivalRichesV96Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&ignoreGameSettingErrors=true&testing=true&Gameversion=CarnivalRiches_PlayNext_1_0_0_222&gamepath=/mgs/CarnivalRiches
+[Bulgaria] (V96) http://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/BetwayBulgariaMobile/CarnivalRiches/en?logintype=fullupe&password=demo&username=demo&host=mobile&ignoreGameSettingErrors=true&testing=true&Gameversion=CarnivalRiches_PlayNext_1_0_0_222&gamepath=/mgs/CarnivalRiches
+[Argentina - Buenos Aires City] (V94) https://redirector3.valueactive.eu/Casino/Default.aspx?applicationid=4123&serverid=36628&gameid=CarnivalRichesV94Desktop&playmode=demo&ul=en
+[Argentina - Buenos Aires City] (V94) https://redirector3.valueactive.eu/Casino/Default.aspx?applicationid=4123&serverid=36628&gameid=CarnivalRiches&playmode=demo&ul=en
+[Dotcom] (V96) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/rubyfortune_desktop/CarnivalRichesV96Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&ignoreGameSettingErrors=true&testing=true&Gameversion=CarnivalRiches_PlayNext_1_0_0_222&gamepath=/mgs/CarnivalRiches
+[Dotcom] (V94) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/rubyfortune_desktop/CarnivalRichesV94Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&ignoreGameSettingErrors=true&testing=true&Gameversion=CarnivalRiches_PlayNext_1_0_0_222&gamepath=/mgs/CarnivalRiches
+[Dotcom] (V92) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/rubyfortune_desktop/CarnivalRichesV92Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&ignoreGameSettingErrors=true&testing=true&Gameversion=CarnivalRiches_PlayNext_1_0_0_222&gamepath=/mgs/CarnivalRiches
+[Dotcom] (V96) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/zodiac_desktop/CarnivalRichesV96Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&GameVersion=CarnivalRichesV96Desktop_PlayNext_1_0_0_222&ignoreGameSettingErrors=true&testing=true
+[Dotcom] (V94) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/zodiac_desktop/CarnivalRichesV94Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&GameVersion=CarnivalRichesV94Desktop_PlayNext_1_0_0_222&ignoreGameSettingErrors=true&testing=true
+[Dotcom] (V92) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/zodiac_desktop/CarnivalRichesV92Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&GameVersion=CarnivalRichesV92Desktop_PlayNext_1_0_0_222&ignoreGameSettingErrors=true&testing=true
+[Dotcom] (V96) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/zodiac/CarnivalRiches/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=CarnivalRiches_PlayNext_1_0_0_222&ignoreGameSettingErrors=true&testing=true
+[Dotcom] (V94) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/zodiac/CarnivalRiches/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=CarnivalRiches_PlayNext_1_0_0_222&ignoreGameSettingErrors=true&testing=true
+[Dotcom] (V92) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/zodiac/CarnivalRiches/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=CarnivalRiches_PlayNext_1_0_0_222&ignoreGameSettingErrors=true&testing=true
+[Portugal] (V94) https://mobile32.gameassists.pt/MobileWebServices_40_PT/casino/game/launch/mgsshowcaseioapt/CarnivalRichesV94Desktop/en?casinoid=31604&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=CarnivalRiches_PlayNext_1_0_0_222&GamePath=/mgs/CarnivalRiches&ignoreGameSettingErrors=true&testing=true
+[Portugal] (V94) https://mobile32.gameassists.pt/MobileWebServices_40_PT/casino/game/launch/mgsshowcaseioapt/CarnivalRiches/en?casinoid=31604&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=CarnivalRiches_PlayNext_1_0_0_222&GamePath=/mgs/CarnivalRiches&ignoreGameSettingErrors=true&testing=true

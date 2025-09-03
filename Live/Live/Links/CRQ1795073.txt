@@ -1,0 +1,34 @@
+CRQ Number: CRQ1795073
+Target URL: https://www.gametechnology.io/games/4013-wheel/projects/21316/test/signoff
+Game Name: Wheel
+Client Name: Lume
+Release Version: 1.8.3.46
+Variant Selected: V98, V96, V94
+
+Market to Variant Map:
+United Kingdom -> V98, V96, V94
+Argentina - Cordoba Province -> V98, V96, V94
+Croatia -> V98, V96, V94
+Belgium -> V98, V96, V94
+
+Normal CRQ Market Links:
+[Sweden] () https://mobile2.gameassists.se/MobileWebServices_40_SE/casino/game/launch/qfdemomal2swm/WheelDesktop/en?casinoid=33190&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Wheel_Lume_1_8_3_46&gamepath=/mgs/Wheel&ignoreGameSettingErrors=true&testing=true
+
+[Sweden] () https://mobile2.gameassists.se/MobileWebServices_40_SE/casino/game/launch/qfdemomal2swm/Wheel/en?casinoid=33190&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Wheel_Lume_1_8_3_46&gamepath=/mgs/Wheel&ignoreGameSettingErrors=true&testing=true
+
+[Belgium] (V98) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/qfdemomal2bel/WheelV98Desktop/en?casinoid=33193&ispracticeplay=true&logintype=anguardSessionToken&isrgi=true&GameVersion=Wheel_Lume_1_8_3_46&gamepath=/mgs/Wheel
+[Belgium] (V96) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/qfdemomal2bel/WheelDesktop/en?casinoid=33193&ispracticeplay=true&logintype=anguardSessionToken&isrgi=true&GameVersion=Wheel_Lume_1_8_3_46&gamepath=/mgs/Wheel
+[Belgium] (V94) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/qfdemomal2bel/WheelV94Desktop/en?casinoid=33193&ispracticeplay=true&logintype=anguardSessionToken&isrgi=true&GameVersion=Wheel_Lume_1_8_3_46&gamepath=/mgs/Wheel
+
+[Belgium] (V98) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/qfdemomal2bel/WheelV98/en?casinoid=33193&ispracticeplay=true&logintype=anguardSessionToken&isrgi=true&GameVersion=Wheel_Lume_1_8_3_46&gamepath=/mgs/Wheel
+[Belgium] (V96) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/qfdemomal2bel/Wheel/en?casinoid=33193&ispracticeplay=true&logintype=anguardSessionToken&isrgi=true&GameVersion=Wheel_Lume_1_8_3_46&gamepath=/mgs/Wheel
+[Belgium] (V94) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/qfdemomal2bel/WheelV94/en?casinoid=33193&ispracticeplay=true&logintype=anguardSessionToken&isrgi=true&GameVersion=Wheel_Lume_1_8_3_46&gamepath=/mgs/Wheel
+
+[Croatia] (V98) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/mgsshowcaseuatcrm/WheelV98Desktop/en?casinoid=31599&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Wheel_Lume_1_8_3_46&gamepath=/mgs/Wheel&ignoreGameSettingErrors=true&testing=true
+[Croatia] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/mgsshowcaseuatcrm/WheelDesktop/en?casinoid=31599&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Wheel_Lume_1_8_3_46&gamepath=/mgs/Wheel&ignoreGameSettingErrors=true&testing=true
+[Croatia] (V94) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/mgsshowcaseuatcrm/WheelV94Desktop/en?casinoid=31599&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Wheel_Lume_1_8_3_46&gamepath=/mgs/Wheel&ignoreGameSettingErrors=true&testing=true
+
+[Croatia] (V98) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/mgsshowcaseuatcrm/WheelV98/en?casinoid=31599&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Wheel_Lume_1_8_3_46&gamepath=/mgs/Wheel&ignoreGameSettingErrors=true&testing=true
+[Croatia] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/mgsshowcaseuatcrm/Wheel/en?casinoid=31599&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Wheel_Lume_1_8_3_46&gamepath=/mgs/Wheel&ignoreGameSettingErrors=true&testing=true
+[Croatia] (V94) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/mgsshowcaseuatcrm/WheelV94/en?casinoid=31599&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Wheel_Lume_1_8_3_46&gamepath=/mgs/Wheel&ignoreGameSettingErrors=true&testing=true
+

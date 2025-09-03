@@ -1,0 +1,149 @@
+CRQ Number: CRQ1795599
+Target URL: https://www.gametechnology.io/games/206-wildorient/projects/21212/test/signoff
+Game Name: WildOrient
+Client Name: TheForce
+Release Version: 1.6.5.6
+Variant Selected: V97, V94
+
+Market to Variant Map:
+Alderney -> V97, V94
+Belgium -> V97
+Bulgaria -> V97
+Croatia -> V97
+Denmark -> V97
+Dotcom -> V97, V94
+Gibraltar -> V97, V94
+Isle of Man -> V97, V94
+Italy -> V97
+Malta -> V97
+Ontario -> V97, V94
+Portugal -> V97
+Romania -> V97
+Sweden -> V97
+Switzerland -> V97
+United Kingdom -> V97, V94
+
+Normal CRQ Market Links:
+[Sweden] (V97) https://mobile2.gameassists.se/MobileWebServices_40_SE/casino/game/launch/qfdemomal2swm/WildOrientV97Desktop/en?casinoid=33190&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=WildOrient_TheForce_1_6_5_6&gamepath=/mgs/WildOrient&ignoreGameSettingErrors=true&testing=true
+
+[Sweden] (V97) https://mobile2.gameassists.se/MobileWebServices_40_SE/casino/game/launch/qfdemomal2swm/WildOrientV97/en?casinoid=33190&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=WildOrient_TheForce_1_6_5_6&gamepath=/mgs/WildOrient&ignoreGameSettingErrors=true&testing=true
+
+[Belgium] (V97) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/qfdemomal2bel/WildOrientV97Desktop/en?casinoid=33193&ispracticeplay=true&logintype=anguardSessionToken&isrgi=true&GameVersion=WildOrient_TheForce_1_6_5_6&gamepath=/mgs/WildOrient
+
+[Belgium] (V97) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/qfdemomal2bel/WildOrientV97/en?casinoid=33193&ispracticeplay=true&logintype=anguardSessionToken&isrgi=true&GameVersion=WildOrient_TheForce_1_6_5_6&gamepath=/mgs/WildOrient
+
+[Croatia] (V97) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/mgsshowcaseuatcrm/WildOrientV97Desktop/en?casinoid=31599&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=WildOrient_TheForce_1_6_5_6&gamepath=/mgs/WildOrient&ignoreGameSettingErrors=true&testing=true
+
+[Croatia] (V97) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/mgsshowcaseuatcrm/WildOrientV97/en?casinoid=31599&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=WildOrient_TheForce_1_6_5_6&gamepath=/mgs/WildOrient&ignoreGameSettingErrors=true&testing=true
+
+[Argentina - Cordoba Province] No PGL link found in PGL link file
+
+[Argentina - Cordoba Province] No PGL link found in PGL link file
+
+[Portugal] (V97) https://mobile2.gameassists.pt/MobileWebServices_40_PT/casino/game/launch/quickfirerdemormpt/WildOrientV97Desktop/en?casinoid=31806&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Portugal] (V97) https://mobile2.gameassists.pt/MobileWebServices_40_PT/casino/game/launch/quickfirerdemormpt/WildOrientV97/en?casinoid=31806&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Bulgaria] (V97) http://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/BetwayBulgariaDesktop/WildOrientV97Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&ignoreGameSettingErrors=true&testing=true&GameVersion=WildOrient_TheForce_1_6_5_6&gamepath=/mgs/WildOrient
+
+[Bulgaria] (V97) http://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/BetwayBulgariaMobile/WildOrientV97/en?logintype=fullupe&password=demo&username=demo&host=mobile&ignoreGameSettingErrors=true&testing=true&GameVersion=WildOrient_TheForce_1_6_5_6&gamepath=/mgs/WildOrient
+
+[Argentina - Buenos Aires City] No PGL link found in PGL link file
+
+[Argentina - Buenos Aires City] No PGL link found in PGL link file
+
+[Denmark] (V97) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/mgsshowcaseioadk/WildOrientV97Desktop/en?casinoid=22933&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Denmark] (V97) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/mgsshowcaseioadk/WildOrientV97/en?casinoid=22933&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Romania] (V97) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/winmastersuatro/WildOrientV97Desktop/en?casinoid=33058&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Romania] (V97) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/winmastersuatro/WildOrientV97/en?casinoid=33058&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Ontario] (V97) https://mobile2.gameassists-ca.com/MobileWebServices_40_CAON/casino/game/launch/JackpotCity_CAON_Desktop/WildOrientV97Desktop/en?ispracticeplay=false&loginType=FullUPE&password=demo&username=demo&GameVersion=WildOrient_TheForce_1_6_5_6&gamepath=/mgs/WildOrient
+[Ontario] (V94) https://mobile2.gameassists-ca.com/MobileWebServices_40_CAON/casino/game/launch/JackpotCity_CAON_Desktop/WildOrientV94Desktop/en?ispracticeplay=false&loginType=FullUPE&password=demo&username=demo&GameVersion=WildOrient_TheForce_1_6_5_6&gamepath=/mgs/WildOrient
+
+[Ontario] (V97) https://mobile2.gameassists-ca.com/MobileWebServices_40_CAON/casino/game/launch/JackpotCity_CAON_Mobile/WildOrientV97/en?ispracticeplay=false&loginType=FullUPE&password=demo&username=demo&GameVersion=WildOrient_TheForce_1_6_5_6&gamepath=/mgs/WildOrient
+[Ontario] (V94) https://mobile2.gameassists-ca.com/MobileWebServices_40_CAON/casino/game/launch/JackpotCity_CAON_Mobile/WildOrientV94/en?ispracticeplay=false&loginType=FullUPE&password=demo&username=demo&GameVersion=WildOrient_TheForce_1_6_5_6&gamepath=/mgs/WildOrient
+
+[Malta] (V97) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/rubyfortune_desktop/WildOrientV97Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&ignoreGameSettingErrors=true&testing=true&GameVersion=WildOrient_TheForce_1_6_5_6&gamepath=/mgs/WildOrient
+
+[Malta] (V97) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/rubyfortune/WildOrientV97/en?logintype=fullupe&password=demo&username=demo&host=mobile&ignoreGameSettingErrors=true&testing=true&GameVersion=WildOrient_TheForce_1_6_5_6&gamepath=/mgs/WildOrient
+
+[Greece] No PGL link found in PGL link file
+
+[Greece] No PGL link found in PGL link file
+
+[Greece] No PGL link found in PGL link file
+
+[Greece] No PGL link found in PGL link file
+
+[Greece] No PGL link found in PGL link file
+
+[Greece] No PGL link found in PGL link file
+
+[Greece] No PGL link found in PGL link file
+
+[Greece] No PGL link found in PGL link file
+
+[Netherlands] No PGL link found in PGL link file
+
+[Netherlands] No PGL link found in PGL link file
+
+[Netherlands] No PGL link found in PGL link file
+
+[Netherlands] No PGL link found in PGL link file
+
+[United Kingdom] (V97) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/luxury_uk_desktop/WildOrientV97Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&GameVersion=WildOrient_TheForce_1_6_5_6&gamepath=/mgs/WildOrient&ignoreGameSettingErrors=true&testing=true
+[United Kingdom] (V94) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/luxury_uk_desktop/WildOrientV94Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&GameVersion=WildOrient_TheForce_1_6_5_6&gamepath=/mgs/WildOrient&ignoreGameSettingErrors=true&testing=true
+
+[United Kingdom] (V97) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/luxury/WildOrientV97/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=WildOrient_TheForce_1_6_5_6&gamepath=/mgs/WildOrient&ignoreGameSettingErrors=true&testing=true
+[United Kingdom] (V94) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/luxury/WildOrientV94/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=WildOrient_TheForce_1_6_5_6&gamepath=/mgs/WildOrient&ignoreGameSettingErrors=true&testing=true
+
+[United Kingdom] (V97) https://mobile9.gameassists.co.uk/mobilewebservices_40/casino/game/launch/32red_uk_desktop/WildOrientV97Desktop/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=WildOrient_TheForce_1_6_5_6&gamepath=/mgs/WildOrient&ignoreGameSettingErrors=true&testing=true
+[United Kingdom] (V94) https://mobile9.gameassists.co.uk/mobilewebservices_40/casino/game/launch/32red_uk_desktop/WildOrientV94Desktop/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=WildOrient_TheForce_1_6_5_6&gamepath=/mgs/WildOrient&ignoreGameSettingErrors=true&testing=true
+
+[United Kingdom] (V97) https://mobile9.gameassists.co.uk/mobilewebservices_40/casino/game/launch/32red/WildOrientV97/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=WildOrient_TheForce_1_6_5_6&gamepath=/mgs/WildOrient&ignoreGameSettingErrors=true&testing=true
+[United Kingdom] (V94) https://mobile9.gameassists.co.uk/mobilewebservices_40/casino/game/launch/32red/WildOrientV94/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=WildOrient_TheForce_1_6_5_6&gamepath=/mgs/WildOrient&ignoreGameSettingErrors=true&testing=true
+
+[Latvia] No PGL link found in PGL link file
+
+[Latvia] No PGL link found in PGL link file
+
+[Hungary] No PGL link found in PGL link file
+
+[Hungary] No PGL link found in PGL link file
+
+[Lithuania] No PGL link found in PGL link file
+
+[Lithuania] No PGL link found in PGL link file
+
+[Lithuania] No PGL link found in PGL link file
+
+[Lithuania] No PGL link found in PGL link file
+
+[Lithuania] No PGL link found in PGL link file
+
+[Lithuania] No PGL link found in PGL link file
+
+[Dotcom] (V97) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/rubyfortune_desktop/WildOrientV97Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&ignoreGameSettingErrors=true&testing=true&GameVersion=WildOrient_TheForce_1_6_5_6&gamepath=/mgs/WildOrient
+[Dotcom] (V94) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/rubyfortune_desktop/WildOrientV94Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&ignoreGameSettingErrors=true&testing=true&GameVersion=WildOrient_TheForce_1_6_5_6&gamepath=/mgs/WildOrient
+
+[Dotcom] (V97) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/zodiac_desktop/WildOrientV97Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&GameVersion=WildOrient_TheForce_1_6_5_6&ignoreGameSettingErrors=true&testing=true
+[Dotcom] (V94) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/zodiac_desktop/WildOrientV94Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&GameVersion=WildOrient_TheForce_1_6_5_6&ignoreGameSettingErrors=true&testing=true
+
+[Dotcom] (V97) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/zodiac/WildOrientV97/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=WildOrient_TheForce_1_6_5_6&ignoreGameSettingErrors=true&testing=true
+[Dotcom] (V94) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/zodiac/WildOrientV94/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=WildOrient_TheForce_1_6_5_6&ignoreGameSettingErrors=true&testing=true
+
+[Peru] No PGL link found in PGL link file
+
+[Peru] No PGL link found in PGL link file
+
+[Italy] (V97) https://mobile2.gameassists.it/MobileWebServices_40_IT/casino/game/launch/mgsshowcasemalit/WildOrientV97Desktop/en?casinoid=22905&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=WildOrient_TheForce_1_6_5_6&gamepath=/mgs/WildOrient
+
+[Italy] (V97) https://mobile2.gameassists.it/MobileWebServices_40_IT/casino/game/launch/mgsshowcasemalit/WildOrientV97/en?casinoid=22905&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=WildOrient_TheForce_1_6_5_6&gamepath=/mgs/WildOrient
+
+[Spain] No PGL link found in PGL link file
+
+[Spain] No PGL link found in PGL link file
+

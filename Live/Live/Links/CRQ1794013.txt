@@ -1,0 +1,31 @@
+CRQ Number: CRQ1794013
+Target URL: https://www.gametechnology.io/games/3898-galacticjawspowercombo/projects/21251/test/signoff
+Game Name: GalacticJawsPowerCombo
+Client Name: outrageouslyinnovativestudios
+Release Version: 1.3.0.88
+Variant Selected: V96, V94, V92
+
+Market to Variant Map:
+Dotcom -> V96, V94, V92
+Belgium -> V96, V94, V92
+Bulgaria -> V96
+Peru -> V94
+
+Normal CRQ Market Links:
+[Belgium] (V96) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/qfdemomal2bel/GalacticJawsPowerCombo/en?casinoid=33193&ispracticeplay=true&logintype=anguardSessionToken&isrgi=true&Gameversion=GalacticJawsPowerCombo_outrageouslyinnovativestudios_1_3_0_88&gamepath=/mgs/gamename
+[Belgium] (V94) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/qfdemomal2bel/GalacticJawsPowerComboV94/en?casinoid=33193&ispracticeplay=true&logintype=anguardSessionToken&isrgi=true&Gameversion=GalacticJawsPowerCombo_outrageouslyinnovativestudios_1_3_0_88&gamepath=/mgs/gamename
+[Belgium] (V92) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/qfdemomal2bel/GalacticJawsPowerComboV92/en?casinoid=33193&ispracticeplay=true&logintype=anguardSessionToken&isrgi=true&Gameversion=GalacticJawsPowerCombo_outrageouslyinnovativestudios_1_3_0_88&gamepath=/mgs/gamename
+[Belgium] (V96) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/qfdemomal2bel/GalacticJawsPowerComboDesktop/en?casinoid=33193&ispracticeplay=true&logintype=anguardSessionToken&isrgi=true&Gameversion=GalacticJawsPowerCombo_outrageouslyinnovativestudios_1_3_0_88&gamepath=/mgs/gamename
+[Belgium] (V94) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/qfdemomal2bel/GalacticJawsPowerComboV94Desktop/en?casinoid=33193&ispracticeplay=true&logintype=anguardSessionToken&isrgi=true&Gameversion=GalacticJawsPowerCombo_outrageouslyinnovativestudios_1_3_0_88&gamepath=/mgs/gamename
+[Belgium] (V92) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/qfdemomal2bel/GalacticJawsPowerComboV92Desktop/en?casinoid=33193&ispracticeplay=true&logintype=anguardSessionToken&isrgi=true&Gameversion=GalacticJawsPowerCombo_outrageouslyinnovativestudios_1_3_0_88&gamepath=/mgs/gamename
+[Bulgaria] (V96) http://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/BetwayBulgariaDesktop/GalacticJawsPowerComboDesktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&ignoreGameSettingErrors=true&testing=true&Gameversion=GalacticJawsPowerCombo_outrageouslyinnovativestudios_1_3_0_88&gamepath=/mgs/gamename
+[Bulgaria] (V96) http://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/BetwayBulgariaMobile/GalacticJawsPowerCombo/en?logintype=fullupe&password=demo&username=demo&host=mobile&ignoreGameSettingErrors=true&testing=true&Gameversion=GalacticJawsPowerCombo_outrageouslyinnovativestudios_1_3_0_88&gamepath=/mgs/gamename
+[Dotcom] (V96) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/rubyfortune_desktop/GalacticJawsPowerComboDesktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&ignoreGameSettingErrors=true&testing=true&Gameversion=GalacticJawsPowerCombo_outrageouslyinnovativestudios_1_3_0_88&gamepath=/mgs/gamename
+[Dotcom] (V94) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/rubyfortune_desktop/GalacticJawsPowerComboV94Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&ignoreGameSettingErrors=true&testing=true&Gameversion=GalacticJawsPowerCombo_outrageouslyinnovativestudios_1_3_0_88&gamepath=/mgs/gamename
+[Dotcom] (V92) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/rubyfortune_desktop/GalacticJawsPowerComboV92Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&ignoreGameSettingErrors=true&testing=true&Gameversion=GalacticJawsPowerCombo_outrageouslyinnovativestudios_1_3_0_88&gamepath=/mgs/gamename
+[Dotcom] (V96) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/zodiac_desktop/GalacticJawsPowerComboDesktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&GameVersion=GalacticJawsPowerComboDesktop_outrageouslyinnovativestudios_1_3_0_88&ignoreGameSettingErrors=true&testing=true
+[Dotcom] (V94) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/zodiac_desktop/GalacticJawsPowerComboV94Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&GameVersion=GalacticJawsPowerComboV94Desktop_outrageouslyinnovativestudios_1_3_0_88&ignoreGameSettingErrors=true&testing=true
+[Dotcom] (V92) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/zodiac_desktop/GalacticJawsPowerComboV92Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&GameVersion=GalacticJawsPowerComboV92Desktop_outrageouslyinnovativestudios_1_3_0_88&ignoreGameSettingErrors=true&testing=true
+[Dotcom] (V96) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/zodiac/GalacticJawsPowerCombo/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=gamename_outrageouslyinnovativestudios_1_3_0_88&ignoreGameSettingErrors=true&testing=true
+[Dotcom] (V94) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/zodiac/GalacticJawsPowerComboV94/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=gamename_outrageouslyinnovativestudios_1_3_0_88&ignoreGameSettingErrors=true&testing=true
+[Dotcom] (V92) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/zodiac/GalacticJawsPowerComboV92/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=gamename_outrageouslyinnovativestudios_1_3_0_88&ignoreGameSettingErrors=true&testing=true

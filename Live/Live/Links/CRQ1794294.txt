@@ -1,0 +1,20 @@
+CRQ Number: CRQ1794294
+Target URL: https://www.gametechnology.io/games/3273/projects/21250/test/signoff
+Game Name: AndvariTheGoldenFish
+Client Name: Foxium
+Release Version: 1.0.5.12
+Variant Selected: V96, V94, V92
+
+Market to Variant Map:
+Dotcom -> V96, V94, V92
+
+Normal CRQ Market Links:
+[Dotcom] (V96) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/rubyfortune_desktop/AndvariTheGoldenFishDesktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&ignoreGameSettingErrors=true&testing=true
+[Dotcom] (V94) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/rubyfortune_desktop/AndvariTheGoldenFishV94Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&ignoreGameSettingErrors=true&testing=true
+[Dotcom] (V92) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/rubyfortune_desktop/AndvariTheGoldenFishV92Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&ignoreGameSettingErrors=true&testing=true
+[Dotcom] (V96) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/zodiac_desktop/AndvariTheGoldenFishDesktop/en?logintype=fullupe&password=demo&username=demo&host=desktop 
+[Dotcom] (V94) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/zodiac_desktop/AndvariTheGoldenFishV94Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop 
+[Dotcom] (V92) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/zodiac_desktop/AndvariTheGoldenFishV92Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop 
+[Dotcom] (V96) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/zodiac/AndvariTheGoldenFish/en?logintype=fullupe&password=demo&username=demo&host=mobile 
+[Dotcom] (V94) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/zodiac/AndvariTheGoldenFishV94/en?logintype=fullupe&password=demo&username=demo&host=mobile 
+[Dotcom] (V92) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/zodiac/AndvariTheGoldenFishV92/en?logintype=fullupe&password=demo&username=demo&host=mobile 

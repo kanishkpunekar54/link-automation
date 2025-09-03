@@ -1,0 +1,8 @@
+CRQ Number: CRQ1791293
+Target URL: https://www.gametechnology.io/games/3418-launchx/projects/19354/test/signoff
+Game Name: Launchx
+Client Name: Lume
+Release Version: 1.2.0.53
+Variant Selected: V96
+
+Market to Variant Map:

@@ -1,0 +1,263 @@
+CRQ Number: CRQ1795053_MINES
+Target URL: https://www.gametechnology.io/games/3416/projects/21310/test/signoff
+Game Name: Mines
+Client Name: Lume
+Release Version: 1.8.0.115
+Variant Selected: V98, V96, V94
+
+Market to Variant Map:
+Alderney -> V98, V96, V94
+Argentina - Buenos Aires City -> V98, V96, V94
+Argentina - Buenos Aires Province -> V98, V96, V94
+Argentina - Cordoba Province -> V98, V96, V94
+Belgium -> V98, V96, V94
+Brazil -> V98, V96, V94
+Bulgaria -> V98, V96, V94
+Connecticut -> V98, V96, V94
+Croatia -> V98, V96, V94
+Dotcom -> V98, V96, V94
+Gibraltar -> V98, V96, V94
+Greece -> V98, V96, V94
+Isle of Man -> V98, V96, V94
+Italy -> V98, V96, V94
+Malta -> V98, V96, V94
+Michigan -> V98, V96, V94
+Netherlands -> V98, V96, V94
+New Jersey -> V98, V96, V94
+Ontario -> V98, V96, V94
+Pennsylvania -> V98, V96, V94
+Peru -> V98, V96, V94
+Romania -> V98, V96, V94
+Spain -> V98, V96, V94
+Switzerland -> V98, V96, V94
+United Kingdom -> V98, V96, V94
+
+Normal CRQ Market Links:
+[Sweden] (V98) https://mobile2.gameassists.se/MobileWebServices_40_SE/casino/game/launch/qfdemomal2swm/MinesV98Desktop/en?casinoid=33190&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines&ignoreGameSettingErrors=true&testing=true
+[Sweden] (V96) https://mobile2.gameassists.se/MobileWebServices_40_SE/casino/game/launch/qfdemomal2swm/MinesDesktop/en?casinoid=33190&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines&ignoreGameSettingErrors=true&testing=true
+[Sweden] (V94) https://mobile2.gameassists.se/MobileWebServices_40_SE/casino/game/launch/qfdemomal2swm/MinesV94Desktop/en?casinoid=33190&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines&ignoreGameSettingErrors=true&testing=true
+
+[Sweden] (V98) https://mobile2.gameassists.se/MobileWebServices_40_SE/casino/game/launch/qfdemomal2swm/MinesV98/en?casinoid=33190&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines&ignoreGameSettingErrors=true&testing=true
+[Sweden] (V96) https://mobile2.gameassists.se/MobileWebServices_40_SE/casino/game/launch/qfdemomal2swm/Mines/en?casinoid=33190&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines&ignoreGameSettingErrors=true&testing=true
+[Sweden] (V94) https://mobile2.gameassists.se/MobileWebServices_40_SE/casino/game/launch/qfdemomal2swm/MinesV94/en?casinoid=33190&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines&ignoreGameSettingErrors=true&testing=true
+
+[Belgium] (V98) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/qfdemomal2bel/MinesV98Desktop/en?casinoid=33193&ispracticeplay=true&logintype=anguardSessionToken&isrgi=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines
+[Belgium] (V96) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/qfdemomal2bel/MinesDesktop/en?casinoid=33193&ispracticeplay=true&logintype=anguardSessionToken&isrgi=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines
+[Belgium] (V94) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/qfdemomal2bel/MinesV94Desktop/en?casinoid=33193&ispracticeplay=true&logintype=anguardSessionToken&isrgi=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines
+
+[Belgium] (V98) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/qfdemomal2bel/MinesV98/en?casinoid=33193&ispracticeplay=true&logintype=anguardSessionToken&isrgi=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines
+[Belgium] (V96) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/qfdemomal2bel/Mines/en?casinoid=33193&ispracticeplay=true&logintype=anguardSessionToken&isrgi=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines
+[Belgium] (V94) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/qfdemomal2bel/MinesV94/en?casinoid=33193&ispracticeplay=true&logintype=anguardSessionToken&isrgi=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines
+
+[Croatia] (V98) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/mgsshowcaseuatcrm/MinesV98Desktop/en?casinoid=31599&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines&ignoreGameSettingErrors=true&testing=true
+[Croatia] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/mgsshowcaseuatcrm/MinesDesktop/en?casinoid=31599&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines&ignoreGameSettingErrors=true&testing=true
+[Croatia] (V94) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/mgsshowcaseuatcrm/MinesV94Desktop/en?casinoid=31599&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines&ignoreGameSettingErrors=true&testing=true
+
+[Croatia] (V98) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/mgsshowcaseuatcrm/MinesV98/en?casinoid=31599&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines&ignoreGameSettingErrors=true&testing=true
+[Croatia] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/mgsshowcaseuatcrm/Mines/en?casinoid=31599&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines&ignoreGameSettingErrors=true&testing=true
+[Croatia] (V94) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/mgsshowcaseuatcrm/MinesV94/en?casinoid=31599&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines&ignoreGameSettingErrors=true&testing=true
+
+[Argentina - Cordoba Province] (V98) https://mobile3.gameassists.com.ar/MobileWebServices_40_AR/casino/game/launch/mgsshowcasemit3arx/MinesV98Desktop/en?casinoid=1866&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+[Argentina - Cordoba Province] (V96) https://mobile3.gameassists.com.ar/MobileWebServices_40_AR/casino/game/launch/mgsshowcasemit3arx/MinesDesktop/en?casinoid=1866&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+[Argentina - Cordoba Province] (V94) https://mobile3.gameassists.com.ar/MobileWebServices_40_AR/casino/game/launch/mgsshowcasemit3arx/MinesV94Desktop/en?casinoid=1866&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Argentina - Cordoba Province] (V98) https://mobile3.gameassists.com.ar/MobileWebServices_40_AR/casino/game/launch/mgsshowcasemit3arx/MinesV98/en?casinoid=1866&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+[Argentina - Cordoba Province] (V96) https://mobile3.gameassists.com.ar/MobileWebServices_40_AR/casino/game/launch/mgsshowcasemit3arx/Mines/en?casinoid=1866&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+[Argentina - Cordoba Province] (V94) https://mobile3.gameassists.com.ar/MobileWebServices_40_AR/casino/game/launch/mgsshowcasemit3arx/MinesV94/en?casinoid=1866&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Portugal] (V98) https://mobile2.gameassists.pt/MobileWebServices_40_PT/casino/game/launch/quickfirerdemormpt/MinesV98Desktop/en?casinoid=31806&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+[Portugal] (V96) https://mobile2.gameassists.pt/MobileWebServices_40_PT/casino/game/launch/quickfirerdemormpt/MinesDesktop/en?casinoid=31806&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+[Portugal] (V94) https://mobile2.gameassists.pt/MobileWebServices_40_PT/casino/game/launch/quickfirerdemormpt/MinesV94Desktop/en?casinoid=31806&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Portugal] (V98) https://mobile2.gameassists.pt/MobileWebServices_40_PT/casino/game/launch/quickfirerdemormpt/MinesV98/en?casinoid=31806&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+[Portugal] (V96) https://mobile2.gameassists.pt/MobileWebServices_40_PT/casino/game/launch/quickfirerdemormpt/Mines/en?casinoid=31806&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+[Portugal] (V94) https://mobile2.gameassists.pt/MobileWebServices_40_PT/casino/game/launch/quickfirerdemormpt/MinesV94/en?casinoid=31806&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Bulgaria] (V98) http://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/BetwayBulgariaDesktop/MinesV98Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&ignoreGameSettingErrors=true&testing=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines
+[Bulgaria] (V96) http://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/BetwayBulgariaDesktop/MinesDesktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&ignoreGameSettingErrors=true&testing=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines
+[Bulgaria] (V94) http://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/BetwayBulgariaDesktop/MinesV94Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&ignoreGameSettingErrors=true&testing=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines
+
+[Bulgaria] (V98) http://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/BetwayBulgariaMobile/MinesV98/en?logintype=fullupe&password=demo&username=demo&host=mobile&ignoreGameSettingErrors=true&testing=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines
+[Bulgaria] (V96) http://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/BetwayBulgariaMobile/Mines/en?logintype=fullupe&password=demo&username=demo&host=mobile&ignoreGameSettingErrors=true&testing=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines
+[Bulgaria] (V94) http://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/BetwayBulgariaMobile/MinesV94/en?logintype=fullupe&password=demo&username=demo&host=mobile&ignoreGameSettingErrors=true&testing=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines
+
+[Argentina - Buenos Aires City] (V98) https://redirector3.valueactive.eu/Casino/Default.aspx?applicationid=4123&serverid=36628&gameid=MinesV98Desktop&playmode=demo&ul=en
+[Argentina - Buenos Aires City] (V96) https://redirector3.valueactive.eu/Casino/Default.aspx?applicationid=4123&serverid=36628&gameid=MinesDesktop&playmode=demo&ul=en
+[Argentina - Buenos Aires City] (V94) https://redirector3.valueactive.eu/Casino/Default.aspx?applicationid=4123&serverid=36628&gameid=MinesV94Desktop&playmode=demo&ul=en
+
+[Argentina - Buenos Aires City] (V98) https://redirector3.valueactive.eu/Casino/Default.aspx?applicationid=4123&serverid=36628&gameid=MinesV98&playmode=demo&ul=en
+[Argentina - Buenos Aires City] (V96) https://redirector3.valueactive.eu/Casino/Default.aspx?applicationid=4123&serverid=36628&gameid=Mines&playmode=demo&ul=en
+[Argentina - Buenos Aires City] (V94) https://redirector3.valueactive.eu/Casino/Default.aspx?applicationid=4123&serverid=36628&gameid=MinesV94&playmode=demo&ul=en
+
+[Denmark] (V98) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/mgsshowcaseioadk/MinesV98Desktop/en?casinoid=22933&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+[Denmark] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/mgsshowcaseioadk/MinesDesktop/en?casinoid=22933&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+[Denmark] (V94) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/mgsshowcaseioadk/MinesV94Desktop/en?casinoid=22933&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Denmark] (V98) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/mgsshowcaseioadk/MinesV98/en?casinoid=22933&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+[Denmark] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/mgsshowcaseioadk/Mines/en?casinoid=22933&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+[Denmark] (V94) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/mgsshowcaseioadk/MinesV94/en?casinoid=22933&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Romania] (V98) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/winmastersuatro/MinesV98Desktop/en?casinoid=33058&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+[Romania] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/winmastersuatro/MinesDesktop/en?casinoid=33058&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+[Romania] (V94) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/winmastersuatro/MinesV94Desktop/en?casinoid=33058&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Romania] (V98) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/winmastersuatro/MinesV98/en?casinoid=33058&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+[Romania] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/winmastersuatro/Mines/en?casinoid=33058&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+[Romania] (V94) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/winmastersuatro/MinesV94/en?casinoid=33058&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Ontario] (V98) https://mobile2.gameassists-ca.com/MobileWebServices_40_CAON/casino/game/launch/JackpotCity_CAON_Desktop/MinesV98Desktop/en?ispracticeplay=false&loginType=FullUPE&password=demo&username=demo&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines
+[Ontario] (V96) https://mobile2.gameassists-ca.com/MobileWebServices_40_CAON/casino/game/launch/JackpotCity_CAON_Desktop/MinesDesktop/en?ispracticeplay=false&loginType=FullUPE&password=demo&username=demo&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines
+[Ontario] (V94) https://mobile2.gameassists-ca.com/MobileWebServices_40_CAON/casino/game/launch/JackpotCity_CAON_Desktop/MinesV94Desktop/en?ispracticeplay=false&loginType=FullUPE&password=demo&username=demo&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines
+
+[Ontario] (V98) https://mobile2.gameassists-ca.com/MobileWebServices_40_CAON/casino/game/launch/JackpotCity_CAON_Mobile/MinesV98/en?ispracticeplay=false&loginType=FullUPE&password=demo&username=demo&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines
+[Ontario] (V96) https://mobile2.gameassists-ca.com/MobileWebServices_40_CAON/casino/game/launch/JackpotCity_CAON_Mobile/Mines/en?ispracticeplay=false&loginType=FullUPE&password=demo&username=demo&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines
+[Ontario] (V94) https://mobile2.gameassists-ca.com/MobileWebServices_40_CAON/casino/game/launch/JackpotCity_CAON_Mobile/MinesV94/en?ispracticeplay=false&loginType=FullUPE&password=demo&username=demo&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines
+
+[Malta] (V98) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/rubyfortune_desktop/MinesV98Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&ignoreGameSettingErrors=true&testing=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines
+[Malta] (V96) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/rubyfortune_desktop/MinesDesktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&ignoreGameSettingErrors=true&testing=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines
+[Malta] (V94) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/rubyfortune_desktop/MinesV94Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&ignoreGameSettingErrors=true&testing=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines
+
+[Malta] (V98) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/rubyfortune/MinesV98/en?logintype=fullupe&password=demo&username=demo&host=mobile&ignoreGameSettingErrors=true&testing=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines
+[Malta] (V96) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/rubyfortune/Mines/en?logintype=fullupe&password=demo&username=demo&host=mobile&ignoreGameSettingErrors=true&testing=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines
+[Malta] (V94) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/rubyfortune/MinesV94/en?logintype=fullupe&password=demo&username=demo&host=mobile&ignoreGameSettingErrors=true&testing=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines
+
+[Greece] (V98) https://mobile2.risemi.net/MobileWebServices_40/casino/game/launch/mgsshowcasemal2grc/MinesV98Desktop/en?casinoid=37036&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines
+[Greece] (V96) https://mobile2.risemi.net/MobileWebServices_40/casino/game/launch/mgsshowcasemal2grc/MinesDesktop/en?casinoid=37036&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines
+[Greece] (V94) https://mobile2.risemi.net/MobileWebServices_40/casino/game/launch/mgsshowcasemal2grc/MinesV94Desktop/en?casinoid=37036&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines
+
+[Greece] (V98) https://mobile2.risemi.net/MobileWebServices_40/casino/game/launch/mgsshowcasemal2grc/MinesV98/en?casinoid=37036&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines
+[Greece] (V96) https://mobile2.risemi.net/MobileWebServices_40/casino/game/launch/mgsshowcasemal2grc/Mines/en?casinoid=37036&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines
+[Greece] (V94) https://mobile2.risemi.net/MobileWebServices_40/casino/game/launch/mgsshowcasemal2grc/MinesV94/en?casinoid=37036&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines
+
+[Spain] (V98) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/betway_es_desktop/MinesV98Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines
+[Spain] (V96) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/betway_es_desktop/MinesDesktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines
+[Spain] (V94) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/betway_es_desktop/MinesV94Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines
+
+[Spain] (V98) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/betwaySpain/MinesV98/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines
+[Spain] (V96) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/betwaySpain/Mines/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines
+[Spain] (V94) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/betwaySpain/MinesV94/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines
+
+[Italy] (V98) https://mobile2.gameassists.it/MobileWebServices_40_IT/casino/game/launch/mgsshowcasemalit/MinesV98Desktop/en?casinoid=22905&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines
+[Italy] (V96) https://mobile2.gameassists.it/MobileWebServices_40_IT/casino/game/launch/mgsshowcasemalit/MinesDesktop/en?casinoid=22905&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines
+[Italy] (V94) https://mobile2.gameassists.it/MobileWebServices_40_IT/casino/game/launch/mgsshowcasemalit/MinesV94Desktop/en?casinoid=22905&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines
+
+[Italy] (V98) https://mobile2.gameassists.it/MobileWebServices_40_IT/casino/game/launch/mgsshowcasemalit/MinesV98/en?casinoid=22905&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines
+[Italy] (V96) https://mobile2.gameassists.it/MobileWebServices_40_IT/casino/game/launch/mgsshowcasemalit/Mines/en?casinoid=22905&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines
+[Italy] (V94) https://mobile2.gameassists.it/MobileWebServices_40_IT/casino/game/launch/mgsshowcasemalit/MinesV94/en?casinoid=22905&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines
+
+[Italy] (V98) https://mobile3.gameassists.com.ar/MobileWebServices_40_AR/casino/game/launch/quickcasinodemomit1arb/MinesV98Desktop/en?casinoid=37919&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&host=desktop
+[Italy] (V96) https://mobile3.gameassists.com.ar/MobileWebServices_40_AR/casino/game/launch/quickcasinodemomit1arb/MinesDesktop/en?casinoid=37919&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&host=desktop
+[Italy] (V94) https://mobile3.gameassists.com.ar/MobileWebServices_40_AR/casino/game/launch/quickcasinodemomit1arb/MinesV94Desktop/en?casinoid=37919&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&host=desktop
+
+[Italy] (V98) https://mobile3.gameassists.com.ar/MobileWebServices_40_AR/casino/game/launch/quickcasinodemomit1arb/MinesV98/en?casinoid=37919&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&host=mobile
+[Italy] (V96) https://mobile3.gameassists.com.ar/MobileWebServices_40_AR/casino/game/launch/quickcasinodemomit1arb/Mines/en?casinoid=37919&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&host=mobile
+[Italy] (V94) https://mobile3.gameassists.com.ar/MobileWebServices_40_AR/casino/game/launch/quickcasinodemomit1arb/MinesV94/en?casinoid=37919&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&host=mobile
+
+[Netherlands] (V98) https://mobile2.gameassists.nl/MobileWebServices_40_NL/casino/game/launch/totonl/MinesV98Desktop/en?casinoid=36319&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+[Netherlands] (V96) https://mobile2.gameassists.nl/MobileWebServices_40_NL/casino/game/launch/totonl/MinesDesktop/en?casinoid=36319&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+[Netherlands] (V94) https://mobile2.gameassists.nl/MobileWebServices_40_NL/casino/game/launch/totonl/MinesV94Desktop/en?casinoid=36319&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Netherlands] (V98) https://mobile2.gameassists.nl/MobileWebServices_40_NL/casino/game/launch/totonl/MinesV98/en?casinoid=36319&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+[Netherlands] (V96) https://mobile2.gameassists.nl/MobileWebServices_40_NL/casino/game/launch/totonl/Mines/en?casinoid=36319&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+[Netherlands] (V94) https://mobile2.gameassists.nl/MobileWebServices_40_NL/casino/game/launch/totonl/MinesV94/en?casinoid=36319&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Netherlands] (V98) https://mobile2.gameassists.ch/MobileWebServices_40_CH/casino/game/launch/qfdemomal2che/MinesV98Desktop/en?casinoid=33196&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines&ignoreGameSettingErrors=true&testing=true
+[Netherlands] (V96) https://mobile2.gameassists.ch/MobileWebServices_40_CH/casino/game/launch/qfdemomal2che/MinesDesktop/en?casinoid=33196&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines&ignoreGameSettingErrors=true&testing=true
+[Netherlands] (V94) https://mobile2.gameassists.ch/MobileWebServices_40_CH/casino/game/launch/qfdemomal2che/MinesV94Desktop/en?casinoid=33196&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines&ignoreGameSettingErrors=true&testing=true
+
+[Netherlands] (V98) https://mobile2.gameassists.ch/MobileWebServices_40_CH/casino/game/launch/qfdemomal2che/MinesV98/en?casinoid=33196&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines&ignoreGameSettingErrors=true&testing=true
+[Netherlands] (V96) https://mobile2.gameassists.ch/MobileWebServices_40_CH/casino/game/launch/qfdemomal2che/Mines/en?casinoid=33196&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines&ignoreGameSettingErrors=true&testing=true
+[Netherlands] (V94) https://mobile2.gameassists.ch/MobileWebServices_40_CH/casino/game/launch/qfdemomal2che/MinesV94/en?casinoid=33196&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines&ignoreGameSettingErrors=true&testing=true
+
+[United Kingdom] (V98) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/luxury_uk_desktop/MinesV98Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines&ignoreGameSettingErrors=true&testing=true
+[United Kingdom] (V96) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/luxury_uk_desktop/MinesDesktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines&ignoreGameSettingErrors=true&testing=true
+[United Kingdom] (V94) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/luxury_uk_desktop/MinesV94Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines&ignoreGameSettingErrors=true&testing=true
+
+[United Kingdom] (V98) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/luxury/MinesV98/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines&ignoreGameSettingErrors=true&testing=true
+[United Kingdom] (V96) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/luxury/Mines/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines&ignoreGameSettingErrors=true&testing=true
+[United Kingdom] (V94) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/luxury/MinesV94/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines&ignoreGameSettingErrors=true&testing=true
+
+[United Kingdom] (V98) https://mobile9.gameassists.co.uk/mobilewebservices_40/casino/game/launch/32red_uk_desktop/MinesV98Desktop/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines&ignoreGameSettingErrors=true&testing=true
+[United Kingdom] (V96) https://mobile9.gameassists.co.uk/mobilewebservices_40/casino/game/launch/32red_uk_desktop/MinesDesktop/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines&ignoreGameSettingErrors=true&testing=true
+[United Kingdom] (V94) https://mobile9.gameassists.co.uk/mobilewebservices_40/casino/game/launch/32red_uk_desktop/MinesV94Desktop/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines&ignoreGameSettingErrors=true&testing=true
+
+[United Kingdom] (V98) https://mobile9.gameassists.co.uk/mobilewebservices_40/casino/game/launch/32red/MinesV98/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines&ignoreGameSettingErrors=true&testing=true
+[United Kingdom] (V96) https://mobile9.gameassists.co.uk/mobilewebservices_40/casino/game/launch/32red/Mines/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines&ignoreGameSettingErrors=true&testing=true
+[United Kingdom] (V94) https://mobile9.gameassists.co.uk/mobilewebservices_40/casino/game/launch/32red/MinesV94/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines&ignoreGameSettingErrors=true&testing=true
+
+[Latvia] (V98) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/viensviensuatlv/MinesV98Desktop/en?casinoid=22613&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines&ignoreGameSettingErrors=true&testing=true
+[Latvia] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/viensviensuatlv/MinesDesktop/en?casinoid=22613&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines&ignoreGameSettingErrors=true&testing=true
+[Latvia] (V94) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/viensviensuatlv/MinesV94Desktop/en?casinoid=22613&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines&ignoreGameSettingErrors=true&testing=true
+
+[Latvia] (V98) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/viensviensuatlv/MinesV98/en?casinoid=22613&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines&ignoreGameSettingErrors=true&testing=true
+[Latvia] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/viensviensuatlv/Mines/en?casinoid=22613&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines&ignoreGameSettingErrors=true&testing=true
+[Latvia] (V94) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/viensviensuatlv/MinesV94/en?casinoid=22613&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines&ignoreGameSettingErrors=true&testing=true
+
+[Hungary] (V98) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/qfblockingtemplateuathum/MinesV98Desktop/en?casinoid=29422&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines&ignoreGameSettingErrors=true&testing=true
+[Hungary] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/qfblockingtemplateuathum/MinesDesktop/en?casinoid=29422&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines&ignoreGameSettingErrors=true&testing=true
+[Hungary] (V94) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/qfblockingtemplateuathum/MinesV94Desktop/en?casinoid=29422&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines&ignoreGameSettingErrors=true&testing=true
+
+[Hungary] (V98) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/qfblockingtemplateuathum/MinesV98/en?casinoid=29422&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines&ignoreGameSettingErrors=true&testing=true
+[Hungary] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/qfblockingtemplateuathum/Mines/en?casinoid=29422&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines&ignoreGameSettingErrors=true&testing=true
+[Hungary] (V94) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/qfblockingtemplateuathum/MinesV94/en?casinoid=29422&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines&ignoreGameSettingErrors=true&testing=true
+
+[Lithuania] (V98) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/qfblockingtemplateuatltm/MinesV98Desktop/en?casinoid=29423&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines&ignoreGameSettingErrors=true&testing=true
+[Lithuania] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/qfblockingtemplateuatltm/MinesDesktop/en?casinoid=29423&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines&ignoreGameSettingErrors=true&testing=true
+[Lithuania] (V94) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/qfblockingtemplateuatltm/MinesV94Desktop/en?casinoid=29423&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines&ignoreGameSettingErrors=true&testing=true
+
+[Lithuania] (V98) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/qfblockingtemplateuatltm/MinesV98/en?casinoid=29423&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines&ignoreGameSettingErrors=true&testing=true
+[Lithuania] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/qfblockingtemplateuatltm/Mines/en?casinoid=29423&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines&ignoreGameSettingErrors=true&testing=true
+[Lithuania] (V94) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/qfblockingtemplateuatltm/MinesV94/en?casinoid=29423&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines&ignoreGameSettingErrors=true&testing=true
+
+[Lithuania] (V98) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/qfblockingtemplateuatcol/MinesV98Desktop/en?casinoid=29420&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines&ignoreGameSettingErrors=true&testing=true
+[Lithuania] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/qfblockingtemplateuatcol/MinesDesktop/en?casinoid=29420&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines&ignoreGameSettingErrors=true&testing=true
+[Lithuania] (V94) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/qfblockingtemplateuatcol/MinesV94Desktop/en?casinoid=29420&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines&ignoreGameSettingErrors=true&testing=true
+
+[Lithuania] (V98) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/qfblockingtemplateuatcol/MinesV98/en?casinoid=29420&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines&ignoreGameSettingErrors=true&testing=true
+[Lithuania] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/qfblockingtemplateuatcol/Mines/en?casinoid=29420&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines&ignoreGameSettingErrors=true&testing=true
+[Lithuania] (V94) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/qfblockingtemplateuatcol/MinesV94/en?casinoid=29420&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines&ignoreGameSettingErrors=true&testing=true
+
+[C		zech] (V98) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/synottipuatcz/MinesV98Desktop/en?casinoid=30329&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines&ignoreGameSettingErrors=true&testing=true
+[C		zech] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/synottipuatcz/MinesDesktop/en?casinoid=30329&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines&ignoreGameSettingErrors=true&testing=true
+[C		zech] (V94) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/synottipuatcz/MinesV94Desktop/en?casinoid=30329&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines&ignoreGameSettingErrors=true&testing=true
+
+[C		zech] (V98) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/synottipuatcz/MinesV98/en?casinoid=30329&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines&ignoreGameSettingErrors=true&testing=true
+[C		zech] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/synottipuatcz/Mines/en?casinoid=30329&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines&ignoreGameSettingErrors=true&testing=true
+[C		zech] (V94) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/synottipuatcz/MinesV94/en?casinoid=30329&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines&ignoreGameSettingErrors=true&testing=true
+
+[Dotcom] (V98) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/rubyfortune_desktop/MinesV98Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&ignoreGameSettingErrors=true&testing=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines
+[Dotcom] (V96) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/rubyfortune_desktop/MinesDesktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&ignoreGameSettingErrors=true&testing=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines
+[Dotcom] (V94) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/rubyfortune_desktop/MinesV94Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&ignoreGameSettingErrors=true&testing=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines
+
+[Dotcom] (V98) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/zodiac_desktop/MinesV98Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&GameVersion=Mines_Lume_1_8_0_115&ignoreGameSettingErrors=true&testing=true
+[Dotcom] (V96) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/zodiac_desktop/MinesDesktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&GameVersion=Mines_Lume_1_8_0_115&ignoreGameSettingErrors=true&testing=true
+[Dotcom] (V94) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/zodiac_desktop/MinesV94Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&GameVersion=Mines_Lume_1_8_0_115&ignoreGameSettingErrors=true&testing=true
+
+[Dotcom] (V98) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/zodiac/MinesV98/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=Mines_Lume_1_8_0_115&ignoreGameSettingErrors=true&testing=true
+[Dotcom] (V96) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/zodiac/Mines/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=Mines_Lume_1_8_0_115&ignoreGameSettingErrors=true&testing=true
+[Dotcom] (V94) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/zodiac/MinesV94/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=Mines_Lume_1_8_0_115&ignoreGameSettingErrors=true&testing=true
+
+[Peru] (V98) https://mobile32.gameassists.pe/MobileWebServices_40_PE/casino/game/launch/mgsshowcaseuatper/MinesV98Desktop/en?logintype=VanguardSessionToken&authtoken=token
+[Peru] (V96) https://mobile32.gameassists.pe/MobileWebServices_40_PE/casino/game/launch/mgsshowcaseuatper/MinesDesktop/en?logintype=VanguardSessionToken&authtoken=token
+[Peru] (V94) https://mobile32.gameassists.pe/MobileWebServices_40_PE/casino/game/launch/mgsshowcaseuatper/MinesV94Desktop/en?logintype=VanguardSessionToken&authtoken=token
+
+[Peru] (V98) https://mobile32.gameassists.pe/MobileWebServices_40_PE/casino/game/launch/mgsshowcaseuatper/MinesV98/en?logintype=VanguardSessionToken&authtoken=token
+[Peru] (V96) https://mobile32.gameassists.pe/MobileWebServices_40_PE/casino/game/launch/mgsshowcaseuatper/Mines/en?logintype=VanguardSessionToken&authtoken=token
+[Peru] (V94) https://mobile32.gameassists.pe/MobileWebServices_40_PE/casino/game/launch/mgsshowcaseuatper/MinesV94/en?logintype=VanguardSessionToken&authtoken=token
+
+[Italy] (V98) https://mobile2.gameassists.it/MobileWebServices_40_IT/casino/game/launch/mgsshowcasemalit/MinesV98Desktop/en?casinoid=22905&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines
+[Italy] (V96) https://mobile2.gameassists.it/MobileWebServices_40_IT/casino/game/launch/mgsshowcasemalit/MinesDesktop/en?casinoid=22905&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines
+[Italy] (V94) https://mobile2.gameassists.it/MobileWebServices_40_IT/casino/game/launch/mgsshowcasemalit/MinesV94Desktop/en?casinoid=22905&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines
+
+[Italy] (V98) https://mobile2.gameassists.it/MobileWebServices_40_IT/casino/game/launch/mgsshowcasemalit/MinesV98/en?casinoid=22905&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines
+[Italy] (V96) https://mobile2.gameassists.it/MobileWebServices_40_IT/casino/game/launch/mgsshowcasemalit/Mines/en?casinoid=22905&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines
+[Italy] (V94) https://mobile2.gameassists.it/MobileWebServices_40_IT/casino/game/launch/mgsshowcasemalit/MinesV94/en?casinoid=22905&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines
+
+[Spain] (V98) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/betway_es_desktop/MinesV98Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines
+[Spain] (V96) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/betway_es_desktop/MinesDesktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines
+[Spain] (V94) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/betway_es_desktop/MinesV94Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines
+
+[Spain] (V98) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/betwaySpain/MinesV98/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines
+[Spain] (V96) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/betwaySpain/Mines/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines
+[Spain] (V94) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/betwaySpain/MinesV94/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=Mines_Lume_1_8_0_115&gamepath=/mgs/Mines
+

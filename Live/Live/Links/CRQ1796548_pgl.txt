@@ -1,0 +1,263 @@
+CRQ Number: CRQ1796548
+Target URL: https://www.gametechnology.io/games/3735/projects/21545/test/signoff
+Game Name: LightningFortunesTapnCash
+Client Name: Lume
+Release Version: 1.0.0.65
+Variant Selected: V96, V94, V92
+
+Market to Variant Map:
+Alderney -> V96, V94, V92
+Argentina - Buenos Aires City -> V96, V94, V92
+Argentina - Buenos Aires Province -> V96, V94, V92
+Argentina - Cordoba Province -> V96, V94, V92
+Belgium -> V96, V94, V92
+Brazil -> V96, V94, V92
+Bulgaria -> V96, V94, V92
+Connecticut -> V96, V94, V92
+Croatia -> V96, V94, V92
+Dotcom -> V96, V94, V92
+Gibraltar -> V96, V94, V92
+Greece -> V96, V94, V92
+Isle of Man -> V96, V94, V92
+Italy -> V96, V94, V92
+Malta -> V96, V94, V92
+Michigan -> V96, V94, V92
+Netherlands -> V96, V94, V92
+New Jersey -> V96, V94, V92
+Ontario -> V96, V94, V92
+Pennsylvania -> V96, V94, V92
+Peru -> V96, V94, V92
+Romania -> V96, V94, V92
+Spain -> V96, V94, V92
+Switzerland -> V96, V94, V92
+United Kingdom -> V96, V94, V92
+
+Normal CRQ Market Links:
+[Sweden] (V96) https://mobile2.gameassists.se/MobileWebServices_40_SE/casino/game/launch/qfdemomal2swm/LightningFortunesTapnCashDesktop/en?casinoid=33190&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash&ignoreGameSettingErrors=true&testing=true
+[Sweden] (V94) https://mobile2.gameassists.se/MobileWebServices_40_SE/casino/game/launch/qfdemomal2swm/LightningFortunesTapnCashV94Desktop/en?casinoid=33190&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash&ignoreGameSettingErrors=true&testing=true
+[Sweden] (V92) https://mobile2.gameassists.se/MobileWebServices_40_SE/casino/game/launch/qfdemomal2swm/LightningFortunesTapnCashV92Desktop/en?casinoid=33190&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash&ignoreGameSettingErrors=true&testing=true
+
+[Sweden] (V96) https://mobile2.gameassists.se/MobileWebServices_40_SE/casino/game/launch/qfdemomal2swm/LightningFortunesTapnCash/en?casinoid=33190&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash&ignoreGameSettingErrors=true&testing=true
+[Sweden] (V94) https://mobile2.gameassists.se/MobileWebServices_40_SE/casino/game/launch/qfdemomal2swm/LightningFortunesTapnCashV94/en?casinoid=33190&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash&ignoreGameSettingErrors=true&testing=true
+[Sweden] (V92) https://mobile2.gameassists.se/MobileWebServices_40_SE/casino/game/launch/qfdemomal2swm/LightningFortunesTapnCashV92/en?casinoid=33190&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash&ignoreGameSettingErrors=true&testing=true
+
+[Belgium] (V96) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/qfdemomal2bel/LightningFortunesTapnCashDesktop/en?casinoid=33193&ispracticeplay=true&logintype=anguardSessionToken&isrgi=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash
+[Belgium] (V94) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/qfdemomal2bel/LightningFortunesTapnCashV94Desktop/en?casinoid=33193&ispracticeplay=true&logintype=anguardSessionToken&isrgi=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash
+[Belgium] (V92) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/qfdemomal2bel/LightningFortunesTapnCashV92Desktop/en?casinoid=33193&ispracticeplay=true&logintype=anguardSessionToken&isrgi=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash
+
+[Belgium] (V96) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/qfdemomal2bel/LightningFortunesTapnCash/en?casinoid=33193&ispracticeplay=true&logintype=anguardSessionToken&isrgi=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash
+[Belgium] (V94) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/qfdemomal2bel/LightningFortunesTapnCashV94/en?casinoid=33193&ispracticeplay=true&logintype=anguardSessionToken&isrgi=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash
+[Belgium] (V92) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/qfdemomal2bel/LightningFortunesTapnCashV92/en?casinoid=33193&ispracticeplay=true&logintype=anguardSessionToken&isrgi=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash
+
+[Croatia] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/mgsshowcaseuatcrm/LightningFortunesTapnCashDesktop/en?casinoid=31599&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash&ignoreGameSettingErrors=true&testing=true
+[Croatia] (V94) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/mgsshowcaseuatcrm/LightningFortunesTapnCashV94Desktop/en?casinoid=31599&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash&ignoreGameSettingErrors=true&testing=true
+[Croatia] (V92) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/mgsshowcaseuatcrm/LightningFortunesTapnCashV92Desktop/en?casinoid=31599&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash&ignoreGameSettingErrors=true&testing=true
+
+[Croatia] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/mgsshowcaseuatcrm/LightningFortunesTapnCash/en?casinoid=31599&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash&ignoreGameSettingErrors=true&testing=true
+[Croatia] (V94) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/mgsshowcaseuatcrm/LightningFortunesTapnCashV94/en?casinoid=31599&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash&ignoreGameSettingErrors=true&testing=true
+[Croatia] (V92) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/mgsshowcaseuatcrm/LightningFortunesTapnCashV92/en?casinoid=31599&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash&ignoreGameSettingErrors=true&testing=true
+
+[Argentina - Cordoba Province] (V96) https://mobile3.gameassists.com.ar/MobileWebServices_40_AR/casino/game/launch/mgsshowcasemit3arx/LightningFortunesTapnCashDesktop/en?casinoid=1866&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+[Argentina - Cordoba Province] (V94) https://mobile3.gameassists.com.ar/MobileWebServices_40_AR/casino/game/launch/mgsshowcasemit3arx/LightningFortunesTapnCashV94Desktop/en?casinoid=1866&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+[Argentina - Cordoba Province] (V92) https://mobile3.gameassists.com.ar/MobileWebServices_40_AR/casino/game/launch/mgsshowcasemit3arx/LightningFortunesTapnCashV92Desktop/en?casinoid=1866&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Argentina - Cordoba Province] (V96) https://mobile3.gameassists.com.ar/MobileWebServices_40_AR/casino/game/launch/mgsshowcasemit3arx/LightningFortunesTapnCash/en?casinoid=1866&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+[Argentina - Cordoba Province] (V94) https://mobile3.gameassists.com.ar/MobileWebServices_40_AR/casino/game/launch/mgsshowcasemit3arx/LightningFortunesTapnCashV94/en?casinoid=1866&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+[Argentina - Cordoba Province] (V92) https://mobile3.gameassists.com.ar/MobileWebServices_40_AR/casino/game/launch/mgsshowcasemit3arx/LightningFortunesTapnCashV92/en?casinoid=1866&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Portugal] (V96) https://mobile2.gameassists.pt/MobileWebServices_40_PT/casino/game/launch/quickfirerdemormpt/LightningFortunesTapnCashDesktop/en?casinoid=31806&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+[Portugal] (V94) https://mobile2.gameassists.pt/MobileWebServices_40_PT/casino/game/launch/quickfirerdemormpt/LightningFortunesTapnCashV94Desktop/en?casinoid=31806&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+[Portugal] (V92) https://mobile2.gameassists.pt/MobileWebServices_40_PT/casino/game/launch/quickfirerdemormpt/LightningFortunesTapnCashV92Desktop/en?casinoid=31806&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Portugal] (V96) https://mobile2.gameassists.pt/MobileWebServices_40_PT/casino/game/launch/quickfirerdemormpt/LightningFortunesTapnCash/en?casinoid=31806&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+[Portugal] (V94) https://mobile2.gameassists.pt/MobileWebServices_40_PT/casino/game/launch/quickfirerdemormpt/LightningFortunesTapnCashV94/en?casinoid=31806&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+[Portugal] (V92) https://mobile2.gameassists.pt/MobileWebServices_40_PT/casino/game/launch/quickfirerdemormpt/LightningFortunesTapnCashV92/en?casinoid=31806&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Bulgaria] (V96) http://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/BetwayBulgariaDesktop/LightningFortunesTapnCashDesktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&ignoreGameSettingErrors=true&testing=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash
+[Bulgaria] (V94) http://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/BetwayBulgariaDesktop/LightningFortunesTapnCashV94Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&ignoreGameSettingErrors=true&testing=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash
+[Bulgaria] (V92) http://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/BetwayBulgariaDesktop/LightningFortunesTapnCashV92Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&ignoreGameSettingErrors=true&testing=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash
+
+[Bulgaria] (V96) http://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/BetwayBulgariaMobile/LightningFortunesTapnCash/en?logintype=fullupe&password=demo&username=demo&host=mobile&ignoreGameSettingErrors=true&testing=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash
+[Bulgaria] (V94) http://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/BetwayBulgariaMobile/LightningFortunesTapnCashV94/en?logintype=fullupe&password=demo&username=demo&host=mobile&ignoreGameSettingErrors=true&testing=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash
+[Bulgaria] (V92) http://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/BetwayBulgariaMobile/LightningFortunesTapnCashV92/en?logintype=fullupe&password=demo&username=demo&host=mobile&ignoreGameSettingErrors=true&testing=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash
+
+[Argentina - Buenos Aires City] (V96) https://redirector3.valueactive.eu/Casino/Default.aspx?applicationid=4123&serverid=36628&gameid=LightningFortunesTapnCashDesktop&playmode=demo&ul=en
+[Argentina - Buenos Aires City] (V94) https://redirector3.valueactive.eu/Casino/Default.aspx?applicationid=4123&serverid=36628&gameid=LightningFortunesTapnCashV94Desktop&playmode=demo&ul=en
+[Argentina - Buenos Aires City] (V92) https://redirector3.valueactive.eu/Casino/Default.aspx?applicationid=4123&serverid=36628&gameid=LightningFortunesTapnCashV92Desktop&playmode=demo&ul=en
+
+[Argentina - Buenos Aires City] (V96) https://redirector3.valueactive.eu/Casino/Default.aspx?applicationid=4123&serverid=36628&gameid=LightningFortunesTapnCash&playmode=demo&ul=en
+[Argentina - Buenos Aires City] (V94) https://redirector3.valueactive.eu/Casino/Default.aspx?applicationid=4123&serverid=36628&gameid=LightningFortunesTapnCashV94&playmode=demo&ul=en
+[Argentina - Buenos Aires City] (V92) https://redirector3.valueactive.eu/Casino/Default.aspx?applicationid=4123&serverid=36628&gameid=LightningFortunesTapnCashV92&playmode=demo&ul=en
+
+[Denmark] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/mgsshowcaseioadk/LightningFortunesTapnCashDesktop/en?casinoid=22933&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+[Denmark] (V94) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/mgsshowcaseioadk/LightningFortunesTapnCashV94Desktop/en?casinoid=22933&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+[Denmark] (V92) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/mgsshowcaseioadk/LightningFortunesTapnCashV92Desktop/en?casinoid=22933&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Denmark] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/mgsshowcaseioadk/LightningFortunesTapnCash/en?casinoid=22933&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+[Denmark] (V94) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/mgsshowcaseioadk/LightningFortunesTapnCashV94/en?casinoid=22933&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+[Denmark] (V92) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/mgsshowcaseioadk/LightningFortunesTapnCashV92/en?casinoid=22933&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Romania] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/winmastersuatro/LightningFortunesTapnCashDesktop/en?casinoid=33058&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+[Romania] (V94) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/winmastersuatro/LightningFortunesTapnCashV94Desktop/en?casinoid=33058&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+[Romania] (V92) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/winmastersuatro/LightningFortunesTapnCashV92Desktop/en?casinoid=33058&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Romania] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/winmastersuatro/LightningFortunesTapnCash/en?casinoid=33058&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+[Romania] (V94) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/winmastersuatro/LightningFortunesTapnCashV94/en?casinoid=33058&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+[Romania] (V92) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/winmastersuatro/LightningFortunesTapnCashV92/en?casinoid=33058&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Ontario] (V96) https://mobile2.gameassists-ca.com/MobileWebServices_40_CAON/casino/game/launch/JackpotCity_CAON_Desktop/LightningFortunesTapnCashDesktop/en?ispracticeplay=false&loginType=FullUPE&password=demo&username=demo&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash
+[Ontario] (V94) https://mobile2.gameassists-ca.com/MobileWebServices_40_CAON/casino/game/launch/JackpotCity_CAON_Desktop/LightningFortunesTapnCashV94Desktop/en?ispracticeplay=false&loginType=FullUPE&password=demo&username=demo&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash
+[Ontario] (V92) https://mobile2.gameassists-ca.com/MobileWebServices_40_CAON/casino/game/launch/JackpotCity_CAON_Desktop/LightningFortunesTapnCashV92Desktop/en?ispracticeplay=false&loginType=FullUPE&password=demo&username=demo&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash
+
+[Ontario] (V96) https://mobile2.gameassists-ca.com/MobileWebServices_40_CAON/casino/game/launch/JackpotCity_CAON_Mobile/LightningFortunesTapnCash/en?ispracticeplay=false&loginType=FullUPE&password=demo&username=demo&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash
+[Ontario] (V94) https://mobile2.gameassists-ca.com/MobileWebServices_40_CAON/casino/game/launch/JackpotCity_CAON_Mobile/LightningFortunesTapnCashV94/en?ispracticeplay=false&loginType=FullUPE&password=demo&username=demo&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash
+[Ontario] (V92) https://mobile2.gameassists-ca.com/MobileWebServices_40_CAON/casino/game/launch/JackpotCity_CAON_Mobile/LightningFortunesTapnCashV92/en?ispracticeplay=false&loginType=FullUPE&password=demo&username=demo&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash
+
+[Malta] (V96) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/rubyfortune_desktop/LightningFortunesTapnCashDesktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&ignoreGameSettingErrors=true&testing=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash
+[Malta] (V94) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/rubyfortune_desktop/LightningFortunesTapnCashV94Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&ignoreGameSettingErrors=true&testing=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash
+[Malta] (V92) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/rubyfortune_desktop/LightningFortunesTapnCashV92Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&ignoreGameSettingErrors=true&testing=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash
+
+[Malta] (V96) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/rubyfortune/LightningFortunesTapnCash/en?logintype=fullupe&password=demo&username=demo&host=mobile&ignoreGameSettingErrors=true&testing=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash
+[Malta] (V94) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/rubyfortune/LightningFortunesTapnCashV94/en?logintype=fullupe&password=demo&username=demo&host=mobile&ignoreGameSettingErrors=true&testing=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash
+[Malta] (V92) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/rubyfortune/LightningFortunesTapnCashV92/en?logintype=fullupe&password=demo&username=demo&host=mobile&ignoreGameSettingErrors=true&testing=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash
+
+[Greece] (V96) https://mobile2.risemi.net/MobileWebServices_40/casino/game/launch/mgsshowcasemal2grc/LightningFortunesTapnCashDesktop/en?casinoid=37036&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash
+[Greece] (V94) https://mobile2.risemi.net/MobileWebServices_40/casino/game/launch/mgsshowcasemal2grc/LightningFortunesTapnCashV94Desktop/en?casinoid=37036&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash
+[Greece] (V92) https://mobile2.risemi.net/MobileWebServices_40/casino/game/launch/mgsshowcasemal2grc/LightningFortunesTapnCashV92Desktop/en?casinoid=37036&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash
+
+[Greece] (V96) https://mobile2.risemi.net/MobileWebServices_40/casino/game/launch/mgsshowcasemal2grc/LightningFortunesTapnCash/en?casinoid=37036&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash
+[Greece] (V94) https://mobile2.risemi.net/MobileWebServices_40/casino/game/launch/mgsshowcasemal2grc/LightningFortunesTapnCashV94/en?casinoid=37036&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash
+[Greece] (V92) https://mobile2.risemi.net/MobileWebServices_40/casino/game/launch/mgsshowcasemal2grc/LightningFortunesTapnCashV92/en?casinoid=37036&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash
+
+[Spain] (V96) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/betway_es_desktop/LightningFortunesTapnCashDesktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash
+[Spain] (V94) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/betway_es_desktop/LightningFortunesTapnCashV94Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash
+[Spain] (V92) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/betway_es_desktop/LightningFortunesTapnCashV92Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash
+
+[Spain] (V96) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/betwaySpain/LightningFortunesTapnCash/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash
+[Spain] (V94) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/betwaySpain/LightningFortunesTapnCashV94/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash
+[Spain] (V92) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/betwaySpain/LightningFortunesTapnCashV92/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash
+
+[Italy] (V96) https://mobile2.gameassists.it/MobileWebServices_40_IT/casino/game/launch/mgsshowcasemalit/LightningFortunesTapnCashDesktop/en?casinoid=22905&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash
+[Italy] (V94) https://mobile2.gameassists.it/MobileWebServices_40_IT/casino/game/launch/mgsshowcasemalit/LightningFortunesTapnCashV94Desktop/en?casinoid=22905&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash
+[Italy] (V92) https://mobile2.gameassists.it/MobileWebServices_40_IT/casino/game/launch/mgsshowcasemalit/LightningFortunesTapnCashV92Desktop/en?casinoid=22905&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash
+
+[Italy] (V96) https://mobile2.gameassists.it/MobileWebServices_40_IT/casino/game/launch/mgsshowcasemalit/LightningFortunesTapnCash/en?casinoid=22905&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash
+[Italy] (V94) https://mobile2.gameassists.it/MobileWebServices_40_IT/casino/game/launch/mgsshowcasemalit/LightningFortunesTapnCashV94/en?casinoid=22905&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash
+[Italy] (V92) https://mobile2.gameassists.it/MobileWebServices_40_IT/casino/game/launch/mgsshowcasemalit/LightningFortunesTapnCashV92/en?casinoid=22905&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash
+
+[Italy] (V96) https://mobile3.gameassists.com.ar/MobileWebServices_40_AR/casino/game/launch/quickcasinodemomit1arb/LightningFortunesTapnCashDesktop/en?casinoid=37919&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&host=desktop
+[Italy] (V94) https://mobile3.gameassists.com.ar/MobileWebServices_40_AR/casino/game/launch/quickcasinodemomit1arb/LightningFortunesTapnCashV94Desktop/en?casinoid=37919&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&host=desktop
+[Italy] (V92) https://mobile3.gameassists.com.ar/MobileWebServices_40_AR/casino/game/launch/quickcasinodemomit1arb/LightningFortunesTapnCashV92Desktop/en?casinoid=37919&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&host=desktop
+
+[Italy] (V96) https://mobile3.gameassists.com.ar/MobileWebServices_40_AR/casino/game/launch/quickcasinodemomit1arb/LightningFortunesTapnCash/en?casinoid=37919&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&host=mobile
+[Italy] (V94) https://mobile3.gameassists.com.ar/MobileWebServices_40_AR/casino/game/launch/quickcasinodemomit1arb/LightningFortunesTapnCashV94/en?casinoid=37919&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&host=mobile
+[Italy] (V92) https://mobile3.gameassists.com.ar/MobileWebServices_40_AR/casino/game/launch/quickcasinodemomit1arb/LightningFortunesTapnCashV92/en?casinoid=37919&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&host=mobile
+
+[Netherlands] (V96) https://mobile2.gameassists.nl/MobileWebServices_40_NL/casino/game/launch/totonl/LightningFortunesTapnCashDesktop/en?casinoid=36319&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+[Netherlands] (V94) https://mobile2.gameassists.nl/MobileWebServices_40_NL/casino/game/launch/totonl/LightningFortunesTapnCashV94Desktop/en?casinoid=36319&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+[Netherlands] (V92) https://mobile2.gameassists.nl/MobileWebServices_40_NL/casino/game/launch/totonl/LightningFortunesTapnCashV92Desktop/en?casinoid=36319&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Netherlands] (V96) https://mobile2.gameassists.nl/MobileWebServices_40_NL/casino/game/launch/totonl/LightningFortunesTapnCash/en?casinoid=36319&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+[Netherlands] (V94) https://mobile2.gameassists.nl/MobileWebServices_40_NL/casino/game/launch/totonl/LightningFortunesTapnCashV94/en?casinoid=36319&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+[Netherlands] (V92) https://mobile2.gameassists.nl/MobileWebServices_40_NL/casino/game/launch/totonl/LightningFortunesTapnCashV92/en?casinoid=36319&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Netherlands] (V96) https://mobile2.gameassists.ch/MobileWebServices_40_CH/casino/game/launch/qfdemomal2che/LightningFortunesTapnCashDesktop/en?casinoid=33196&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash&ignoreGameSettingErrors=true&testing=true
+[Netherlands] (V94) https://mobile2.gameassists.ch/MobileWebServices_40_CH/casino/game/launch/qfdemomal2che/LightningFortunesTapnCashV94Desktop/en?casinoid=33196&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash&ignoreGameSettingErrors=true&testing=true
+[Netherlands] (V92) https://mobile2.gameassists.ch/MobileWebServices_40_CH/casino/game/launch/qfdemomal2che/LightningFortunesTapnCashV92Desktop/en?casinoid=33196&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash&ignoreGameSettingErrors=true&testing=true
+
+[Netherlands] (V96) https://mobile2.gameassists.ch/MobileWebServices_40_CH/casino/game/launch/qfdemomal2che/LightningFortunesTapnCash/en?casinoid=33196&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash&ignoreGameSettingErrors=true&testing=true
+[Netherlands] (V94) https://mobile2.gameassists.ch/MobileWebServices_40_CH/casino/game/launch/qfdemomal2che/LightningFortunesTapnCashV94/en?casinoid=33196&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash&ignoreGameSettingErrors=true&testing=true
+[Netherlands] (V92) https://mobile2.gameassists.ch/MobileWebServices_40_CH/casino/game/launch/qfdemomal2che/LightningFortunesTapnCashV92/en?casinoid=33196&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash&ignoreGameSettingErrors=true&testing=true
+
+[United Kingdom] (V96) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/luxury_uk_desktop/LightningFortunesTapnCashDesktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash&ignoreGameSettingErrors=true&testing=true
+[United Kingdom] (V94) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/luxury_uk_desktop/LightningFortunesTapnCashV94Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash&ignoreGameSettingErrors=true&testing=true
+[United Kingdom] (V92) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/luxury_uk_desktop/LightningFortunesTapnCashV92Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash&ignoreGameSettingErrors=true&testing=true
+
+[United Kingdom] (V96) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/luxury/LightningFortunesTapnCash/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash&ignoreGameSettingErrors=true&testing=true
+[United Kingdom] (V94) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/luxury/LightningFortunesTapnCashV94/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash&ignoreGameSettingErrors=true&testing=true
+[United Kingdom] (V92) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/luxury/LightningFortunesTapnCashV92/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash&ignoreGameSettingErrors=true&testing=true
+
+[United Kingdom] (V96) https://mobile9.gameassists.co.uk/mobilewebservices_40/casino/game/launch/32red_uk_desktop/LightningFortunesTapnCashDesktop/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash&ignoreGameSettingErrors=true&testing=true
+[United Kingdom] (V94) https://mobile9.gameassists.co.uk/mobilewebservices_40/casino/game/launch/32red_uk_desktop/LightningFortunesTapnCashV94Desktop/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash&ignoreGameSettingErrors=true&testing=true
+[United Kingdom] (V92) https://mobile9.gameassists.co.uk/mobilewebservices_40/casino/game/launch/32red_uk_desktop/LightningFortunesTapnCashV92Desktop/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash&ignoreGameSettingErrors=true&testing=true
+
+[United Kingdom] (V96) https://mobile9.gameassists.co.uk/mobilewebservices_40/casino/game/launch/32red/LightningFortunesTapnCash/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash&ignoreGameSettingErrors=true&testing=true
+[United Kingdom] (V94) https://mobile9.gameassists.co.uk/mobilewebservices_40/casino/game/launch/32red/LightningFortunesTapnCashV94/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash&ignoreGameSettingErrors=true&testing=true
+[United Kingdom] (V92) https://mobile9.gameassists.co.uk/mobilewebservices_40/casino/game/launch/32red/LightningFortunesTapnCashV92/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash&ignoreGameSettingErrors=true&testing=true
+
+[Latvia] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/viensviensuatlv/LightningFortunesTapnCashDesktop/en?casinoid=22613&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash&ignoreGameSettingErrors=true&testing=true
+[Latvia] (V94) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/viensviensuatlv/LightningFortunesTapnCashV94Desktop/en?casinoid=22613&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash&ignoreGameSettingErrors=true&testing=true
+[Latvia] (V92) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/viensviensuatlv/LightningFortunesTapnCashV92Desktop/en?casinoid=22613&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash&ignoreGameSettingErrors=true&testing=true
+
+[Latvia] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/viensviensuatlv/LightningFortunesTapnCash/en?casinoid=22613&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash&ignoreGameSettingErrors=true&testing=true
+[Latvia] (V94) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/viensviensuatlv/LightningFortunesTapnCashV94/en?casinoid=22613&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash&ignoreGameSettingErrors=true&testing=true
+[Latvia] (V92) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/viensviensuatlv/LightningFortunesTapnCashV92/en?casinoid=22613&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash&ignoreGameSettingErrors=true&testing=true
+
+[Hungary] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/qfblockingtemplateuathum/LightningFortunesTapnCashDesktop/en?casinoid=29422&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash&ignoreGameSettingErrors=true&testing=true
+[Hungary] (V94) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/qfblockingtemplateuathum/LightningFortunesTapnCashV94Desktop/en?casinoid=29422&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash&ignoreGameSettingErrors=true&testing=true
+[Hungary] (V92) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/qfblockingtemplateuathum/LightningFortunesTapnCashV92Desktop/en?casinoid=29422&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash&ignoreGameSettingErrors=true&testing=true
+
+[Hungary] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/qfblockingtemplateuathum/LightningFortunesTapnCash/en?casinoid=29422&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash&ignoreGameSettingErrors=true&testing=true
+[Hungary] (V94) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/qfblockingtemplateuathum/LightningFortunesTapnCashV94/en?casinoid=29422&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash&ignoreGameSettingErrors=true&testing=true
+[Hungary] (V92) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/qfblockingtemplateuathum/LightningFortunesTapnCashV92/en?casinoid=29422&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash&ignoreGameSettingErrors=true&testing=true
+
+[Lithuania] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/qfblockingtemplateuatltm/LightningFortunesTapnCashDesktop/en?casinoid=29423&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash&ignoreGameSettingErrors=true&testing=true
+[Lithuania] (V94) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/qfblockingtemplateuatltm/LightningFortunesTapnCashV94Desktop/en?casinoid=29423&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash&ignoreGameSettingErrors=true&testing=true
+[Lithuania] (V92) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/qfblockingtemplateuatltm/LightningFortunesTapnCashV92Desktop/en?casinoid=29423&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash&ignoreGameSettingErrors=true&testing=true
+
+[Lithuania] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/qfblockingtemplateuatltm/LightningFortunesTapnCash/en?casinoid=29423&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash&ignoreGameSettingErrors=true&testing=true
+[Lithuania] (V94) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/qfblockingtemplateuatltm/LightningFortunesTapnCashV94/en?casinoid=29423&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash&ignoreGameSettingErrors=true&testing=true
+[Lithuania] (V92) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/qfblockingtemplateuatltm/LightningFortunesTapnCashV92/en?casinoid=29423&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash&ignoreGameSettingErrors=true&testing=true
+
+[Lithuania] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/qfblockingtemplateuatcol/LightningFortunesTapnCashDesktop/en?casinoid=29420&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash&ignoreGameSettingErrors=true&testing=true
+[Lithuania] (V94) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/qfblockingtemplateuatcol/LightningFortunesTapnCashV94Desktop/en?casinoid=29420&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash&ignoreGameSettingErrors=true&testing=true
+[Lithuania] (V92) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/qfblockingtemplateuatcol/LightningFortunesTapnCashV92Desktop/en?casinoid=29420&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash&ignoreGameSettingErrors=true&testing=true
+
+[Lithuania] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/qfblockingtemplateuatcol/LightningFortunesTapnCash/en?casinoid=29420&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash&ignoreGameSettingErrors=true&testing=true
+[Lithuania] (V94) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/qfblockingtemplateuatcol/LightningFortunesTapnCashV94/en?casinoid=29420&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash&ignoreGameSettingErrors=true&testing=true
+[Lithuania] (V92) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/qfblockingtemplateuatcol/LightningFortunesTapnCashV92/en?casinoid=29420&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash&ignoreGameSettingErrors=true&testing=true
+
+[C		zech] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/synottipuatcz/LightningFortunesTapnCashDesktop/en?casinoid=30329&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash&ignoreGameSettingErrors=true&testing=true
+[C		zech] (V94) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/synottipuatcz/LightningFortunesTapnCashV94Desktop/en?casinoid=30329&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash&ignoreGameSettingErrors=true&testing=true
+[C		zech] (V92) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/synottipuatcz/LightningFortunesTapnCashV92Desktop/en?casinoid=30329&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash&ignoreGameSettingErrors=true&testing=true
+
+[C		zech] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/synottipuatcz/LightningFortunesTapnCash/en?casinoid=30329&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash&ignoreGameSettingErrors=true&testing=true
+[C		zech] (V94) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/synottipuatcz/LightningFortunesTapnCashV94/en?casinoid=30329&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash&ignoreGameSettingErrors=true&testing=true
+[C		zech] (V92) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/synottipuatcz/LightningFortunesTapnCashV92/en?casinoid=30329&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash&ignoreGameSettingErrors=true&testing=true
+
+[Dotcom] (V96) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/rubyfortune_desktop/LightningFortunesTapnCashDesktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&ignoreGameSettingErrors=true&testing=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash
+[Dotcom] (V94) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/rubyfortune_desktop/LightningFortunesTapnCashV94Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&ignoreGameSettingErrors=true&testing=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash
+[Dotcom] (V92) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/rubyfortune_desktop/LightningFortunesTapnCashV92Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&ignoreGameSettingErrors=true&testing=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash
+
+[Dotcom] (V96) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/zodiac_desktop/LightningFortunesTapnCashDesktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&ignoreGameSettingErrors=true&testing=true
+[Dotcom] (V94) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/zodiac_desktop/LightningFortunesTapnCashV94Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&ignoreGameSettingErrors=true&testing=true
+[Dotcom] (V92) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/zodiac_desktop/LightningFortunesTapnCashV92Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&ignoreGameSettingErrors=true&testing=true
+
+[Dotcom] (V96) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/zodiac/LightningFortunesTapnCash/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&ignoreGameSettingErrors=true&testing=true
+[Dotcom] (V94) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/zodiac/LightningFortunesTapnCashV94/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&ignoreGameSettingErrors=true&testing=true
+[Dotcom] (V92) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/zodiac/LightningFortunesTapnCashV92/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&ignoreGameSettingErrors=true&testing=true
+
+[Peru] (V96) https://mobile32.gameassists.pe/MobileWebServices_40_PE/casino/game/launch/mgsshowcaseuatper/LightningFortunesTapnCashDesktop/en?logintype=VanguardSessionToken&authtoken=token
+[Peru] (V94) https://mobile32.gameassists.pe/MobileWebServices_40_PE/casino/game/launch/mgsshowcaseuatper/LightningFortunesTapnCashV94Desktop/en?logintype=VanguardSessionToken&authtoken=token
+[Peru] (V92) https://mobile32.gameassists.pe/MobileWebServices_40_PE/casino/game/launch/mgsshowcaseuatper/LightningFortunesTapnCashV92Desktop/en?logintype=VanguardSessionToken&authtoken=token
+
+[Peru] (V96) https://mobile32.gameassists.pe/MobileWebServices_40_PE/casino/game/launch/mgsshowcaseuatper/LightningFortunesTapnCash/en?logintype=VanguardSessionToken&authtoken=token
+[Peru] (V94) https://mobile32.gameassists.pe/MobileWebServices_40_PE/casino/game/launch/mgsshowcaseuatper/LightningFortunesTapnCashV94/en?logintype=VanguardSessionToken&authtoken=token
+[Peru] (V92) https://mobile32.gameassists.pe/MobileWebServices_40_PE/casino/game/launch/mgsshowcaseuatper/LightningFortunesTapnCashV92/en?logintype=VanguardSessionToken&authtoken=token
+
+[Italy] (V96) https://mobile2.gameassists.it/MobileWebServices_40_IT/casino/game/launch/mgsshowcasemalit/LightningFortunesTapnCashDesktop/en?casinoid=22905&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash
+[Italy] (V94) https://mobile2.gameassists.it/MobileWebServices_40_IT/casino/game/launch/mgsshowcasemalit/LightningFortunesTapnCashV94Desktop/en?casinoid=22905&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash
+[Italy] (V92) https://mobile2.gameassists.it/MobileWebServices_40_IT/casino/game/launch/mgsshowcasemalit/LightningFortunesTapnCashV92Desktop/en?casinoid=22905&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash
+
+[Italy] (V96) https://mobile2.gameassists.it/MobileWebServices_40_IT/casino/game/launch/mgsshowcasemalit/LightningFortunesTapnCash/en?casinoid=22905&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash
+[Italy] (V94) https://mobile2.gameassists.it/MobileWebServices_40_IT/casino/game/launch/mgsshowcasemalit/LightningFortunesTapnCashV94/en?casinoid=22905&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash
+[Italy] (V92) https://mobile2.gameassists.it/MobileWebServices_40_IT/casino/game/launch/mgsshowcasemalit/LightningFortunesTapnCashV92/en?casinoid=22905&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash
+
+[Spain] (V96) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/betway_es_desktop/LightningFortunesTapnCashDesktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash
+[Spain] (V94) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/betway_es_desktop/LightningFortunesTapnCashV94Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash
+[Spain] (V92) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/betway_es_desktop/LightningFortunesTapnCashV92Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash
+
+[Spain] (V96) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/betwaySpain/LightningFortunesTapnCash/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash
+[Spain] (V94) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/betwaySpain/LightningFortunesTapnCashV94/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash
+[Spain] (V92) https://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/betwaySpain/LightningFortunesTapnCashV92/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=LightningFortunesTapnCash_Lume_1_0_0_65&gamepath=/mgs/LightningFortunesTapnCash
+

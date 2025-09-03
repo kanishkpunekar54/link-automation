@@ -1,0 +1,50 @@
+CRQ Number: CRQ1794810
+Target URL: https://www.gametechnology.io/games/3088/projects/21127/test/signoff
+Game Name: AlphaGodsZeus
+Client Name: PKit
+Release Version: 1.13.0.31
+Variant Selected: V96, V94, V92
+
+Market to Variant Map:
+Dotcom -> V96, V94, V92
+Bulgaria -> V96
+Denmark -> V96, V94
+Argentina - Buenos Aires City -> V94
+Peru -> V94
+Portugal -> V94
+
+Normal CRQ Market Links:
+[Portugal] (V94) https://mobile2.gameassists.pt/MobileWebServices_40_PT/casino/game/launch/quickfirerdemormpt/AlphaGodsZeusV94Desktop/en?casinoid=31806&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Portugal] (V94) https://mobile2.gameassists.pt/MobileWebServices_40_PT/casino/game/launch/quickfirerdemormpt/AlphaGodsZeusV94/en?casinoid=31806&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Bulgaria] (V96) http://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/BetwayBulgariaDesktop/AlphaGodsZeusDesktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&ignoreGameSettingErrors=true&testing=true&GameVersion=AlphaGodsZeus_PKit_1_13_0_31&gamepath=/mgs/AlphaGodsZeus
+
+[Bulgaria] (V96) http://mobile2.gameassists.co.uk/mobilewebservices_40/casino/game/launch/BetwayBulgariaMobile/AlphaGodsZeus/en?logintype=fullupe&password=demo&username=demo&host=mobile&ignoreGameSettingErrors=true&testing=true&GameVersion=AlphaGodsZeus_PKit_1_13_0_31&gamepath=/mgs/AlphaGodsZeus
+
+[Argentina - Buenos Aires City] (V94) https://redirector3.valueactive.eu/Casino/Default.aspx?applicationid=4123&serverid=36628&gameid=AlphaGodsZeusV94Desktop&playmode=demo&ul=en
+
+[Argentina - Buenos Aires City] (V94) https://redirector3.valueactive.eu/Casino/Default.aspx?applicationid=4123&serverid=36628&gameid=AlphaGodsZeusV94&playmode=demo&ul=en
+
+[Denmark] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/mgsshowcaseioadk/AlphaGodsZeusDesktop/en?casinoid=22933&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+[Denmark] (V94) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/mgsshowcaseioadk/AlphaGodsZeusV94Desktop/en?casinoid=22933&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Denmark] (V96) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/mgsshowcaseioadk/AlphaGodsZeus/en?casinoid=22933&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+[Denmark] (V94) https://mobile32.gameassists.co.uk/MobileWebServices_40/casino/game/launch/mgsshowcaseioadk/AlphaGodsZeusV94/en?casinoid=22933&ispracticeplay=true&logintype=VanguardSessionToken&isrgi=true
+
+[Dotcom] (V96) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/rubyfortune_desktop/AlphaGodsZeusDesktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&ignoreGameSettingErrors=true&testing=true&GameVersion=AlphaGodsZeus_PKit_1_13_0_31&gamepath=/mgs/AlphaGodsZeus
+[Dotcom] (V94) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/rubyfortune_desktop/AlphaGodsZeusV94Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&ignoreGameSettingErrors=true&testing=true&GameVersion=AlphaGodsZeus_PKit_1_13_0_31&gamepath=/mgs/AlphaGodsZeus
+[Dotcom] (V92) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/rubyfortune_desktop/AlphaGodsZeusV92Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&ignoreGameSettingErrors=true&testing=true&GameVersion=AlphaGodsZeus_PKit_1_13_0_31&gamepath=/mgs/AlphaGodsZeus
+
+[Dotcom] (V96) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/zodiac_desktop/AlphaGodsZeusDesktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&GameVersion=AlphaGodsZeus_PKit_1_13_0_31&ignoreGameSettingErrors=true&testing=true
+[Dotcom] (V94) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/zodiac_desktop/AlphaGodsZeusV94Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&GameVersion=AlphaGodsZeus_PKit_1_13_0_31&ignoreGameSettingErrors=true&testing=true
+[Dotcom] (V92) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/zodiac_desktop/AlphaGodsZeusV92Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&GameVersion=AlphaGodsZeus_PKit_1_13_0_31&ignoreGameSettingErrors=true&testing=true
+
+[Dotcom] (V96) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/zodiac/AlphaGodsZeus/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=AlphaGodsZeus_PKit_1_13_0_31&ignoreGameSettingErrors=true&testing=true
+[Dotcom] (V94) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/zodiac/AlphaGodsZeusV94/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=AlphaGodsZeus_PKit_1_13_0_31&ignoreGameSettingErrors=true&testing=true
+[Dotcom] (V92) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/zodiac/AlphaGodsZeusV92/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=AlphaGodsZeus_PKit_1_13_0_31&ignoreGameSettingErrors=true&testing=true
+
+[Peru] (V94) https://mobile32.gameassists.pe/MobileWebServices_40_PE/casino/game/launch/mgsshowcaseuatper/AlphaGodsZeusV94Desktop/en?logintype=VanguardSessionToken&authtoken=token
+
+[Peru] (V94) https://mobile32.gameassists.pe/MobileWebServices_40_PE/casino/game/launch/mgsshowcaseuatper/AlphaGodsZeusV94/en?logintype=VanguardSessionToken&authtoken=token
+

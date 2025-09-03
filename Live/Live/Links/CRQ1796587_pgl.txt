@@ -1,0 +1,37 @@
+CRQ Number: CRQ1796587
+Target URL: https://www.gametechnology.io/games/3826-skycash/projects/21373/test/signoff
+Game Name: SkyCash
+Client Name: NitroFox
+Release Version: 1.0.6.97
+Variant Selected: V98, V96, V94, V92
+
+Market to Variant Map:
+Brazil -> V98, V96, V94, V92
+Dotcom -> V98, V96, V94, V92
+
+Normal CRQ Market Links:
+[Dotcom] (V98) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/rubyfortune_desktop/SkyCashV98Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&ignoreGameSettingErrors=true&testing=true&GameVersion=SkyCash_NitroFox_1_0_6_97&gamepath=/mgs/SkyCash
+[Dotcom] (V96) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/rubyfortune_desktop/SkyCashDesktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&ignoreGameSettingErrors=true&testing=true&GameVersion=SkyCash_NitroFox_1_0_6_97&gamepath=/mgs/SkyCash
+[Dotcom] (V94) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/rubyfortune_desktop/SkyCashV94Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&ignoreGameSettingErrors=true&testing=true&GameVersion=SkyCash_NitroFox_1_0_6_97&gamepath=/mgs/SkyCash
+[Dotcom] (V92) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/rubyfortune_desktop/SkyCashV92Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&ignoreGameSettingErrors=true&testing=true&GameVersion=SkyCash_NitroFox_1_0_6_97&gamepath=/mgs/SkyCash
+
+[Dotcom] (V98) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/zodiac_desktop/SkyCashV98Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&GameVersion=SkyCash_NitroFox_1_0_6_97&ignoreGameSettingErrors=true&testing=true
+[Dotcom] (V96) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/zodiac_desktop/SkyCashDesktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&GameVersion=SkyCash_NitroFox_1_0_6_97&ignoreGameSettingErrors=true&testing=true
+[Dotcom] (V94) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/zodiac_desktop/SkyCashV94Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&GameVersion=SkyCash_NitroFox_1_0_6_97&ignoreGameSettingErrors=true&testing=true
+[Dotcom] (V92) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/zodiac_desktop/SkyCashV92Desktop/en?logintype=fullupe&password=demo&username=demo&host=desktop&GameVersion=SkyCash_NitroFox_1_0_6_97&ignoreGameSettingErrors=true&testing=true
+
+[Dotcom] (V98) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/zodiac/SkyCashV98/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=SkyCash_NitroFox_1_0_6_97&ignoreGameSettingErrors=true&testing=true
+[Dotcom] (V96) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/zodiac/SkyCash/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=SkyCash_NitroFox_1_0_6_97&ignoreGameSettingErrors=true&testing=true
+[Dotcom] (V94) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/zodiac/SkyCashV94/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=SkyCash_NitroFox_1_0_6_97&ignoreGameSettingErrors=true&testing=true
+[Dotcom] (V92) https://mobile3.gameassists.co.uk/mobilewebservices_40/casino/game/launch/zodiac/SkyCashV92/en?logintype=fullupe&password=demo&username=demo&host=mobile&GameVersion=SkyCash_NitroFox_1_0_6_97&ignoreGameSettingErrors=true&testing=true
+
+[Brazil] (V98) https://redirector32.valueactive.eu/Casino/Default.aspx?applicationid=4123&serverid=44482&gameid=SkyCashV98Desktop&playmode=demo&ul=en
+[Brazil] (V96) https://redirector32.valueactive.eu/Casino/Default.aspx?applicationid=4123&serverid=44482&gameid=SkyCashDesktop&playmode=demo&ul=en
+[Brazil] (V94) https://redirector32.valueactive.eu/Casino/Default.aspx?applicationid=4123&serverid=44482&gameid=SkyCashV94Desktop&playmode=demo&ul=en
+[Brazil] (V92) https://redirector32.valueactive.eu/Casino/Default.aspx?applicationid=4123&serverid=44482&gameid=SkyCashV92Desktop&playmode=demo&ul=en
+
+[Brazil] (V98) https://redirector32.valueactive.eu/Casino/Default.aspx?applicationid=4123&serverid=44482&gameid=SkyCashV98&playmode=demo&ul=en
+[Brazil] (V96) https://redirector32.valueactive.eu/Casino/Default.aspx?applicationid=4123&serverid=44482&gameid=SkyCash&playmode=demo&ul=en
+[Brazil] (V94) https://redirector32.valueactive.eu/Casino/Default.aspx?applicationid=4123&serverid=44482&gameid=SkyCashV94&playmode=demo&ul=en
+[Brazil] (V92) https://redirector32.valueactive.eu/Casino/Default.aspx?applicationid=4123&serverid=44482&gameid=SkyCashV92&playmode=demo&ul=en
+
